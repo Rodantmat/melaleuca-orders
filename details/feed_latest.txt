@@ -1,4 +1,4 @@
-# 2026-11-28T19:13:03Z  feed  success  run 46179374013
+# 2026-11-29T19:38:37Z  feed  success  run 46301408433
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
@@ -9,17 +9,17 @@ Waiting for Amazon to build them (usually 1-10 minutes) ...
   orders_01                    DONE
   orders_02                    DONE
   orders_03                    DONE
-Reading the live Buy Box price of 174 ASINs (about 4 minutes) ...
-  live Buy Box prices: 20 of 174 ASINs read
-  live Buy Box prices: 40 of 174 ASINs read
-  live Buy Box prices: 60 of 174 ASINs read
-  live Buy Box prices: 80 of 174 ASINs read
-  live Buy Box prices: 100 of 174 ASINs read
-  live Buy Box prices: 120 of 174 ASINs read
-  live Buy Box prices: 140 of 174 ASINs read
-  live Buy Box prices: 160 of 174 ASINs read
-  live Buy Box prices: 174 of 174 ASINs read
-  live prices: 174 ASINs
+Reading the live Buy Box price of 175 ASINs (about 4 minutes) ...
+  live Buy Box prices: 20 of 175 ASINs read
+  live Buy Box prices: 40 of 175 ASINs read
+  live Buy Box prices: 60 of 175 ASINs read
+  live Buy Box prices: 80 of 175 ASINs read
+  live Buy Box prices: 100 of 175 ASINs read
+  live Buy Box prices: 120 of 175 ASINs read
+  live Buy Box prices: 140 of 175 ASINs read
+  live Buy Box prices: 160 of 175 ASINs read
+  live Buy Box prices: 175 of 175 ASINs read
+  live prices: 175 ASINs
 
 Summary
   planning       OK
@@ -34,12 +34,12 @@ Summary
 
 Files are in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/raw
 Send Claude the file raw\headers_summary.txt (it contains no sales data).
-Asking Amazon for fee estimates on 164 products ...
+Asking Amazon for fee estimates on 165 products ...
   (Amazon busy / rate limit, HTTP 429 - waiting 5s)
-demand history: 132 products with orders, 181 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
+demand history: 132 products with orders, 182 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
 
 Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed
-  Inventory rows: 174 | FBA rows: 172 | fees known: 174
+  Inventory rows: 175 | FBA rows: 173 | fees known: 175
   note: 13 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1128, ME1201, ME1252, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828
   note: sales history carried over to B0HF3N73XB from B007134WGC: 4 units in 90 days
   note: 2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083
