@@ -1,4 +1,4 @@
-# 2026-11-29T07:29:40Z  reprice  success  run 46237342547
+# 2026-11-29T11:29:20Z  reprice  success  run 46256523293
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -11,27 +11,27 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 140 of 179 ASINs read
   live Buy Box prices: 160 of 179 ASINs read
   live Buy Box prices: 179 of 179 ASINs read
-Amazon target prices (FOEP) read for 60 products
+Amazon target prices (FOEP) read for 59 products
 seller id found
-decided 159 products: {'hold': 145, 'up': 7, 'down': 7} ; applied this run: 9
-  ME0011 up 39.97 -> 44.92  no stock, rival Buy Box at 44.95: price follows it (44.92) so the next units sell higher
-  ME0066 down 40.93 -> 39.7  drought/surplus: 17 days without sale (limit 30), 150 days of supply; market price 37.40 | SHADOW (not applied
-  ME0125 down 52.24 -> 51.99  drought/surplus: 2 days without sale (limit 30), 270 days of supply; market price 51.99 | SHADOW (not applied)
-  ME0256 down 15.89 -> 14.92  no stock, market (Buy Box) at 14.95 and we are at 15.89: priced for the market (14.92, floor 11.58) so the uni
-  ME0277 down 18.96 -> 17.24  no stock, market (Buy Box) at 15.99 and we are at 18.96: priced for the market (17.24, floor 17.24) so the uni
-  ME1165 up 99.99 -> 107.99  no stock and nobody else sells it: raise to 107.99 so the price is strong when the units land
+decided 159 products: {'up': 7, 'hold': 145, 'down': 7} ; applied this run: 8
+  05-SH42-DDII up 70.19 -> 75.81  no stock and nobody else sells it: raise to 75.81 so the price is strong when the units land
+  HB-YB7V-EIA1 up 53.99 -> 58.31  no stock and nobody else sells it: raise to 58.31 so the price is strong when the units land
+  ME0022 down 27.95 -> 25.46  no stock, market (Buy Box) at 25.49 and we are at 27.95: priced for the market (25.46, floor 25.39) so the uni
+  ME0064 down 27.92 -> 25.96  no stock, market (Buy Box) at 25.99 and we are at 27.92: priced for the market (25.96, floor 19.50) so the uni
+  ME0066 down 40.93 -> 39.98  drought/surplus: 17 days without sale (limit 30), 150 days of supply; market price 39.98 | SHADOW (not applied
+  ME0125 down 52.24 -> 51.98  drought/surplus: 2 days without sale (limit 30), 270 days of supply; market price 51.98 | SHADOW (not applied)
+  ME1124 up 36.46 -> 39.96  no stock, rival Buy Box at 39.99: price follows it (39.96) so the next units sell higher
+  ME1134 up 47.01 -> 47.83  Buy Box owner nearly sold out (owner has 2 left): raise ahead of it to 47.83, below the next seller at 47.84 |
   ME1410 down 29.99 -> 29.09  drought/surplus: 13 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
   ME1414 down 49.54 -> 48.05  drought/surplus: 7 days without sale (limit 30), 330 days of supply | SHADOW (not applied)
   ME1430 down 42.99 -> 41.7  drought/surplus: 3 days without sale (limit 30), 90 days of supply | SHADOW (not applied)
-  ME1507 up 53.99 -> 58.31  no stock and nobody else sells it: raise to 58.31 so the price is strong when the units land
-  ME1622 up 37.79 -> 40.81  no stock and nobody else sells it: raise to 40.81 so the price is strong when the units land
-  ME1623 up 26.99 -> 29.15  no stock and nobody else sells it: raise to 29.15 so the price is strong when the units land
-  ME1641 up 45.35 -> 48.98  no stock and nobody else sells it: raise to 48.98 so the price is strong when the units land
-  ME1813 up 42.43 -> 45.82  alone on the listing, sells 0.19/day: test 45.82
-units to sell 1671 | cost paid 13253 | at your listed prices 49518 | net payout base 35796 | net payout conservative 30201
+  ME1609 up 53.99 -> 58.31  no stock and nobody else sells it: raise to 58.31 so the price is strong when the units land
+  ME1652 up 21.99 -> 23.75  no stock and nobody else sells it: raise to 23.75 so the price is strong when the units land
+  PQ-6D5S-MTW1 up 75.59 -> 81.64  no stock and nobody else sells it: raise to 81.64 so the price is strong when the units land
+units to sell 1670 | cost paid 13238 | at your listed prices 49404 | net payout base 35794 | net payout conservative 30204
 Counter({'OK': 80, 'STOP buying': 32, 'BUY LESS': 23, 'STOP buying - no sales 90d': 18, 'BUY MORE': 12, 'BUY': 8})
-market depth for 148 products: {'LOW': 92, 'MEDIUM': 47, 'HIGH': 9}
-bb intel: 139 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 110, ('different seller', 'different price'): 26, ('different seller', 'same price'): 3}
+market depth for 148 products: {'LOW': 92, 'MEDIUM': 46, 'HIGH': 10}
+bb intel: 139 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 103, ('different seller', 'different price'): 32, ('different seller', 'same price'): 4}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 16, 'DROP-CANDIDATE': 6, 'WATCH': 13, 'HOLD': 52} | restock alerts 10 (profit at risk $385/month) | rival alerts 29 | outcomes 60
+reports: rival stock hints {'WAIT': 17, 'DROP-CANDIDATE': 4, 'WATCH': 15, 'HOLD': 51} | restock alerts 10 (profit at risk $385/month) | rival alerts 26 | outcomes 60
