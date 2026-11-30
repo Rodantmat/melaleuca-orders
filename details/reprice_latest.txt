@@ -1,4 +1,4 @@
-# 2026-11-30T07:28:35Z  reprice  success  run 46372585273
+# 2026-11-30T11:28:42Z  reprice  success  run 46407936050
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,28 +13,26 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 66 products
 seller id found
-decided 159 products: {'hold': 142, 'up': 10, 'down': 7} ; applied this run: 8
-  2Y-LBJT-OTHD up 23.07 -> 24.92  no stock and nobody else sells it: raise to 24.92 so the price is strong when the units land
+decided 159 products: {'hold': 144, 'down': 7, 'up': 8} ; applied this run: 8
   9P-4ZS7-QV81 down 37.21 -> 36.09  drought/surplus: 2 days without sale (limit 30), 360 days of supply | SHADOW (not applied)
-  ME0024 up 54.97 -> 58.92  no stock, rival Buy Box at 58.95: price follows it (58.92) so the next units sell higher
-  ME0046 up 18.96 -> 20.48  no stock and nobody else sells it: raise to 20.48 so the price is strong when the units land
-  ME0050 up 29.47 -> 29.96  no stock, rival Buy Box at 29.99: price follows it (29.96) so the next units sell higher
-  ME0066 down 40.93 -> 39.7  drought/surplus: 18 days without sale (limit 30), 150 days of supply; market price 36.94 | SHADOW (not applied
-  ME0102 up 26.89 -> 29.58  Buy Box owner nearly sold out (owner has 1 left): raise ahead of it to 29.58, below the next seller at 24.89 |
-  ME0125 down 52.24 -> 51.99  drought/surplus: 3 days without sale (limit 30), 135 days of supply; market price 51.99 | SHADOW (not applied)
-  ME0361 up 46.92 -> 51.87  no stock, rival Buy Box at 51.90: price follows it (51.87) so the next units sell higher
-  ME1133 down 24.99 -> 23.96  no stock, market (Buy Box) at 23.99 and we are at 24.99: priced for the market (23.96, floor 16.39) so the uni
-  ME1134 up 47.01 -> 47.83  Buy Box owner nearly sold out (owner has 2 left): raise ahead of it to 47.83, below the next seller at 47.84 |
-  ME1304 up 39.99 -> 43.99  Buy Box owner nearly sold out (owner has 1 left): raise ahead of it to 43.99, below the next seller at 34.99 |
+  ME0043 down 16.46 -> 14.96  no stock, market (Buy Box) at 14.99 and we are at 16.46: priced for the market (14.96, floor 11.57) so the uni
+  ME0066 down 40.93 -> 39.7  drought/surplus: 18 days without sale (limit 30), 150 days of supply; market price 36.88 | SHADOW (not applied
+  ME0125 down 52.24 -> 51.99  drought/surplus: 3 days without sale (limit 30), 120 days of supply; market price 51.99 | SHADOW (not applied)
+  ME049 up 21.92 -> 29.47  no stock, rival Buy Box at 29.50: price follows it (29.47) so the next units sell higher
+  ME1165 up 107.99 -> 116.63  no stock and nobody else sells it: raise to 116.63 so the price is strong when the units land
+  ME1235 up 48.45 -> 52.33  no stock and nobody else sells it: raise to 52.33 so the price is strong when the units land
+  ME1304 up 39.99 -> 43.99  Buy Box owner nearly sold out (owner has 1 left, gone in ~0 days): raise ahead of it to 43.99, below the next 
   ME1410 down 29.99 -> 29.09  drought/surplus: 14 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
   ME1414 down 49.54 -> 48.05  drought/surplus: 7 days without sale (limit 30), 330 days of supply | SHADOW (not applied)
-  ME1430 down 42.99 -> 41.7  drought/surplus: 4 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
-  ME1621 up 32.39 -> 34.98  no stock and nobody else sells it: raise to 34.98 so the price is strong when the units land
-  ME1659 up 41.03 -> 44.31  no stock and nobody else sells it: raise to 44.31 so the price is strong when the units land
-units to sell 1671 | cost paid 13242 | at your listed prices 49441 | net payout base 35987 | net payout conservative 30559
+  ME1430 down 42.99 -> 41.7  drought/surplus: 4 days without sale (limit 30), 90 days of supply | SHADOW (not applied)
+  ME1507 up 58.31 -> 62.97  no stock and nobody else sells it: raise to 62.97 so the price is strong when the units land
+  ME1622 up 40.81 -> 44.07  no stock and nobody else sells it: raise to 44.07 so the price is strong when the units land
+  ME1623 up 29.15 -> 31.48  no stock and nobody else sells it: raise to 31.48 so the price is strong when the units land
+  ME1641 up 48.98 -> 52.9  no stock and nobody else sells it: raise to 52.90 so the price is strong when the units land
+units to sell 1669 | cost paid 13216 | at your listed prices 49085 | net payout base 35956 | net payout conservative 30526
 Counter({'OK': 83, 'STOP buying': 29, 'BUY LESS': 23, 'STOP buying - no sales 90d': 17, 'BUY MORE': 13, 'BUY': 8})
-market depth for 148 products: {'LOW': 94, 'MEDIUM': 50, 'HIGH': 4}
-bb intel: 139 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 120, ('different seller', 'different price'): 16, ('different seller', 'same price'): 3}
+market depth for 148 products: {'LOW': 94, 'MEDIUM': 47, 'HIGH': 7}
+bb intel: 139 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 118, ('different seller', 'different price'): 20, ('different seller', 'same price'): 1}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 10, 'DROP-CANDIDATE': 4, 'WATCH': 11, 'HOLD': 49} | restock alerts 10 (profit at risk $372/month) | rival alerts 30 | outcomes 102
+reports: rival stock hints {'WAIT': 15, 'DROP-CANDIDATE': 6, 'WATCH': 7, 'HOLD': 58} | restock alerts 10 (profit at risk $372/month) | rival alerts 30 | outcomes 102
