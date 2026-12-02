@@ -1,0 +1,24 @@
+PROXY PREFLIGHT: OK
+============================== tab 5 set 1 19:56:59
+19:56:59   proxy port 10005 | location: cr.ca;city.toronto
+19:57:32 signed in as Alexandra S | plan: 41 lines, TOTAL points 146.0 cost 354.7
+19:57:49   category supplements: 0 families known
+19:58:05   category cleaning-and-laundry: 0 families known
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1682, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1212, in run
+    cat.crawl(need)
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 392, in crawl
+    raise RuntimeError("catalog not loading - stopping so no more proxy traffic is spent")
+RuntimeError: catalog not loading - stopping so no more proxy traffic is spent
+
+ABORTED: proxy/sign-in problem - stopping at once so no more traffic is spent
+
+############################## SUMMARY
+TAB 5 SET 1 FAIL rc=1
+      19:57:32 signed in as Alexandra S | plan: 41 lines, TOTAL points 146.0 cost 354.7
+      Traceback (most recent call last):
+      raise RuntimeError("catalog not loading - stopping so no more proxy traffic is spent")
+      RuntimeError: catalog not loading - stopping so no more proxy traffic is spent
