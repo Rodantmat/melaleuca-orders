@@ -111,49 +111,49 @@
   },
   "13": {
    "tab": "Jessica M",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:17:37Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "14": {
    "tab": "Juan R",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:20:32Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "15": {
    "tab": "Abel P",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:23:46Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "16": {
    "tab": "Dyorgenes O",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:25:42Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "17": {
    "tab": "Alfonso L",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:28:41Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   }
  },
- "updated": "2026-12-02T21:17:31Z"
+ "updated": "2026-12-02T21:32:30Z"
 }
