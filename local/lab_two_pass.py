@@ -3,7 +3,7 @@
 import subprocess, sys, os, re, time, urllib.request, urllib.parse
 # ---- PROXY SAFETY (added 2026-12-02 after a 13 GB / $15 burn): every fill costs real money ----
 MAX_FILLS = int(os.environ.get("LAB_MAX_FILLS", "6"))      # hard cap of fills in one run (2 per tab, so 3 tabs)
-FATAL = re.compile(r"407|TRAFFIC_EXHAUSTED|ERR_PROXY|Tunnel connection failed|could not sign in|sign-in attempt 2 failed")
+FATAL = re.compile(r"407|TRAFFIC_EXHAUSTED|ERR_PROXY|Tunnel connection failed|could not sign in|sign-in attempt 2 failed|catalog not loading")
 def proxy_ok():
     """one tiny request (about 1 KB) before anything else; no fill is started when the proxy refuses"""
     try:
@@ -39,7 +39,7 @@ for n in which:
             summary.append((n, k, "NO PLAN", [])); continue
         print("=" * 30, "tab", n, "set", k, time.strftime("%H:%M:%S"), flush=True)
         try:
-            p = subprocess.run([sys.executable, "-u", "melaleuca_fill.py", n, "--lab", "--nofinal", "--plan=" + f], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=900, text=True, errors="replace")
+            p = subprocess.run([sys.executable, "-u", "melaleuca_fill.py", n, "--lab", "--nofinal", "--plan=" + f], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=600, text=True, errors="replace")
             out, rc = p.stdout, p.returncode
         except subprocess.TimeoutExpired as e:
             so = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")

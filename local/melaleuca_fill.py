@@ -386,6 +386,12 @@ class Catalog:
                     r = self.s.fetch(base + "&pageNumber=%d" % pages)
                     family_cards_from(r.get("json") or {}, self.fam)
                 del self.s.json_log[:]
+            if not base:
+                self._nobase = getattr(self, "_nobase", 0) + 1
+                if self._nobase >= 3:
+                    raise RuntimeError("catalog not loading - stopping so no more proxy traffic is spent")
+            else:
+                self._nobase = 0
             log("  category %s: %d families known" % (cat, len(self.fam)))
         now = time.time()
         self.complete = len(self.fam) >= 75 and len(ALL_CARDS) >= 400          # a crawl that really read the whole store

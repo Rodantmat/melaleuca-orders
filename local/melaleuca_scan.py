@@ -107,7 +107,7 @@ class Session:
                 "tiktok", "snapchat", "linkedin", "pinterest", "criteo", "optimizely", "newrelic", "nr-data", "bing.com", "adsrvr", "taboola", "outbrain",
                 "quantserve", "scorecardresearch", "fullstory", "mouseflow", "crazyegg", "hubspot", "marketo", "mpulse", "akamai-rum", "sentry.io", "datadoghq")
 
-    TRACKERS2 = ("appdynamics", "smartlook", "powerreviews", "typekit")      # not needed to read offers / fill the cart
+    TRACKERS2 = ("appdynamics", "smartlook")      # not needed to read offers / fill the cart
     CACHE_HOSTS = ("melaleuca.com", "melaleuca.net")
 
     def _cached(self, route):
@@ -115,7 +115,7 @@ class Session:
         month's site release is always picked up fresh - nothing is ever kept between runs."""
         rq = route.request
         try:
-            if rq.method == "GET" and rq.resource_type in ("script", "stylesheet"):
+            if rq.method == "GET" and rq.resource_type in ("script", "stylesheet") and re.search(r"\.(js|css)(\?[^/]*)?$", rq.url.split("#")[0]) and not re.search(r"/api/|signin|connect/|/account|token|session|config", rq.url, re.I):
                 host = rq.url.split("/")[2] if rq.url.count("/") >= 2 else ""
                 if any(host.endswith(h) for h in self.CACHE_HOSTS):
                     hit = self.static.get(rq.url)
