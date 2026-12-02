@@ -1,0 +1,331 @@
+============================== tab 14 set 1 08:09:01
+08:09:01   proxy port 10014 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:09:38 signed in as Juan R | plan: 37 lines, TOTAL points 147.0 cost 343.39
+08:09:46   category supplements: 8 families known
+08:09:53   category cleaning-and-laundry: 15 families known
+08:10:01   category cleaning-and-laundry/cleaning: 15 families known
+08:10:07   category cleaning-and-laundry/laundry: 15 families known
+08:10:15   category personal-care: 42 families known
+08:10:22   category beauty: 62 families known
+08:10:30   category healthy-foods-and-drinks: 82 families known
+08:10:38   category medicines-and-treatments: 82 families known
+08:10:45   category home-fragrance: 84 families known
+08:10:53   category essential-oils: 84 families known
+08:11:01   category member-savings-pack: 84 families known
+08:11:08   category new-products: 84 families known
+08:11:16   category extra-savings: 84 families known
+08:11:23   category featured-this-month: 84 families known
+08:11:30   category curated-collections: 84 families known
+08:11:51   variant: Exercise - Sustain Sport - Orange Splash (F2768) -> 60125  Sustain Active Hydration: Orange Packets (0.57)  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:12:12   variant: Haircare - Original Shampoo - 8oz (R289L) -> 4118  only variant: Melaleuca? Original Shampoo  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:12:33   variant: Mela-Pharmacy - Vitality 50+ (F711) -> 402  fixed by variant_overrides.tsv: Vitality 50+ = "50+" (never Prenatal)
+08:13:00   variant: Renew - Lotion - 20oz (R480H) -> 6600  only variant: Value Size Renew  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:13:53 actions: 23 | offer lines: 3 | problems: 0
+08:13:53   added [pack] 5018 x1 2-pack: Ecosense - Diamond Brite - 25 Loads 
+08:13:55   added [single] 33022 x1 Ecosense - Prespot Instant Stain Remover - 3-Pack 
+08:13:56   added [single] 60125 x1 Exercise - Sustain Sport - Orange Splash 
+08:13:56   added [single] 20064 x1 Haircare - Affinia Volume Conditioner 
+08:13:57   added [single] 20063 x1 Haircare - Affinia Volume Shampoo 
+08:13:57   added [single] 4118 x1 Haircare - Original Shampoo - 8oz 
+08:13:58   added [single] 4914 x1 Koala Pals - Body Wash 
+08:13:58   added [single] 60111 x1 Mela-Pharmacy - Activate-C - Bottle 
+08:13:58   added [single] 42999 x1 Mela-Pharmacy - Pain A Trate - Ultra 
+08:13:59   added [single] 402 x1 Mela-Pharmacy - Vitality 50+ 
+08:13:59   added [single] 405 x1 Mela-Pharmacy - Vitality Calcium Complete 
+08:14:00   added [single] 108 x1 Renew - Bath Oil 
+08:14:00   added [single] 2379 x1 Renew - Eczema Treatment - 1.7oz 
+08:14:01   added [single] 6600 x1 Renew - Lotion - 20oz 
+08:14:01   added [pack] 6196 x1 2-pack: Toothcare - Breath-Away Mouth Rinse - 16oz 
+08:14:02   added [pack] 34913 x1 CLEAN pack 1/1: Ecosense - Mela-magic - 16oz, Ecosense  
+08:14:02        choice: Ecosense - Harvest Pure - 8oz -> Harvest Pure? Fruit And Vegetable Wash (10.0)
+08:14:02        choice: Ecosense - Mela-magic - 16oz -> MelaMagic Heavy-Duty Cleaner (10.0)
+08:14:02        choice: Ecosense - No Work - 8oz -> No Work Daily Shower Cleaner (10.0)
+08:14:02        choice: Ecosense - Tub and Tile - 8oz -> Tub & Tile Bathroom Cleaner (10.0)
+08:14:03   added [pack] 5026 x1 F252 pack 1/1: Brite - 16oz - Apple Scented, Brite - 16 
+08:14:03        choice: EcoSense - Lemon Brite - 16oz - Apple Scented -> Apple (0.98)
+08:14:03        choice: EcoSense - Lemon Brite - 16oz - Lemon Scented -> Lemon (0.98)
+08:14:03        choice: EcoSense - Lemon Brite - 16oz - Tropical Scented -> Tropical (0.98)
+08:14:03   added [pack] 8911 x1 SGD2 pack 1/1: Ecosense - Sol U Guard 
+08:14:04   added [pack] 590 x1 F264 pack 1/1:  - MelaBoost - Island Breeze, - MelaBoos 
+08:14:04        choice: Laundry - MelaBoost - Island Breeze -> MelaBoost - Island Breeze (0.99)
+08:14:04        choice: Laundry - MelaBoost - Mountain Fresh -> MelaBoost - Mountain Fresh (0.99)
+08:14:04   added [pack] 5019 x1 F294 pack 1/1:  Melapower - Garden Lavender, - MelaPowe 
+08:14:04        choice: Laundry - Melapower - Garden Lavender -> Regular: Garden Lavender (0.98)
+08:14:04        choice: Laundry - MelaPower - Mountain Fresh -> Regular: Mountain Fresh  (0.98)
+08:14:05   added [pack] 5027 x1 F298 pack 1/1: ft Dryer Sheets - Scent Free 
+08:14:05        choice: Laundry - Melasoft Dryer Sheets - Scent Free -> Scent Free (0.98)
+08:14:05        choice: Laundry - Melasoft Dryer Sheets - Scent Free -> Scent Free (0.98)
+08:14:05   added [pack] 7911 x1 F650 pack 1/1: des - Lip Balm - Pina Colada, p Balm - C 
+08:14:05        choice: Sun Shades - Lip Balm - Cranberry Tangerine -> Cranberry Tangerine (0.98)
+08:14:05        choice: Sun Shades - Lip Balm - Mountain Mist -> Mountain Mint (0.49)
+08:14:05        choice: Sun Shades - Lip Balm - Pina Colada -> Pina Colada (0.98)
+08:14:06   added [pack] 43987 x1 TOOTH pack 1/1: hcare - Classic - Fresh Mint, oothcare  
+08:14:06        choice: Toothcare - Classic - Fresh Mint -> Classic Fresh Mint - Fluoride-Free (0.83)
+08:14:06        choice: Toothcare - Exceed - Cinnamon -> Cinnamon - Fluoride-Free (10.0)
+08:14:06        choice: Toothcare - Koala Pals - Apple -> Apple - Fluoride-Free (0.71)
+08:14:06 cart before the offers: 23 items, 144 points
+08:14:19 offers on the page: 26
+08:14:19      offer card 60271 | promo 2013901 | Mint Chocolate GC Control
+08:14:19      offer card 8118 | promo 2013922 | Save $13.00 on Unforgettables 2-Pack!
+08:14:19      offer card 64057 | promo 2013930 | Save $20.00 on Peak Performance Nutrition Pack!
+08:14:19      offer card 1954 | promo 2013925 | Save $4.00 on Sun Valley Foaming Hand Soap 3-pack! (Pumps Sold Separately)
+08:14:19      offer card 2475 | promo 2013929 | Buy two tubes of Tooth Polish, get one FREE!
+08:14:19      offer card 39326 | promo 2013971 | Buy one MelaPower HE Mountain Fresh Laundry Detergent, get one for $5.99!
+08:14:19      offer card 39732 | promo 2013916 | Buy one PreSpot Concentrate, get one for $1.99!
+08:14:19      offer card 4787 | promo 2013918 | Save $10.00 on Sei Bella Lip or Brow Pencil 2-Pack!
+08:14:19      offer card 3039 | promo 2013906 | Save $11.00 on ProFlex Shake 2-Pack!
+08:14:19      offer card 9426 | promo 2013909 | Save $75.00 on your choice of two Sei Bella Advanced Microbiome Support Skin Car
+08:14:19      offer card 3737 | promo 2013928 | Save $10.00 on NutraTherm Fat Burner!
+08:14:19      offer card 6156 | promo 2013926 | Save $7.35 on Sustain Active Hydration Value Size!
+08:14:19      offer card 69389 | promo 2013911 | Save $5.00 on Methyl B Complex 2-Pack!
+08:14:19      offer card 39072 | promo 2013917 | Save $3.00 on MelaMagic Heavy-Duty Cleaner 2-Pack!
+08:14:19      offer card 79973 | promo 2013927 | Save $9.50 - $15.00 on a Sei Bella Moisturizer - Cream or Lotion!
+08:14:19      offer card 9491 | promo 2013923 | Save $3.50 on T36-C5 Melaleuca Oil 1 oz
+08:14:19      offer card 49940 | promo 2013915 | Save $4.50 on Renew Hand Wash 2-Pack! (pumps sold separately)
+08:14:19      offer card 64206 | promo 2013914 | Save $12.00 on Vitality for Life Collagen Boost!
+08:14:19      offer card 3878 | promo 2013913 | Save $8.00 - $9.50 on Sei Bella Hair Treatment!
+08:14:19      offer card 202 | promo 2013921 | Buy one MelaGel, get one for $1.99!
+08:14:19      offer card 59758 | promo 2013910 | Save $11.00 on Pure Lavender and Pure Peppermint!
+08:14:19      offer card 8216 | promo 2013919 | Save $3.00 on Tough & Tender All-Purpose Cleaner 2-Pack!
+08:14:19      offer card 4251 | promo 2013920 | Buy one Renew Body Wash, get one for $1.99!
+08:14:19      offer card 8195 | promo 2013912 | Buy one Sol-U-Guard Botanical, get one for $2.99!
+08:14:19      offer card 5563 | promo 2013924 | Save $4.00 on MelaBrite Plus Oxi 2-Pack!
+08:14:19      offer card 69222 | promo 2013970 | Save $5.00 on K2-D3 Optimal Calcium Delivery Smart Chew!
+08:14:25   added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+08:14:26   added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+08:14:31   added offer 4251 x1 Buy one Renew Body Wash, get one for $1.99! 
+08:14:32   credit  : Credit 1 -> box 'Buy with Loyalty Shopping Dollars' ticked on Haircare - Original Shampoo - 8oz
+08:14:32   credit  : Credit 2 -> box 'Buy with Loyalty Shopping Dollars' ticked on Mela-Pharmacy - Activate-C - Bottle
+08:14:33 
+CART NOW: 26 items | 147 points | gross 343.39 | net 332.97 | discount 0
+08:14:33 SHEET   : 147 points count for the limit (TOTAL row: 147) + 10 points of credit items | cost of all lines 343.39
+08:14:33 CREDIT  : $10.42 of loyalty dollars used by the cart
+08:14:33 RESULT  : points MATCH | cost MATCH
+08:14:33   every line of the cart equals the sheet.
+08:14:47 lab: emptied the cart again: 25 lines
+08:14:48 lab cleanup: removed 1 lines
+
+============================== tab 14 set 2 08:14:48
+08:14:49   proxy port 10014 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:15:23 signed in as Juan R | plan: 37 lines, TOTAL points 145.0 cost 341.48
+08:15:24   catalog from the saved copy: 84 families (no need to read the store)
+08:15:29   variant: Exercise - Sustain Sport - Orange Splash (F2768) -> 60125  Sustain Active Hydration: Orange Packets (0.57)  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:15:29   variant: Haircare - Original Shampoo - 8oz (R289L) -> 4118  only variant: Melaleuca? Original Shampoo  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:15:29   variant: Mela-Pharmacy - Vitality 50+ (F711) -> 402  fixed by variant_overrides.tsv: Vitality 50+ = "50+" (never Prenatal)
+08:15:29   variant: Renew - Lotion - 20oz (R480H) -> 6600  only variant: Value Size Renew  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:15:29 actions: 23 | offer lines: 3 | problems: 0
+08:15:30   added [pack] 5018 x1 2-pack: Ecosense - Diamond Brite - 25 Loads 
+08:15:30   added [single] 33022 x1 Ecosense - Prespot Instant Stain Remover - 3-Pack 
+08:15:31   added [single] 33961 x1 Ecosense - Revive - Original with Bottle 
+08:15:31        choice: Ecosense - Revive - Original with Bottle -> Original Fragrance (0.49)
+08:15:31   added [single] 60125 x1 Exercise - Sustain Sport - Orange Splash 
+08:15:32   added [single] 20064 x1 Haircare - Affinia Volume Conditioner 
+08:15:32   added [single] 20063 x1 Haircare - Affinia Volume Shampoo 
+08:15:32   added [single] 4118 x1 Haircare - Original Shampoo - 8oz 
+08:15:33   added [single] 4914 x1 Koala Pals - Body Wash 
+08:15:33   added [single] 60111 x1 Mela-Pharmacy - Activate-C - Bottle 
+08:15:34   added [single] 42999 x1 Mela-Pharmacy - Pain A Trate - Ultra 
+08:15:34   added [single] 402 x1 Mela-Pharmacy - Vitality 50+ 
+08:15:34   added [single] 405 x1 Mela-Pharmacy - Vitality Calcium Complete 
+08:15:35   added [single] 2379 x1 Renew - Eczema Treatment - 1.7oz 
+08:15:35   added [single] 6600 x1 Renew - Lotion - 20oz 
+08:15:36   added [pack] 6196 x1 2-pack: Toothcare - Breath-Away Mouth Rinse - 16oz 
+08:15:36   added [pack] 34913 x1 CLEAN pack 1/1: Ecosense - Mela-magic - 16oz, Ecosense  
+08:15:36        choice: Ecosense - Harvest Pure - 8oz -> Harvest Pure? Fruit And Vegetable Wash (10.0)
+08:15:36        choice: Ecosense - Mela-magic - 16oz -> MelaMagic Heavy-Duty Cleaner (10.0)
+08:15:36        choice: Ecosense - No Work - 8oz -> No Work Daily Shower Cleaner (10.0)
+08:15:36        choice: Ecosense - Tub and Tile - 8oz -> Tub & Tile Bathroom Cleaner (10.0)
+08:15:37   added [pack] 5026 x1 F252 pack 1/1: Brite - 16oz - Apple Scented, Brite - 16 
+08:15:37        choice: EcoSense - Lemon Brite - 16oz - Apple Scented -> Apple (0.98)
+08:15:37        choice: EcoSense - Lemon Brite - 16oz - Lemon Scented -> Lemon (0.98)
+08:15:37        choice: EcoSense - Lemon Brite - 16oz - Tropical Scented -> Tropical (0.98)
+08:15:37   added [pack] 8911 x1 SGD2 pack 1/1: Ecosense - Sol U Guard 
+08:15:38   added [pack] 590 x1 F264 pack 1/1:  - MelaBoost - Island Breeze, - MelaBoos 
+08:15:38        choice: Laundry - MelaBoost - Island Breeze -> MelaBoost - Island Breeze (0.99)
+08:15:38        choice: Laundry - MelaBoost - Mountain Fresh -> MelaBoost - Mountain Fresh (0.99)
+08:15:38   added [pack] 5019 x1 F294 pack 1/1:  Melapower - Garden Lavender, - MelaPowe 
+08:15:38        choice: Laundry - Melapower - Garden Lavender -> Regular: Garden Lavender (0.98)
+08:15:38        choice: Laundry - MelaPower - Mountain Fresh -> Regular: Mountain Fresh  (0.98)
+08:15:39   added [pack] 5027 x1 F298 pack 1/1: ft Dryer Sheets - Scent Free 
+08:15:39        choice: Laundry - Melasoft Dryer Sheets - Scent Free -> Scent Free (0.98)
+08:15:39        choice: Laundry - Melasoft Dryer Sheets - Scent Free -> Scent Free (0.98)
+08:15:39   added [pack] 7911 x1 F650 pack 1/1: des - Lip Balm - Pina Colada, p Balm - C 
+08:15:39        choice: Sun Shades - Lip Balm - Cranberry Tangerine -> Cranberry Tangerine (0.98)
+08:15:39        choice: Sun Shades - Lip Balm - Mountain Mist -> Mountain Mint (0.49)
+08:15:39        choice: Sun Shades - Lip Balm - Pina Colada -> Pina Colada (0.98)
+08:15:40   added [pack] 43987 x1 TOOTH pack 1/1:  - Koala Pals - Berrylicious, hcare - C 
+08:15:40        choice: Toothcare - Classic - Fresh Mint -> Classic Fresh Mint - Fluoride-Free (0.83)
+08:15:40        choice: Toothcare - Exceed - Cinnamon -> Cinnamon - Fluoride-Free (10.0)
+08:15:40        choice: Toothcare - Koala Pals - Berrylicious -> Berrylicious +Fluoride (0.87)
+08:15:40 cart before the offers: 23 items, 142 points
+08:15:54 offers on the page: 26
+08:15:54      offer card 60271 | promo 2013901 | Mint Chocolate GC Control
+08:15:54      offer card 8118 | promo 2013922 | Save $13.00 on Unforgettables 2-Pack!
+08:15:54      offer card 64057 | promo 2013930 | Save $20.00 on Peak Performance Nutrition Pack!
+08:15:54      offer card 1954 | promo 2013925 | Save $4.00 on Sun Valley Foaming Hand Soap 3-pack! (Pumps Sold Separately)
+08:15:54      offer card 2475 | promo 2013929 | Buy two tubes of Tooth Polish, get one FREE!
+08:15:54      offer card 39326 | promo 2013971 | Buy one MelaPower HE Mountain Fresh Laundry Detergent, get one for $5.99!
+08:15:54      offer card 39732 | promo 2013916 | Buy one PreSpot Concentrate, get one for $1.99!
+08:15:54      offer card 4787 | promo 2013918 | Save $10.00 on Sei Bella Lip or Brow Pencil 2-Pack!
+08:15:54      offer card 3039 | promo 2013906 | Save $11.00 on ProFlex Shake 2-Pack!
+08:15:54      offer card 9426 | promo 2013909 | Save $75.00 on your choice of two Sei Bella Advanced Microbiome Support Skin Car
+08:15:54      offer card 3737 | promo 2013928 | Save $10.00 on NutraTherm Fat Burner!
+08:15:54      offer card 6156 | promo 2013926 | Save $7.35 on Sustain Active Hydration Value Size!
+08:15:54      offer card 69389 | promo 2013911 | Save $5.00 on Methyl B Complex 2-Pack!
+08:15:54      offer card 39072 | promo 2013917 | Save $3.00 on MelaMagic Heavy-Duty Cleaner 2-Pack!
+08:15:54      offer card 79973 | promo 2013927 | Save $9.50 - $15.00 on a Sei Bella Moisturizer - Cream or Lotion!
+08:15:54      offer card 9491 | promo 2013923 | Save $3.50 on T36-C5 Melaleuca Oil 1 oz
+08:15:54      offer card 49940 | promo 2013915 | Save $4.50 on Renew Hand Wash 2-Pack! (pumps sold separately)
+08:15:54      offer card 64206 | promo 2013914 | Save $12.00 on Vitality for Life Collagen Boost!
+08:15:54      offer card 3878 | promo 2013913 | Save $8.00 - $9.50 on Sei Bella Hair Treatment!
+08:15:54      offer card 202 | promo 2013921 | Buy one MelaGel, get one for $1.99!
+08:15:54      offer card 59758 | promo 2013910 | Save $11.00 on Pure Lavender and Pure Peppermint!
+08:15:54      offer card 8216 | promo 2013919 | Save $3.00 on Tough & Tender All-Purpose Cleaner 2-Pack!
+08:15:54      offer card 4251 | promo 2013920 | Buy one Renew Body Wash, get one for $1.99!
+08:15:54      offer card 8195 | promo 2013912 | Buy one Sol-U-Guard Botanical, get one for $2.99!
+08:15:54      offer card 5563 | promo 2013924 | Save $4.00 on MelaBrite Plus Oxi 2-Pack!
+08:15:54      offer card 69222 | promo 2013970 | Save $5.00 on K2-D3 Optimal Calcium Delivery Smart Chew!
+08:15:54   added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+08:15:55   added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+08:16:01   added offer 4251 x1 Buy one Renew Body Wash, get one for $1.99! 
+08:16:02   credit  : Credit 1 -> box 'Buy with Loyalty Shopping Dollars' ticked on Haircare - Original Shampoo - 8oz
+08:16:03   credit  : Credit 2 -> box 'Buy with Loyalty Shopping Dollars' ticked on Mela-Pharmacy - Activate-C - Bottle
+08:16:04 
+CART NOW: 26 items | 145 points | gross 341.48 | net 341.48 | discount 0
+08:16:04 SHEET   : 145 points count for the limit (TOTAL row: 145) + 10 points of credit items | cost of all lines 341.48
+08:16:04 CREDIT  : $0.00 of loyalty dollars used by the cart
+08:16:04 RESULT  : points MATCH | cost MATCH
+08:16:04   every line of the cart equals the sheet.
+08:16:19 lab: emptied the cart again: 25 lines
+
+============================== tab 15 set 1 08:16:19
+08:16:20   proxy port 10015 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:16:43 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/account?sc_lang=en-US
+Call l
+08:16:43 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:16:58   proxy port 10215 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:16:58 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:16:58 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:17:28   proxy port 10315 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:17:29 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:17:29 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:18:14   proxy port 10415 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:18:14 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:18:14 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:19:14   proxy port 10515 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:19:14 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:19:15 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:20:30   proxy port 10615 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:20:30 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:20:30 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:22:00   proxy port 10715 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:22:00 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:22:00 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:23:30   proxy port 10815 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:23:31 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+============================== tab 15 set 2 08:23:31
+08:23:32   proxy port 10015 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:23:32 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:23:32 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:23:47   proxy port 10215 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:23:47 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:23:47 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:24:17   proxy port 10315 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:24:18 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:24:18 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:25:03   proxy port 10415 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:25:04 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:25:04 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:26:04   proxy port 10515 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:26:04 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:26:04 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:27:19   proxy port 10615 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:27:20 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:27:20 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:28:50   proxy port 10715 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:28:51 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:28:51 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:30:21   proxy port 10815 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:30:21 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+
+############################## SUMMARY
+TAB 14 SET 1 PASS
+      08:09:38 signed in as Juan R | plan: 37 lines, TOTAL points 147.0 cost 343.39
+      08:14:33 RESULT  : points MATCH | cost MATCH
+      08:14:33   every line of the cart equals the sheet.
+      08:14:47 lab: emptied the cart again: 25 lines
+TAB 14 SET 2 PASS
+      08:15:23 signed in as Juan R | plan: 37 lines, TOTAL points 145.0 cost 341.48
+      08:16:04 RESULT  : points MATCH | cost MATCH
+      08:16:04   every line of the cart equals the sheet.
+      08:16:19 lab: emptied the cart again: 25 lines
+TAB 15 SET 1 FAIL rc=1
+      08:16:43 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/account?sc_lang=en-US
+      08:16:58 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:17:29 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:18:14 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:19:14 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:20:30 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:22:00 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:23:31 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
+TAB 15 SET 2 FAIL rc=1
+      08:23:32 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:23:47 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:24:18 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:25:04 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:26:04 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:27:20 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:28:51 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:30:21 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
