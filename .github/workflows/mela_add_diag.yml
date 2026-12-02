@@ -1,0 +1,21 @@
+name: Melaleuca cart add diagnosis (read-only, undoes its own adds)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && playwright install --with-deps chromium >/dev/null 2>&1
+      - name: Diagnose
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          MELA_USER_1: ${{ secrets.MELA_USER_1 }}
+          MELA_PASS_1: ${{ secrets.MELA_PASS_1 }}
+          MELA_USER_15: ${{ secrets.MELA_USER_15 }}
+          MELA_PASS_15: ${{ secrets.MELA_PASS_15 }}
+        run: python tools/mela_add_diag.py 2>&1 | head -120
