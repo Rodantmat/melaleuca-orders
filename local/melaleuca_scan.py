@@ -144,7 +144,7 @@ class Session:
         """during sign-in only pictures and videos are dropped (the security check needs the scripts, fonts and trackers to look normal)"""
         if route.request.resource_type in ("image", "media"):
             return route.abort()
-        return self._cached(route)
+        return route.continue_()
 
     def _on_resp(self, r):
         try:
