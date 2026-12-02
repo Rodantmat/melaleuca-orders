@@ -1,0 +1,237 @@
+============================== tab 13 set 1 08:08:53
+08:08:53   proxy port 10013 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:10:26 signed in as Jessica M | plan: 36 lines, TOTAL points 146.0 cost 342.5
+08:10:50   category supplements: 0 families known
+08:11:21   category cleaning-and-laundry: 0 families known
+08:11:54   category cleaning-and-laundry/cleaning: 0 families known
+08:12:26   category cleaning-and-laundry/laundry: 0 families known
+08:13:13   category personal-care: 0 families known
+08:13:44   category beauty: 0 families known
+08:14:16   category healthy-foods-and-drinks: 0 families known
+08:14:47   category medicines-and-treatments: 0 families known
+08:15:19   category home-fragrance: 0 families known
+08:15:50   category essential-oils: 0 families known
+08:16:22   category member-savings-pack: 0 families known
+08:16:50   category new-products: 0 families known
+08:16:50   category extra-savings not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:16:50   category featured-this-month not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:16:50   category curated-collections not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:03   could not read page of item 5018 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:17:15   could not read page of item 2211 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:17:27   could not read page of item 33022 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:17:27   category supplements not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:27   category cleaning-and-laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:27   category cleaning-and-laundry/cleaning not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category cleaning-and-laundry/laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category personal-care not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category beauty not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category healthy-foods-and-drinks not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category medicines-and-treatments not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category home-fragrance not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category essential-oils not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category member-savings-pack not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category new-products not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category extra-savings not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category featured-this-month not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   category curated-collections not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:28   variant: Exercise - Sustain Sport - Orange Splash (F2768) -> NOT RESOLVED: family 2768 not found in the store
+08:17:41   could not read page of item 20064 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:17:53   could not read page of item 20063 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:17:53   category supplements not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:53   category cleaning-and-laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:53   category cleaning-and-laundry/cleaning not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:53   category cleaning-and-laundry/laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:53   category personal-care not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category beauty not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category healthy-foods-and-drinks not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category medicines-and-treatments not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category home-fragrance not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category essential-oils not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category member-savings-pack not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category new-products not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category extra-savings not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category featured-this-month not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   category curated-collections not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:17:54   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
+08:18:07   could not read page of item 4914 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:18:19   could not read page of item 42999 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:18:19   variant: Mela-Pharmacy - Vitality 50+ (F711) -> 402  fixed by variant_overrides.tsv: Vitality 50+ = "50+" (never Prenatal)
+08:18:31   could not read page of item 402 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:18:44   could not read page of item 405 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:18:56   could not read page of item 2379 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:18:56   category supplements not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:56   category cleaning-and-laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:56   category cleaning-and-laundry/cleaning not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:56   category cleaning-and-laundry/laundry not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:56   category personal-care not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category beauty not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category healthy-foods-and-drinks not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category medicines-and-treatments not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category home-fragrance not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category essential-oils not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category member-savings-pack not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category new-products not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category extra-savings not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:57   category featured-this-month not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:58   category curated-collections not opened: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.me
+08:18:58   variant: Renew - Lotion - 20oz (R480H) -> NOT RESOLVED: family 480 not found in the store
+08:19:10   could not read page of item 6196 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:19:22   could not read page of item 34911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:19:35   could not read page of item 5026 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:19:47   could not read page of item 8911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:19:59   could not read page of item 590 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:20:12   could not read page of item 5019 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:20:24   could not read page of item 5027 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:20:36   could not read page of item 5684 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:20:49   could not read page of item 7911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:21:02   could not read page of item 43987 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+08:21:02 actions: 20 | offer lines: 2 | problems: 3
+08:21:02   PROBLEM: row 13 B0089XP258: no item number for 'Exercise - Sustain Sport - Orange Splash' (sheet has 'F2768') - add this one by hand
+08:21:02   PROBLEM: row 16 B00Q3HVF44: no item number for 'Haircare - Original Shampoo - 8oz' (sheet has 'R289L') - add this one by hand
+08:21:02   PROBLEM: row 30 B08PSS11NS: no item number for 'Renew - Lotion - 20oz' (sheet has 'R480H') - add this one by hand
+08:21:17 lab cleanup attempt 1 failed: Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:370:30
+08:21:40 lab cleanup attempt 2 failed: Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:370:30
+08:22:11 lab cleanup attempt 3 failed: Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:370:30
+08:22:50 lab cleanup attempt 4 failed: Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:370:30
+08:23:22 LAB CLEANUP PROBLEM - empty the cart of the test account by hand
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1259, in run
+    ok = fl.post(a)
+         ^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 932, in post
+    r = self.s.fetch(self.s.cart_url(), "POST", body)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_scan.py", line 158, in fetch
+    return self._fetch1(url, method, body)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_scan.py", line 168, in _fetch1
+    return self.page.evaluate("""async ([u, m, b]) => {
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 16876, in evaluate
+    self._sync(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py", line 894, in evaluate
+    return await self._main_frame.evaluate(expression=expression, arg=arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py", line 380, in evaluate
+    result = await self._channel.evaluateExpression(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+
+============================== tab 13 set 2 08:23:22
+08:23:22   proxy port 10013 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:23:23 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:23:23 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:23:38   proxy port 10213 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+08:23:38 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:23:38 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:24:08   proxy port 10313 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:24:08 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:24:08 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:24:53   proxy port 10413 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:24:54 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:24:54 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:25:54   proxy port 10513 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:25:54 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:25:54 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:27:09   proxy port 10613 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:27:10 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:27:10 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:28:40   proxy port 10713 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:28:40 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:28:40 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:30:10   proxy port 10813 | location: cr.us;city.losangeles,burbank,glendale,pasadena,torrance,pomona,fullerton,oceanside,escondido,sanbernardino,corona,ontario,fontana,ventura,oxnard,carlsbad,murrieta,temecula
+08:30:11 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+
+############################## SUMMARY
+TAB 13 SET 1 FAIL rc=1
+      08:10:26 signed in as Jessica M | plan: 36 lines, TOTAL points 146.0 cost 342.5
+      08:17:03   could not read page of item 5018 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:17:15   could not read page of item 2211 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:17:27   could not read page of item 33022 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:17:28   variant: Exercise - Sustain Sport - Orange Splash (F2768) -> NOT RESOLVED: family 2768 not found in the store
+      08:17:41   could not read page of item 20064 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:17:53   could not read page of item 20063 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:17:54   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
+      08:18:07   could not read page of item 4914 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:18:19   could not read page of item 42999 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:18:31   could not read page of item 402 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:18:44   could not read page of item 405 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:18:56   could not read page of item 2379 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:18:58   variant: Renew - Lotion - 20oz (R480H) -> NOT RESOLVED: family 480 not found in the store
+      08:19:10   could not read page of item 6196 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:19:22   could not read page of item 34911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:19:35   could not read page of item 5026 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:19:47   could not read page of item 8911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:19:59   could not read page of item 590 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:20:12   could not read page of item 5019 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:20:24   could not read page of item 5027 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:20:36   could not read page of item 5684 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:20:49   could not read page of item 7911 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:21:02   could not read page of item 43987 Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/products
+      08:21:02   PROBLEM: row 13 B0089XP258: no item number for 'Exercise - Sustain Sport - Orange Splash' (sheet has 'F2768') - add this one by hand
+      08:21:02   PROBLEM: row 16 B00Q3HVF44: no item number for 'Haircare - Original Shampoo - 8oz' (sheet has 'R289L') - add this one by hand
+      08:21:02   PROBLEM: row 30 B08PSS11NS: no item number for 'Renew - Lotion - 20oz' (sheet has 'R480H') - add this one by hand
+      08:21:17 lab cleanup attempt 1 failed: Page.evaluate: TypeError: Failed to fetch
+      08:21:40 lab cleanup attempt 2 failed: Page.evaluate: TypeError: Failed to fetch
+      08:22:11 lab cleanup attempt 3 failed: Page.evaluate: TypeError: Failed to fetch
+      08:22:50 lab cleanup attempt 4 failed: Page.evaluate: TypeError: Failed to fetch
+      08:23:22 LAB CLEANUP PROBLEM - empty the cart of the test account by hand
+      Traceback (most recent call last):
+      playwright._impl._errors.Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+TAB 13 SET 2 FAIL rc=1
+      08:23:23 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:23:38 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:24:08 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:24:54 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:25:54 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:27:10 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:28:40 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:30:11 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
