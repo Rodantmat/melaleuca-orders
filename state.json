@@ -84,27 +84,27 @@
   },
   "10": {
    "tab": "Liz C",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:05:02Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "11": {
    "tab": "Karina G",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:11:11Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "12": {
    "tab": "Jonathan A",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-02T21:14:06Z",
+   "next_scrape": "2026-12-03T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-02T21:02:31Z"
+ "updated": "2026-12-02T21:17:31Z"
 }
