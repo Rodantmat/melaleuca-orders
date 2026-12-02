@@ -13,8 +13,11 @@ for n in which:
             summary.append((n, k, "NO PLAN", [])); continue
         print("=" * 30, "tab", n, "set", k, time.strftime("%H:%M:%S"), flush=True)
         try:
-            p = subprocess.run([sys.executable, "melaleuca_fill.py", n, "--lab", "--nofinal", "--plan=" + f], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=1500, text=True, errors="replace")
+            p = subprocess.run([sys.executable, "-u", "melaleuca_fill.py", n, "--lab", "--nofinal", "--plan=" + f], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=900, text=True, errors="replace")
             out, rc = p.stdout, p.returncode
+        except subprocess.TimeoutExpired as e:
+            so = e.stdout.decode("utf-8", "replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
+            out, rc = so + "\nTIMEOUT after 900 s", 99
         except Exception as e:
             out, rc = "EXC %s" % e, 99
         print(out, flush=True)
