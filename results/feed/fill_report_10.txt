@@ -1,0 +1,90 @@
+signed in as Liz C | plan: 40 lines, TOTAL points 147.0 cost 367.94
+  variant: Haircare - Original Shampoo - 8oz (R289L) -> 4118  only variant: Melaleuca® Original Shampoo  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+  variant: Renew - Lotion - 20oz (R480H) -> 6600  only variant: Value Size Renew  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+  variant: Soap Bar - Gold Bar (R683H) -> 117  only variant: Gold Bar  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+actions: 22 | offer lines: 4 | problems: 0
+  added [pack] 5018 x1 2-pack: Ecosense - Diamond Brite - 25 Loads 
+  added [single] 33022 x1 Ecosense - Prespot Instant Stain Remover - 3-Pack 
+  added [single] 33961 x1 Ecosense - Revive - Original with Bottle 
+       choice: Ecosense - Revive - Original with Bottle -> Original Fragrance (0.49)
+  added [single] 20064 x1 Haircare - Affinia Volume Conditioner 
+  added [single] 20063 x1 Haircare - Affinia Volume Shampoo 
+  added [single] 4118 x1 Haircare - Original Shampoo - 8oz 
+  added [single] 4914 x1 Koala Pals - Body Wash 
+  added [single] 42999 x1 Mela-Pharmacy - Pain A Trate - Ultra 
+  added [single] 2155 x1 Mela-Pharmacy - Phytomega 
+  added [single] 6600 x1 Renew - Lotion - 20oz 
+  added [single] 117 x1 Soap Bar - Gold Bar 
+  added [pack] 190 x1 DEOD pack 1/1: Deodorant - Herbal, finia Sweet Cream an 
+       choice: Deodorant - Affinia Sweet Cream and Willow -> Affinia Sweet Cream & Willow (0.99)
+       choice: Deodorant - Affinia Sweet Cream and Willow -> Affinia Sweet Cream & Willow (0.99)
+       choice: Deodorant - Herbal -> Herbal (10.0)
+  added [pack] 34913 x1 CLEAN pack 1/1: Ecosense - Mela-magic - 16oz, Ecosense  
+       choice: Ecosense - Harvest Pure - 8oz -> Harvest Pure™ Fruit And Vegetable Wash (10.0)
+       choice: Ecosense - Mela-magic - 16oz -> MelaMagic Heavy-Duty Cleaner (10.0)
+       choice: Ecosense - No Work - 8oz -> No Work Daily Shower Cleaner (10.0)
+       choice: Ecosense - Tub and Tile - 8oz -> Tub & Tile Bathroom Cleaner (10.0)
+  added [pack] 5026 x1 F252 pack 1/1: Brite - 16oz - Apple Scented, Brite - 16 
+       choice: EcoSense - Lemon Brite - 16oz - Apple Scented -> Apple (0.98)
+       choice: EcoSense - Lemon Brite - 16oz - Lemon Scented -> Lemon (0.98)
+       choice: EcoSense - Lemon Brite - 16oz - Tropical Scented -> Tropical (0.98)
+  added [pack] 8911 x1 SGD2 pack 1/1: Ecosense - Sol U Guard 
+  added [pack] 590 x1 F264 pack 1/1:  - MelaBoost - Island Breeze, - MelaBoos 
+       choice: Laundry - MelaBoost - Island Breeze -> MelaBoost - Island Breeze (0.99)
+       choice: Laundry - MelaBoost - Mountain Fresh -> MelaBoost - Mountain Fresh (0.99)
+  added [pack] 5019 x1 F294 pack 1/1:  Melapower - Garden Lavender, dry - Mela 
+       choice: Laundry - Melapower - Garden Lavender -> Regular: Garden Lavender (0.98)
+       choice: Laundry - MelaPower - Scent Free -> Regular: Scent Free  (0.98)
+  added [pack] 5684 x1 ACT2 pack 1/1: acy - Activate-C - Raspberry, armacy - A 
+       choice: Mela-Pharmacy - Activate-C - Orange -> Activate-C Immune Complex Drink: Orange (10.0)
+       choice: Mela-Pharmacy - Activate-C - Raspberry -> Activate-C Immune Complex Drink: Raspberry (10.0)
+  added [pack] 410 x1 VITP pack 1/1:  - Vitality Calcium Complete, Mela-Pharm 
+  added [pack] 49630 x1 ECZ2 pack 1/1: w - Eczema Treatment - 1.7oz 
+  added [pack] 7911 x1 F650 pack 1/1: des - Lip Balm - Pina Colada, p Balm - C 
+       choice: Sun Shades - Lip Balm - Cranberry Tangerine -> Cranberry Tangerine (0.98)
+       choice: Sun Shades - Lip Balm - Mountain Mist -> Mountain Mint (0.49)
+       choice: Sun Shades - Lip Balm - Pina Colada -> Pina Colada (0.98)
+  added [pack] 43987 x1 TOOTH pack 1/1:  - Koala Pals - Berrylicious, hcare - C 
+       choice: Toothcare - Classic - Fresh Mint -> Classic Fresh Mint - Fluoride-Free (0.83)
+       choice: Toothcare - Koala Pals - Apple -> Apple - Fluoride-Free (0.71)
+       choice: Toothcare - Koala Pals - Berrylicious -> Berrylicious +Fluoride (0.87)
+cart before the offers: 22 items, 147 points
+offers on the page: 26
+     offer card 60271 | promo 2013901 | Mint Chocolate GC Control
+     offer card 4243 | promo 2013922 | Save $2.30 - $8.00 on EcoSense wipes 3-Pack!
+     offer card 64057 | promo 2013930 | Save $20.00 on Peak Performance Nutrition Pack!
+     offer card 1954 | promo 2013925 | Save $4.00 on Sun Valley Foaming Hand Soap 3-pack! (Pumps Sold Separately)
+     offer card 2475 | promo 2013929 | Buy two tubes of Tooth Polish, get one FREE!
+     offer card 39326 | promo 2013971 | Buy one MelaPower HE Mountain Fresh Laundry Detergent, get one for $5.99!
+     offer card 39732 | promo 2013916 | Buy one PreSpot Concentrate, get one for $1.99!
+     offer card 3012 | promo 2013918 | Save $8.00 on Breath-Away Essential Oil Mouth Rinse 2-Pack!
+     offer card 3039 | promo 2013906 | Save $11.00 on ProFlex Shake 2-Pack!
+     offer card 9426 | promo 2013909 | Save $75.00 on your choice of two Sei Bella Advanced Microbiome Support Skin Car
+     offer card 3737 | promo 2013928 | Save $10.00 on NutraTherm Fat Burner!
+     offer card 6156 | promo 2013926 | Save $7.35 on Sustain Active Hydration Value Size!
+     offer card 69389 | promo 2013911 | Save $5.00 on Methyl B Complex 2-Pack!
+     offer card 39072 | promo 2013917 | Save $3.00 on MelaMagic Heavy-Duty Cleaner 2-Pack!
+     offer card 79973 | promo 2013927 | Save $9.50 - $15.00 on a Sei Bella Moisturizer - Cream or Lotion!
+     offer card 9491 | promo 2013923 | Save $3.50 on T36-C5 Melaleuca Oil 1 oz
+     offer card 49940 | promo 2013915 | Save $4.50 on Renew Hand Wash 2-Pack! (pumps sold separately)
+     offer card 64206 | promo 2013914 | Save $12.00 on Vitality for Life Collagen Boost!
+     offer card 3878 | promo 2013913 | Save $8.00 - $9.50 on Sei Bella Hair Treatment!
+     offer card 202 | promo 2013921 | Buy one MelaGel, get one for $1.99!
+     offer card 59758 | promo 2013910 | Save $11.00 on Pure Lavender and Pure Peppermint!
+     offer card 8216 | promo 2013919 | Save $3.00 on Tough & Tender All-Purpose Cleaner 2-Pack!
+     offer card 4251 | promo 2013920 | Buy one Renew Body Wash, get one for $1.99!
+     offer card 8195 | promo 2013912 | Buy one Sol-U-Guard Botanical, get one for $2.99!
+     offer card 5563 | promo 2013924 | Save $4.00 on MelaBrite Plus Oxi 2-Pack!
+     offer card 69222 | promo 2013970 | Save $5.00 on K2-D3 Optimal Calcium Delivery Smart Chew!
+  added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+  added offer 39732 x1 Buy one PreSpot Concentrate, get one for $1.99! 
+  added offer 4251 x1 Buy one Renew Body Wash, get one for $1.99! 
+  added offer 49940 x1 Save $4.50 on Renew Hand Wash 2-Pack! (pumps sold separ 
+  credit  : Credit 1 -> box 'Buy with Loyalty Shopping Dollars' ticked on Haircare - Original Shampoo - 8oz
+  credit  : Credit 2 -> box 'Buy with Loyalty Shopping Dollars' ticked on Mela-Pharmacy - Phytomega
+
+CART NOW: 26 items | 147 points | gross 367.94 | net 357.52 | discount 0
+SHEET   : 147 points count for the limit (TOTAL row: 147) + 17 points of credit items | cost of all lines 367.94
+CREDIT  : $10.42 of loyalty dollars used by the cart
+RESULT  : points MATCH | cost MATCH
+  every line of the cart equals the sheet.
