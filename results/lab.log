@@ -1,0 +1,49 @@
+PROXY PREFLIGHT: OK
+============================== tab 5 set 1 19:16:17
+19:16:17   proxy port 10005 | location: cr.ca;city.toronto
+19:16:54   saved debug/noform_Alexandra_S_10005.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:16:54 sign-in attempt 1 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:16:54   proxy port 10205 | location: cr.ca;city.toronto
+19:17:31   saved debug/noform_Alexandra_S_10205.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:17:31 sign-in attempt 2 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:17:31   proxy port 10305 | location: cr.ca
+19:18:07   saved debug/noform_Alexandra_S_10305.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:18:07 sign-in attempt 3 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:18:07   proxy port 10405 | location: cr.ca
+19:18:44   saved debug/noform_Alexandra_S_10405.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:18:44 sign-in attempt 4 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:18:44   proxy port 10505 | location: cr.ca
+19:19:22   saved debug/noform_Alexandra_S_10505.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:19:22 sign-in attempt 5 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:19:22   proxy port 10605 | location: cr.ca
+19:20:20   saved debug/noform_Alexandra_S_10605.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:20:20 sign-in attempt 6 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:20:20   proxy port 10705 | location: cr.ca
+19:20:55   saved debug/noform_Alexandra_S_10705.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:20:55 sign-in attempt 7 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+19:20:55   proxy port 10805 | location: cr.ca
+19:21:32   saved debug/noform_Alexandra_S_10805.png | page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%2fauthorize%2fcallb | Skip to Main Navigation Skip to main content Skip to Footer Product Store Our Story R3 Riverbend Ranch Menu Categories Supplements Cleaning and Laundry Back To 
+19:21:32 sign-in attempt 8 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1676, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+ABORTED: proxy/sign-in problem - stopping at once so no more traffic is spent
+
+############################## SUMMARY
+TAB 5 SET 1 FAIL rc=1
+      19:16:54 sign-in attempt 1 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:17:31 sign-in attempt 2 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:18:07 sign-in attempt 3 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:18:44 sign-in attempt 4 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:19:22 sign-in attempt 5 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:20:20 sign-in attempt 6 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:20:55 sign-in attempt 7 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      19:21:32 sign-in attempt 8 failed: the sign-in form did not appear (page: https://ca.melaleuca.com/account/signin?ReturnUrl=%2fconnect%
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
