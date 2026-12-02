@@ -1,0 +1,128 @@
+PROXY PREFLIGHT: OK
+============================== tab 5 set 1 19:24:34
+19:24:35   proxy port 10005 | location: cr.ca;city.toronto
+19:25:12 signed in as Alexandra S | plan: 41 lines, TOTAL points 146.0 cost 354.7
+19:25:28   category supplements: 0 families known
+19:25:44   category cleaning-and-laundry: 0 families known
+19:26:00   category cleaning-and-laundry/cleaning: 0 families known
+19:26:16   category cleaning-and-laundry/laundry: 0 families known
+19:26:32   category personal-care: 0 families known
+19:26:49   category beauty: 0 families known
+19:27:05   category healthy-foods-and-drinks: 0 families known
+19:27:21   category medicines-and-treatments: 0 families known
+19:27:37   category home-fragrance: 0 families known
+19:27:53   category essential-oils: 0 families known
+19:28:09   category member-savings-pack: 0 families known
+19:28:26   category new-products: 0 families known
+19:28:42   category extra-savings: 0 families known
+19:28:58   category featured-this-month: 0 families known
+19:29:14   category curated-collections: 0 families known
+19:29:51   category supplements: 0 families known
+19:30:07   category cleaning-and-laundry: 0 families known
+19:30:23   category cleaning-and-laundry/cleaning: 0 families known
+19:30:39   category cleaning-and-laundry/laundry: 0 families known
+19:30:55   category personal-care: 0 families known
+19:31:12   category beauty: 0 families known
+19:31:28   category healthy-foods-and-drinks: 0 families known
+19:31:44   category medicines-and-treatments: 0 families known
+19:32:00   category home-fragrance: 0 families known
+19:32:17   category essential-oils: 0 families known
+19:32:33   category member-savings-pack: 0 families known
+19:32:49   category new-products: 0 families known
+19:33:05   category extra-savings: 0 families known
+19:33:21   category featured-this-month: 0 families known
+19:33:37   category curated-collections: 0 families known
+19:33:37   variant: Ecosense - Sol-U-Mel - Lemon Blossom - 8oz (R642L) -> NOT RESOLVED: family 642 not found in the store
+19:34:03   category supplements: 0 families known
+19:34:19   category cleaning-and-laundry: 0 families known
+19:34:35   category cleaning-and-laundry/cleaning: 0 families known
+19:34:52   category cleaning-and-laundry/laundry: 0 families known
+19:35:08   category personal-care: 0 families known
+19:35:24   category beauty: 0 families known
+19:35:40   category healthy-foods-and-drinks: 0 families known
+19:35:56   category medicines-and-treatments: 0 families known
+19:36:12   category home-fragrance: 0 families known
+19:36:28   category essential-oils: 0 families known
+19:36:44   category member-savings-pack: 0 families known
+19:37:00   category new-products: 0 families known
+19:37:16   category extra-savings: 0 families known
+19:37:32   category featured-this-month: 0 families known
+19:37:48   category curated-collections: 0 families known
+19:37:48   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
+19:38:25   category supplements: 0 families known
+19:38:41   category cleaning-and-laundry: 0 families known
+19:38:57   category cleaning-and-laundry/cleaning: 0 families known
+19:39:14   category cleaning-and-laundry/laundry: 0 families known
+19:39:29   category personal-care: 0 families known
+
+TIMEOUT after 900 s
+============================== tab 5 set 2 19:39:34
+19:39:35   proxy port 10005 | location: cr.ca;city.toronto
+19:40:06 signed in as Alexandra S | plan: 41 lines, TOTAL points 147.0 cost 363.0
+19:40:23   category supplements: 0 families known
+19:40:39   category cleaning-and-laundry: 0 families known
+19:40:55   category cleaning-and-laundry/cleaning: 0 families known
+19:41:11   category cleaning-and-laundry/laundry: 0 families known
+19:41:28   category personal-care: 0 families known
+19:41:44   category beauty: 0 families known
+19:42:00   category healthy-foods-and-drinks: 0 families known
+19:42:16   category medicines-and-treatments: 0 families known
+19:42:33   category home-fragrance: 0 families known
+19:42:49   category essential-oils: 0 families known
+19:43:05   category member-savings-pack: 0 families known
+19:43:21   category new-products: 0 families known
+19:43:37   category extra-savings: 0 families known
+19:43:53   category featured-this-month: 0 families known
+19:44:09   category curated-collections: 0 families known
+19:44:31   category supplements: 0 families known
+19:44:47   category cleaning-and-laundry: 0 families known
+19:45:03   category cleaning-and-laundry/cleaning: 0 families known
+19:45:19   category cleaning-and-laundry/laundry: 0 families known
+19:45:36   category personal-care: 0 families known
+19:45:52   category beauty: 0 families known
+19:46:08   category healthy-foods-and-drinks: 0 families known
+19:46:24   category medicines-and-treatments: 0 families known
+19:46:40   category home-fragrance: 0 families known
+19:46:56   category essential-oils: 0 families known
+19:47:12   category member-savings-pack: 0 families known
+19:47:28   category new-products: 0 families known
+19:47:44   category extra-savings: 0 families known
+19:48:01   category featured-this-month: 0 families known
+19:48:17   category curated-collections: 0 families known
+19:48:17   variant: Ecosense - Sol-U-Mel - Lemon Blossom - 8oz (R642L) -> NOT RESOLVED: family 642 not found in the store
+19:48:33   category supplements: 0 families known
+19:48:49   category cleaning-and-laundry: 0 families known
+19:49:05   category cleaning-and-laundry/cleaning: 0 families known
+19:49:22   category cleaning-and-laundry/laundry: 0 families known
+19:49:38   category personal-care: 0 families known
+19:49:55   category beauty: 0 families known
+19:50:11   category healthy-foods-and-drinks: 0 families known
+19:50:27   category medicines-and-treatments: 0 families known
+19:50:43   category home-fragrance: 0 families known
+19:50:59   category essential-oils: 0 families known
+19:51:15   category member-savings-pack: 0 families known
+19:51:31   category new-products: 0 families known
+19:51:47   category extra-savings: 0 families known
+19:52:03   category featured-this-month: 0 families known
+19:52:19   category curated-collections: 0 families known
+19:52:19   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
+19:52:35   category supplements: 0 families known
+19:52:51   category cleaning-and-laundry: 0 families known
+19:53:07   category cleaning-and-laundry/cleaning: 0 families known
+19:53:23   category cleaning-and-laundry/laundry: 0 families known
+19:53:39   category personal-care: 0 families known
+19:53:56   category beauty: 0 families known
+19:54:12   category healthy-foods-and-drinks: 0 families known
+19:54:28   category medicines-and-treatments: 0 families known
+
+TIMEOUT after 900 s
+
+############################## SUMMARY
+TAB 5 SET 1 FAIL rc=99
+      19:25:12 signed in as Alexandra S | plan: 41 lines, TOTAL points 146.0 cost 354.7
+      19:33:37   variant: Ecosense - Sol-U-Mel - Lemon Blossom - 8oz (R642L) -> NOT RESOLVED: family 642 not found in the store
+      19:37:48   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
+TAB 5 SET 2 FAIL rc=99
+      19:40:06 signed in as Alexandra S | plan: 41 lines, TOTAL points 147.0 cost 363.0
+      19:48:17   variant: Ecosense - Sol-U-Mel - Lemon Blossom - 8oz (R642L) -> NOT RESOLVED: family 642 not found in the store
+      19:52:19   variant: Haircare - Original Shampoo - 8oz (R289L) -> NOT RESOLVED: family 289 not found in the store
