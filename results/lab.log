@@ -1,0 +1,445 @@
+20:17:25   proxy port 10007 | location: cr.us;city.losangeles,sandiego,longbeach,anaheim,irvine,santaana,riverside
+HEADERS: ["Order Date:November 20, 2026 Order #:266646841 Total:$440.65 Points:146 Member Savings:$241.43 Track 1Z6Y175E0360238646 1Z6Y175E0360239896 \u22ee Print Order Receipt Return Items Save this order Add order ", "Order Date:October 27, 2026 Order #:265726508 Total:$447.07 Points:148 Member Savings:$234.01 Track 1Z6Y175E0399355063 1Z6Y175E0399355465 \u22ee Print Order Receipt Return Items Save this order Add order t"]
+RECEIPT URL PATH: /receipt?orderId=#########
+RECEIPT LINES (103 of 202):
+  | Earn 6%? back in Loyalty Shopping Dollars on ALL Melaleuca purchases + a $100 Welcome Bonus? with the Melaleuca? Rewards Visa? Card!
+  | Thank you for your order!
+  | Order Date: November 20, 2026
+  | Order Number: 266646841
+  | Shipping Address
+  | Ship MethodGround ($10.42)
+  | $10.42 reimbursed in Loyalty Shopping Dollars
+  | Your Items
+  | $6.99
+  | 3 Points
+  | Qty 1
+  | $6.77
+  | 2 Points
+  | Qty 1
+  | $7.68
+  | 3 Points
+  | Qty 1
+  | $6.99
+  | 3 Points
+  | Qty 1
+  | $23.99
+  | 11 Points
+  | Qty 1
+  | $12.99
+  | 6 Points
+  | Qty 1
+  | $14.18
+  | 6 Points
+  | Qty 1
+  | $3.49
+  | 1 Points
+  | Qty 1
+  | $14.37
+  | 4 Points
+  | Qty 1
+  | $23.46
+  | 9 Points
+  | Qty 1
+  | $7.38
+  | 3 Points
+  | Qty 1
+  | $44.98
+  | 19 Points
+  | Qty 1
+  | $11.58
+  | 4 Points
+  | Qty 1
+  | $11.78
+  | 5 Points
+  | Qty 1
+  | $14.98
+  | 6 Points
+  | Qty 1
+  | $10.38
+  | 5 Points
+  | Qty 1
+  | $42.46
+  | 18 Points
+  | Qty 1
+  | $6.57
+  | 2 Points
+  | Qty 1
+  | $12.77
+  | 5 Points
+  | Qty 1
+  | $35.18
+  | 10 Points
+  | Qty 1
+  | Buy one Replenex Extra Strength, get one for $3.99!
+  | $26.38
+  | 9 Points
+  | Qty 1
+  | Buy one Renew with Pure Lavender, get one Renew 8oz or Renew with Pure Lavender for $1.99!
+  | $12.98
+  | 6 Points
+  | Qty 1
+  | $9.49$0.00
+  | 0 Points
+  | Qty 1
+  | Loyalty Shopping Dollars Used
+  | $30.19$29.26
+  | 0 Points
+  | Qty 1
+  | Loyalty Shopping Dollars Used
+  | Buy one Pain-A-Trate, get one for $2.49!
+  | $13.18
+  | 6 Points
+  | Qty 1
+  | Love the products in this order? Make it your Customized Backup Order
+  | Loyalty Shopping Dollars
+  | To Spend: $10.42
+  | Earned On This Order: $10.42
+  | ORDER SUMMARY
+  | Item Total$411.19
+  | Loyalty Shopping Dollars
+  | used this order-$10.42
+  | Shipping & Handling$10.42*
+  | Sales Tax$29.46
+  | Total$440.65
+  | Points146
+  | you saved $241.43
+  | * Shipping back in Loyalty Shopping Dollars
+  | $10.42
+API GET https://www.melaleuca.com/api/receipt/#?sc_itemid=%7BBE#-DDD7-4BDB-BE05-F51FB0665CFF%7D&sc_lang=en-US&sc_site=productstoreUs
+ Success = True
+ ErrorMessages -> list 0
+ Data -> dict 
+   AppliedDate = None
+   AppliedDateText = None
+   OrderDate = 2026-11-20T00:00:00
+   FormattedOrderDate = November 20, 2026
+   OrderNumber = 266646841
+   OrderType = Normal
+   OrderSubType = Regular
+   OrderEntryDate = 2026-11-20T00:26:48.017
+   FormattedOrderEntryDate = November 20, 2026
+   IsOrderBackdated = False
+   HideBuoLink = False
+   OrderDateText = 11/20/2026 12:00:00 AM
+   OrderStatus = Shipped
+   OrderStatusLabel = Shipped
+   ShipToAddress -> dict 
+     DeliveryInstructions = Leave in Parcel Pending or Ranger
+     Suburb = None
+     Country = US
+     IsDefault = False
+     WarehouseId = None
+     ShippingLocation = 14615 Otay Lakes Rd
+     Colony = None
+     LastVerifiedDateTime = 0001-01-01T00:00:00
+   PreferredMemberSavings = 241.43
+   FormattedPreferredMemberSavings = $241.43
+   Items -> list 25
+     Quantity = 1
+     InoItemMessage = None
+     Price = 6.99
+     FormattedPrice = $6.99
+     Points = 3.0
+     FamilyID = 88
+     ConfigurationSkus -> list 0
+     PromotionId = 0
+     PromotionGroup = None
+     Sku = 5612
+     Category = Cleaning and Laundry
+     Title = Clean & Gleam? 12x Floor Cleaner
+     Image -> dict 
+       Src = //cdnsc1.melaleuca.com/cdn-cgi/image/width=500height=500,qua
+       Url = //cdnsc1.melaleuca.com/cdn-cgi/image/width=500height=500,qua
+       Alt = Clean & Gleam? 12x Floor Cleaner
+     UnitOfMeasureType = fl. oz.
+     UnitOfMeasureValue = 8.0
+     Accessories -> list 1
+       Sku = 5605
+     PriceRange -> dict 
+       MinRegularPrice = $10.00
+       RawMinRegularPrice = 10.0
+       MaxRegularPrice = $10.00
+       RawMaxRegularPrice = 10.0
+       ShowRangeForRegularPrice = False
+       MinPreferredPrice = $6.99
+       RawMinPreferredPrice = 6.99
+       MaxPreferredPrice = $6.99
+       RawMaxPreferredPrice = 6.99
+       MaxPreferredCommitmentPrice = None
+       RawMaxPreferredCommitmentPrice = 0.0
+       PrimaryMinRegularPrice = $10.00
+       PrimaryRawMinRegularPrice = 10.0
+       PrimaryMaxRegularPrice = $10.00
+       PrimaryRawMaxRegularPrice = 10.0
+       PrimaryMinPreferredPrice = $6.99
+       PrimaryRawMinPreferredPrice = 6.99
+       PrimaryMaxPreferredPrice = $6.99
+       PrimaryRawMaxPreferredPrice = 6.99
+       SecondaryMinRegularPrice = $10.90
+       SecondaryRawMinRegularPrice = 10.9
+       SecondaryMaxRegularPrice = $10.90
+       SecondaryRawMaxRegularPrice = 10.9
+       SecondaryMinPreferredPrice = $7.59
+       SecondaryRawMinPreferredPrice = 7.59
+       SecondaryMaxPreferredPrice = $7.59
+       SecondaryRawMaxPreferredPrice = 7.59
+       ShowRangeForPreferredPrice = False
+       MinPoints = 3
+       RawMinPoints = 3.0
+       MaxPoints = 3
+       RawMaxPoints = 3.0
+       ShowRangeForPoints = False
+       PreferredMemberSavings = $3.01
+       RawPreferredMemberSavings = 3.01
+       PrimaryPreferredMemberSavings = $3.01
+       PrimaryRawPreferredMemberSavings = 3.01
+       SecondaryPreferredMemberSavings = $3.31
+       SecondaryRawPreferredMemberSavings = 3.31
+       PackSavings = $0.00
+       HasPackSavings = False
+       HasMultiplePacks = False
+       OriginalRegularPricePerUnit = None
+       OriginalPreferredPricePerUnit = None
+       ConcentratedRegularPricePerUnit = None
+       ConcentratedPreferredPricePerUnit = None
+       DilutedRegularPricePerUnit = None
+       DilutedPreferredPricePerUnit = None
+       OriginalPPUMeasurementType = 
+       ConcentratedPPUMeasurementType = 
+       DilutedPPUMeasurementType = 
+       OriginalPriceNonMember = None
+       OriginalPriceMember = None
+       MinPointsFormatted = None
+       MaxPointsFormatted = None
+     CanAddToCart = True
+     IsErpDateValid = True
+     IsOffSale = True
+     IsPermanentlyUnavailable = False
+     HasReducedTaxRate = False
+     OffSaleTitle = Temporarily Unavailable
+     KitType = NotAKit
+     LsdDollarsUsed = $0.00
+     LsdAdjustedPrice = $0.00
+     ConvenienceCertificateDollarsUsed = $0.00
+     ConvenienceCertificateAdjustedPrice = $0.00
+     WelcomeProgramLsdAdjustedPrice = 0.0
+     WelcomeProgramLsdUsed = None
+     FormattedWelcomeProgramLsdAdjustedPrice = None
+     FormattedWelcomeProgramLsdUsed = None
+     SelectionOptions -> list 0
+     IsRestrictedPack = False
+     AdditionalLabel = 
+     GiftType = None
+     TaxRate = 0.0
+     ShowAsterisk = False
+     SizeLabel = None
+     ShowFree = False
+     HasEarnedIncentive = False
+     StrikeThroughPrice = 0.0
+     StrikeThroughPriceFormatted = $0.00
+   PackageInformation -> list 2
+     TrackingDateString = Nov 20
+     EstimatedArrivalDateFromString = None
+     EstimatedArrivalDateToString = None
+     DeliveredDateString = None
+     TrackingNumber = 1Z6Y175E0360238646
+     TrackingDate = 2026-11-20T13:00:15.167
+     TrackingUrl = https://www.ups.com/track?loc=en_US&tracknum=1Z6Y175E0360238
+     Carrier = UPS
+     EstimatedArrivalDateFrom = None
+     EstimatedArrivalDateTo = None
+     DeliveredDate = None
+     ShipDate = 2026-11-20T11:22:20.913
+     FormattedShipDate = November 20, 2026
+     PackageInformationID = None
+     ShipMethod = Ground
+     HideCarrier = True
+     HasTrackingInformation = True
+     IsCVS = False
+   Summary -> dict 
+     SalesTax = 29.46
+     ItemCount = 25
+     CartGrossTotal = 411.19
+     CartNetTotal = 440.65
+     ReferralDiscountAmount = 0.0
+     FormattedReferralDiscountAmount = $0.00
+     ReferralDiscountPercentage = 0.0
+     FormattedSalesTax = $29.46
+     FormattedCartGrossTotal = $411.19
+     FormattedCartNetTotal = $440.65
+     ShipMethodQuote = 10.42
+     FormattedShipMethodQuote = $10.42
+     VatTax = 0.0
+     FormattedVatTax = $0.00
+     Total = None
+     FormattedTotal = $440.65
+     Points = 146.0
+     CommitmentEarned = 146.0
+     PreferredSavings = 241.43
+     FormattedPreferredSavings = $241.43
+     FormattedPreferredGrossTotal = $241.43
+     LoyaltyShoppingDollars -> dict 
+       Used = 10.42
+       Earned = 0.0
+       Balance = 0.0
+       NewBalance = 0.0
+       LsdExpiringInCurrentMonth = 0.0
+       AvailableToSpend = 10.42
+       AvailableToActivate = 0.0
+       FormattedAvailableToSpend = $10.42
+       FormattedAvailableToActivate = $0.00
+       FormattedUsed = $10.42
+       FormattedEarned = $0.00
+       FormattedBalance = $0.00
+       FormattedNewBalance = $0.00
+       FormattedLsdExpiringInCurrentMonth = $0.00
+       EarnedShippingOnUs = 10.42
+       EarnedThisOrder = 10.42
+       ExpiringThisMonth = 0.0
+       EarnedNonSkuGift = 0.0
+       FormattedEarnedShippingOnUs = $10.42
+       FormattedEarnedThisOrder = $10.42
+       FormattedExpiringThisMonth = $0.00
+       FormattedEarnedNonSkuGift = None
+     LsdRedemptionFee = None
+     ConvenienceCertificates -> dict 
+       Used = 0.0
+       Balance = 0.0
+       FormattedUsed = $0.00
+       FormattedBalance = $0.00
+     WelcomeProgramLsdAvailable -> dict 
+       Used = 0.0
+       FormattedUsed = $0.00
+       Available = 0.0
+       FormattedBalance = $0.00
+       YouPay = None
+       FormattedYouPay = None
+       IsUserInWelcomeProgram = False
+     CreditOnAccount -> dict 
+       Balance = 0.0
+       Used = 0.0
+       FormattedUsed = $0.00
+       FormattedBalance = $0.00
+     Discount = 0.0
+     FormattedDiscount = $0.00
+     Commitment = $146.00
+     ShippingOnUsRates -> dict 
+       CurrentOffer -> dict 
+         MinPoints = 44
+         MaxPoints = 10000
+         PercentageRate = 100
+         ReimbursementValue = 10.42
+         SortOrder = 0
+         PointsUntilThreshold = 0
+         FormattedPercentageRate = 100%
+         FormattedReimbursementValue = $10.42
+         WillEarn = True
+       AvailableOffers -> list 0
+     ShippingOnUsEnabled = True
+     FromOrderFlow = False
+     ShippingOnUsMarker = *
+     ShowShippingOnUsMarker = True
+     TaxGroupTotal = None
+     TaxGroups -> list 0
+     ServiceTaxes -> list 0
+     TaxBaseRate = 0.0
+     NonSkuPromotions -> list 0
+   ShipMethodQuote = 0.0
+   FormattedShipMethodQuote = $10.42
+   PayMethods -> list 1
+     ExpirationDisplay = 
+     ExpiresSoon = False
+     PayMethodImage -> dict 
+       Url = https://cdnsc1.melaleuca.com/na/images/atoms/card-icon-maste
+       Alt = master
+     Expired = False
+     RoutingNumber = None
+     CustomerId = 0
+     PayMethodId = 1030039748
+     PayMethodType = MasterCard
+     LastFourDigitsOfAccount = 6868
+     PayMethodDefaults -> list 0
+     PayMethodDirection = None
+     ExpirationDate = None
+     IsMelaleucaCard = False
+     IsOneTimeCard = False
+     CanBeDefault = False
+     ShA1Hash = None
+     BinNumber = None
+     IsEditable = True
+     VirtualAccountNumber = None
+     VirtualAccountExpirationDate = None
+     NeedFurtherPaymentValidation = False
+     CollectionsProcessorType = Adyen
+     IsServicesDefault = False
+     CanBeUsedForRiverbendRanchOrders = False
+     Masking = <span>&middot;&middot;&middot;&middot;</span><text>&nbsp;</t
+     MaskingCondensed = <span>&middot;&middot;&middot;&middot;</span><text>&nbsp;</t
+     CanBeUsedForOwingBalance = False
+     PersonalIncomeIssueNumber = 6198946411
+     CashReceipt = None
+     CreditCardDescription = 
+     AllowedForInstallment = None
+     CardId = None
+     IsJapanPostBank = False
+     Installment = 0
+     InterestFreePeriod = 0
+     CanUseOnMultipleOrders = False
+     MinimumInstallmentAmount = None
+     PartnerPaymentReferenceUrl = www.google.com
+     PartnerPaymentReferenceUrlText = How to
+     CardIssuerDescription = None
+     PreAuthStatus = False
+     PartnerCompanyCode = None
+     CanBeDeleted = True
+     Timestamp = 0001-01-01T00:00:00
+   IsRapDeposit = False
+   CountryInitial = US
+   CanAddToBackupOrder = True
+   IsUnpaid = False
+   IsCancel = False
+   ConfirmationTitle = Thank you for your order!
+   ConfirmationSubTitle = A confirmation email was sent to <span class="text-xl font-b
+   CanBeCancel = False
+   ShowBackupOrderCard = True
+   NewLoyaltySOU = False
+   SUOMoreDetails = None
+   SUODetails = 
+   ShippingOnUsLink -> dict 
+     Url = 
+     Text = 
+     Target = 
+   UserFlags -> dict 
+     IsGuestShoppingEnabled = False
+     IsGuest = False
+     IsAuthenticated = True
+     ViewLists = True
+     ViewMemberPricing = True
+     ViewPoints = True
+     ViewPointsHighlight = False
+     LVIPStatus = None
+     CanPurchaseRestrictedPacks = True
+     ShowMarketingExecutiveTitle = False
+     ShowLoyaltyStatus = False
+     ShowLSDBalance = False
+     ShowMemberStatus = False
+     ShowPurchaseCommitment = False
+     UnAuthenticateCustomerHidePrices = False
+     IsGrowUser = False
+   CanBePaid = False
+   IsXmlInvoiceEligible = False
+   Country = UnitedStates
+   Guis -> list 0
+   EstimatedDeliveryDate = None
+   EInvoice = None
+   HideOrderHistoryProductPoints = False
+   HasACHDelay = True
+   HideReceiptCommitment = False
+   ShowDiscountEarnedReminder = False
+API GET https://www.melaleuca.com/api/receipt/cfdi?sc_itemid=%7BBE#-DDD7-4BDB-BE05-F51FB0665CFF%7D&sc_lang=en-US&sc_site=productstoreUs&OrderDate=2026-11-20T0
+ Success = True
+ ErrorMessages -> list 0
+ Data -> dict 
+   CanShow = False
+   CanRequest = False
+   IsDuplicateRequest = False
