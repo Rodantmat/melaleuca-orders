@@ -1,4 +1,4 @@
-# 2026-12-02T07:47:30Z  reprice  success  run 46834058306
+# 2026-12-02T11:29:05Z  reprice  success  run 46869718541
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,20 +13,21 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 76 products
 seller id found
-decided 159 products: {'hold': 150, 'down': 6, 'up': 3} ; applied this run: 1
+decided 159 products: {'hold': 149, 'down': 8, 'up': 2} ; applied this run: 2
   9P-4ZS7-QV81 down 37.21 -> 36.09  drought/surplus: 4 days without sale (limit 30), 360 days of supply | SHADOW (not applied)
   ME0111 down 28.99 -> 28.12  drought/surplus: 21 days without sale (limit 30), 240 days of supply | SHADOW (not applied)
   ME0125 down 52.24 -> 50.67  drought/surplus: 5 days without sale (limit 30), 80 days of supply; market price 50.47 | SHADOW (not applied)
+  ME0266 down 42.92 -> 41.95  no stock, market (Buy Box) at 41.98 and we are at 42.92: priced for the market (41.95, floor 36.99) so the uni
   ME1134 up 47.01 -> 51.71  Buy Box owner nearly sold out (owner has 2 left): raise ahead of it to 51.71 | SHADOW (not applied)
   ME1304 up 39.99 -> 43.99  Buy Box owner nearly sold out (owner has 2 left, gone in ~2 days): raise ahead of it to 43.99, below the next 
-  ME1409 up 51.86 -> 61.84  no stock, rival Buy Box at 61.87: price follows it (61.84) so the next units sell higher
   ME1410 down 29.99 -> 29.09  drought/surplus: 16 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
   ME1414 down 49.54 -> 48.05  drought/surplus: 1 days without sale (limit 30), 330 days of supply | SHADOW (not applied)
+  ME1646 down 44.96 -> 43.97  no stock, market (Buy Box) at 44.00 and we are at 44.96: priced for the market (43.97, floor 33.84) so the uni
   ME1833 down 37.78 -> 36.65  drought/surplus: 15 days without sale (limit 30), 90 days of supply | SHADOW (not applied)
-units to sell 1538 | cost paid 12229 | at your listed prices 50144 | net payout base 34127 | net payout conservative 29400
-Counter({'OK': 88, 'STOP buying': 24, 'BUY LESS': 23, 'BUY MORE': 16, 'STOP buying - no sales 90d': 15, 'BUY': 8})
-market depth for 154 products: {'LOW': 94, 'MEDIUM': 45, 'HIGH': 15}
-bb intel: 142 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 116, ('different seller', 'different price'): 23, ('different seller', 'same price'): 3}
+units to sell 1534 | cost paid 12195 | at your listed prices 50001 | net payout base 34028 | net payout conservative 29325
+Counter({'OK': 89, 'STOP buying': 24, 'BUY LESS': 22, 'BUY MORE': 16, 'STOP buying - no sales 90d': 15, 'BUY': 8})
+market depth for 154 products: {'LOW': 93, 'MEDIUM': 46, 'HIGH': 15}
+bb intel: 142 ASINs, we own the box in 36% of web scans; API vs web: {('same seller', 'same price'): 120, ('different seller', 'different price'): 19, ('different seller', 'same price'): 3}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 14, 'DROP-CANDIDATE': 4, 'WATCH': 9, 'HOLD': 57} | restock alerts 11 (profit at risk $391/month) | rival alerts 26 | outcomes 164
+reports: rival stock hints {'WAIT': 14, 'DROP-CANDIDATE': 5, 'WATCH': 9, 'HOLD': 57} | restock alerts 11 (profit at risk $391/month) | rival alerts 25 | outcomes 164
