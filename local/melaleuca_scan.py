@@ -52,6 +52,9 @@ class Session:
         self.port = None
         self.bytes = 0
         self.by = {}
+        self.static = {}
+        self.cache_hits = 0
+        self.cache_saved = 0
         self.last = {}
         self.json_log = []                        # (url, parsed json) of the api calls, for the coupon discovery
         kw = {}
@@ -104,18 +107,44 @@ class Session:
                 "tiktok", "snapchat", "linkedin", "pinterest", "criteo", "optimizely", "newrelic", "nr-data", "bing.com", "adsrvr", "taboola", "outbrain",
                 "quantserve", "scorecardresearch", "fullstory", "mouseflow", "crazyegg", "hubspot", "marketo", "mpulse", "akamai-rum", "sentry.io", "datadoghq")
 
+    TRACKERS2 = ("appdynamics", "smartlook", "powerreviews", "typekit")      # not needed to read offers / fill the cart
+    CACHE_HOSTS = ("melaleuca.com", "melaleuca.net")
+
+    def _cached(self, route):
+        """static files (scripts / styles) are fetched ONCE per run and served from memory afterwards. The memory dies with the run, so a new
+        month's site release is always picked up fresh - nothing is ever kept between runs."""
+        rq = route.request
+        try:
+            if rq.method == "GET" and rq.resource_type in ("script", "stylesheet"):
+                host = rq.url.split("/")[2] if rq.url.count("/") >= 2 else ""
+                if any(host.endswith(h) for h in self.CACHE_HOSTS):
+                    hit = self.static.get(rq.url)
+                    if hit is not None:
+                        self.cache_hits += 1
+                        self.cache_saved += hit[1]
+                        return route.fulfill(response=hit[0], body=hit[2])
+                    resp = route.fetch()
+                    body = resp.body()
+                    if resp.status == 200 and len(body) < 6000000:
+                        self.static[rq.url] = (resp, len(body), body)
+                    return route.fulfill(response=resp, body=body)
+        except Exception:
+            pass
+        return route.continue_()
+
     def _route(self, route):
         """after sign-in: no pictures, fonts, videos or tracking scripts - they cost proxy traffic and are not needed to read offers"""
         rq = route.request
-        if rq.resource_type in ("image", "media", "font") or any(t in rq.url.lower().split("/")[2] for t in self.TRACKERS if len(rq.url.split("/")) > 2):
+        host = rq.url.lower().split("/")[2] if len(rq.url.split("/")) > 2 else ""
+        if rq.resource_type in ("image", "media", "font") or any(t in host for t in self.TRACKERS) or any(t in host for t in self.TRACKERS2):
             return route.abort()
-        return route.continue_()
+        return self._cached(route)
 
     def _route_login(self, route):
         """during sign-in only pictures and videos are dropped (the security check needs the scripts, fonts and trackers to look normal)"""
         if route.request.resource_type in ("image", "media"):
             return route.abort()
-        return route.continue_()
+        return self._cached(route)
 
     def _on_resp(self, r):
         try:

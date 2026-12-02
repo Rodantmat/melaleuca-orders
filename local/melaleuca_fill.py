@@ -1563,6 +1563,7 @@ def run(n, dry=False, lab=False, final=True, audit=False):
                 say("lab: emptied the cart again:", fl.clear(), "lines")
                 try:
                     say("TRAFFIC of this fill (wire estimate): %.1f MB in %d requests" % (s.bytes / 1048576.0, sum(v[1] for v in s.by.values())))
+                    say("TRAFFIC cache: %d files kept in memory, %d repeat downloads avoided (%.1f MB saved)" % (len(s.static), s.cache_hits, s.cache_saved / 1048576.0))
                     for (kt, kh), (kb, kn) in sorted(s.by.items(), key=lambda x: -x[1][0])[:14]:
                         say("TRAFFIC   %7.1f MB %5d req  %s  %s" % (kb / 1048576.0, kn, kt, kh))
                 except Exception as e_:
