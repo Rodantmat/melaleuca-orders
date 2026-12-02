@@ -51,6 +51,7 @@ class Session:
         self.acct, self.idx, self.cfg = acct, idx, cfg
         self.port = None
         self.bytes = 0
+        self.by = {}
         self.last = {}
         self.json_log = []                        # (url, parsed json) of the api calls, for the coupon discovery
         kw = {}
@@ -119,7 +120,14 @@ class Session:
     def _on_resp(self, r):
         try:
             try:
-                self.bytes += int(r.headers.get("content-length") or 0)
+                try:
+                    z = r.request.sizes()
+                    n = int(z.get("responseBodySize") or 0) + int(z.get("responseHeadersSize") or 0) + int(z.get("requestBodySize") or 0) + int(z.get("requestHeadersSize") or 0)
+                except Exception:
+                    n = int(r.headers.get("content-length") or 0)
+                self.bytes += n
+                k = (r.request.resource_type, r.url.split("/")[2] if r.url.count("/") >= 2 else "?")
+                e = self.by.setdefault(k, [0, 0]); e[0] += n; e[1] += 1
             except Exception:
                 pass
             u = r.url

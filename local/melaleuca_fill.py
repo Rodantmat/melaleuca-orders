@@ -1561,6 +1561,12 @@ def run(n, dry=False, lab=False, final=True, audit=False):
             if lab:
                 s.page.goto(BASE + "/cart?sc_lang=en-US", wait_until="domcontentloaded", timeout=60000)
                 say("lab: emptied the cart again:", fl.clear(), "lines")
+                try:
+                    say("TRAFFIC of this fill (wire estimate): %.1f MB in %d requests" % (s.bytes / 1048576.0, sum(v[1] for v in s.by.values())))
+                    for (kt, kh), (kb, kn) in sorted(s.by.items(), key=lambda x: -x[1][0])[:14]:
+                        say("TRAFFIC   %7.1f MB %5d req  %s  %s" % (kb / 1048576.0, kn, kt, kh))
+                except Exception as e_:
+                    say("TRAFFIC report failed:", str(e_)[:100])
                 return 0
             # ---- 5. everything was done in the hidden window: now open YOUR browser window straight on the checkout screen
             say("")
