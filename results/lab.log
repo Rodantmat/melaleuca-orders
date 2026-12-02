@@ -1,0 +1,420 @@
+============================== tab 1 set 1 08:08:55
+08:08:56   proxy port 10001 | location: cr.ca;city.vancouver
+08:09:44 signed in as David H | plan: 41 lines, TOTAL points 149.0 cost 367.36
+08:10:00   category supplements: 8 families known
+08:10:08   category cleaning-and-laundry: 8 families known
+08:10:16   category cleaning-and-laundry/cleaning: 10 families known
+08:10:24   category cleaning-and-laundry/laundry: 15 families known
+08:10:33   category personal-care: 41 families known
+08:10:41   category beauty: 61 families known
+08:10:49   category healthy-foods-and-drinks: 80 families known
+08:10:57   category medicines-and-treatments: 81 families known
+08:11:04   category home-fragrance: 83 families known
+08:11:17   category essential-oils: 83 families known
+08:11:25   category member-savings-pack: 83 families known
+08:11:33   category new-products: 83 families known
+08:11:41   category extra-savings: 83 families known
+08:11:48   category featured-this-month: 83 families known
+08:11:55   category curated-collections: 83 families known
+08:12:13   variant: Ecosense - Rustic - 8oz - 2-Pack () -> 3427  fixed by variant_overrides.tsv (x2 units): Rustic Touch 8oz 2-Pack = 2 x item 3427
+08:12:31   variant: Haircare - Original Shampoo - 8oz (R289L) -> 4118  only variant: Melaleuca? Original Shampoo  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:12:42   variant: Haircare - Sei Bella Argan Oil and Coconut Shampoo (F3292) -> 5509  Argan Oil & Coconut Moisture Smooth Shampoo (0.62)  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:12:55   variant: Renew - Lotion - 20oz (R480H) -> 6600  only variant: Value Size Renew  - NOTE: the store lists this version as sold out / off sale at the moment; it is tried anyway and NOT replaced by another version
+08:14:49 actions: 25 | offer lines: 3 | problems: 0
+08:14:51   added [single] 30083 x1 Ecosense - Prespot - 8oz with Bottle 
+08:14:51   added [single] 33001 x1 PreSpot? 4x Mixing Spray Bottle for Ecosense - Prespot  
+08:14:51   added [single] 33022 x1 Ecosense - Prespot Instant Stain Remover - 3-Pack 
+08:14:52   added [single] 33961 x1 Ecosense - Revive - Original with Bottle 
+08:14:52        choice: Ecosense - Revive - Original with Bottle -> Original Fragrance (0.49)
+08:14:53   added [single] 3427 x2 Ecosense - Rustic - 8oz - 2-Pack 
+08:14:53   added [single] 20064 x1 Haircare - Affinia Volume Conditioner 
+08:14:54   added [single] 4118 x1 Haircare - Original Shampoo - 8oz 
+08:14:54   added [single] 5509 x1 Haircare - Sei Bella Argan Oil and Coconut Shampoo 
+08:14:54   added [single] 6600 x1 Renew - Lotion - 20oz 
+08:14:55   added [pack] 34913 x1 CLEAN pack 1/1: Ecosense - Mela-magic - 16oz, b and Til 
+08:14:55        choice: Ecosense - Clear Power Glass Cleaner - 8 oz -> Clear Power Glass Cleaner (10.0)
+08:14:55        choice: Ecosense - Harvest Pure - 8oz -> Harvest Pure? Fruit And Vegetable Wash (10.0)
+08:14:55        choice: Ecosense - Mela-magic - 16oz -> MelaMagic Heavy-Duty Cleaner (10.0)
+08:14:55        choice: Ecosense - Tub and Tile - 8oz with Bottle -> Tub & Tile 6x Bathroom Cleaner (10.0)
+08:14:55   added [single] 1217 x1 Tub & Tile? Mixing Spray Bottle for Ecosense - Tub and  
+08:14:55   added [pack] 39172 x1 RINSEG pack 1/1: EcoSense - Rinse Aid - 16oz, e - Diamo 
+08:14:56   added [pack] 5026 x1 F252 pack 1/1: Brite - 16oz - Apple Scented, Brite - 16 
+08:14:56        choice: EcoSense - Lemon Brite - 16oz - Apple Scented -> Apple (0.98)
+08:14:56        choice: EcoSense - Lemon Brite - 16oz - Lemon Scented -> Lemon (0.98)
+08:14:56        choice: EcoSense - Lemon Brite - 16oz - Tropical Scented -> Tropical (0.98)
+08:14:56   added [pack] 8911 x1 SGD2 pack 1/1: Ecosense - Sol U Guard 
+08:14:57   added [pack] 4071 x1 SGW2 pack 1/1: Ecosense - Sol-U-Guard Wipes 
+08:14:57   added [pack] 6277 x1 KPB2 pack 1/1: Koala Pals - Body Wash 
+08:14:57        choice: Koala Pals - Body Wash -> Body Wash (10.0)
+08:14:57        choice: Koala Pals - Body Wash -> Body Wash (10.0)
+08:14:57   added [pack] 590 x1 F264 pack 1/1:  - MelaBoost - Island Breeze, - MelaBoos 
+08:14:57        choice: Laundry - MelaBoost - Island Breeze -> MelaBoost - Island Breeze (0.99)
+08:14:57        choice: Laundry - MelaBoost - Mountain Fresh -> MelaBoost - Mountain Fresh (0.99)
+08:14:58   added [pack] 1151 x1 OXI2 pack 1/1: ndry - Melabrite - Oxi Packs 
+08:14:58   added [pack] 5019 x1 F294 pack 1/1:  Melapower - Garden Lavender, - MelaPowe 
+08:14:58        choice: Laundry - Melapower - Garden Lavender -> Garden Lavender Regular (0.98)
+08:14:58        choice: Laundry - MelaPower - Mountain Fresh -> Mountain Fresh Regular (0.98)
+08:14:58   added [pack] 5027 x1 F298 pack 1/1: Dryer Sheets - Spring Breeze, ft Dryer S 
+08:14:58        choice: Laundry - Melasoft Dryer Sheets - Scent Free -> Scent Free (0.98)
+08:14:58        choice: Laundry - Melasoft Dryer Sheets - Spring Breeze -> Spring Breeze (0.98)
+08:14:59   added [pack] 43978 x1 PAIN pack 1/1: rmacy - Pain A Trate - Ultra 
+08:14:59        choice: Mela-Pharmacy - Pain A Trate - Ultra -> Ultra 85 g (10.0)
+08:14:59        choice: Mela-Pharmacy - Pain A Trate - Ultra -> Ultra 85 g (10.0)
+08:14:59   added [pack] 49630 x1 ECZ2 pack 1/1: w - Eczema Treatment - 1.7oz 
+08:15:00   added [pack] 5048 x1 F55 pack 1/1: Soap Bar - Exfoliating Bar, ap Bar - Pine 
+08:15:00        choice: Soap Bar - Exfoliating Bar -> Exfoliating (0.98)
+08:15:00        choice: Soap Bar - Pineapple Mango Bar -> Pineapple Mango (0.98)
+08:15:00        choice: Soap Bar - Pink Grapefruit Bar -> Pink Grapefruit (0.98)
+08:15:00   added [pack] 7911 x1 F650 pack 1/1: des - Lip Balm - Pina Colada, p Balm - C 
+08:15:00        choice: Sun Shades - Lip Balm - Cranberry Tangerine -> Cranberry Tangerine (0.98)
+08:15:00        choice: Sun Shades - Lip Balm - Mountain Mist -> Mountain Mint (0.49)
+08:15:00        choice: Sun Shades - Lip Balm - Pina Colada -> Pi?a Colada (0.98)
+08:15:01   added [pack] 43987 x1 TOOTH pack 1/1:  - Koala Pals - Berrylicious, hcare - C 
+08:15:01        choice: Toothcare - Classic - Fresh Mint -> Classic Fresh Mint - Fluoride-Free (0.83)
+08:15:01        choice: Toothcare - Exceed - Cinnamon -> Cinnamon - Fluoride-Free (10.0)
+08:15:01        choice: Toothcare - Koala Pals - Berrylicious -> Berrylicious +Fluoride (0.87)
+08:15:02 cart before the offers: 26 items, 149 points
+08:15:19 offers on the page: 25
+08:15:19      offer card 60271 | promo 2013901 | Mint Chocolate GC Control
+08:15:19      offer card 8118 | promo 2013922 | Save $16.00 on Unforgettables 2-Pack!
+08:15:19      offer card 64057 | promo 2013930 | Save $25.00 on Peak Performance Nutrition Pack!
+08:15:19      offer card 1954 | promo 2013925 | Save $5.00 on Sun Valley Foaming Hand Soap 3-pack! (Pumps Sold Separately)
+08:15:19      offer card 2475 | promo 2013929 | Buy two tubes of Tooth Polish, get one FREE!
+08:15:19      offer card 39732 | promo 2013916 | Buy one PreSpot Concentrate, get one for $2.49!
+08:15:19      offer card 3012 | promo 2013918 | Save $9.78 on Breath-Away Essential Oil Mouth Rinse 2-Pack!
+08:15:19      offer card 3039 | promo 2013906 | Save $14.00 on ProFlex Shake 2-Pack!
+08:15:19      offer card 9426 | promo 2013909 | Save $99.00 on your choice of two Sei Bella Advanced Microbiome Support Skin Car
+08:15:19      offer card 3737 | promo 2013928 | Save $13.00 on NutraTherm Fat Burner!
+08:15:19      offer card 6156 | promo 2013926 | Save $9.51 on Sustain Active Hydration Value Size!
+08:15:19      offer card 69389 | promo 2013911 | Save $6.00 on Methyl B Complex 2-Pack!
+08:15:19      offer card 39072 | promo 2013917 | Save $4.00 on MelaMagic Heavy-Duty Cleaner 2-Pack!
+08:15:19      offer card 79973 | promo 2013927 | Save $12.00 - $18.50 on a Sei Bella Moisturizer - Cream or Lotion!
+08:15:19      offer card 9491 | promo 2013923 | Save $4.00 on a 30 mL T36-C5 Melaleuca Oil!
+08:15:19      offer card 49940 | promo 2013915 | Save $6.00 on Renew Hand Wash 2-Pack! (pumps sold separately)
+08:15:19      offer card 64206 | promo 2013914 | Save $15.00 on Vitality for Life Collagen Boost!
+08:15:19      offer card 3878 | promo 2013913 | Save $11.00 - $11.50 on Sei Bella Hair Treatment!
+08:15:19      offer card 202 | promo 2013921 | Buy one MelaGel, get one for $2.49!
+08:15:19      offer card 59758 | promo 2013910 | Save $13.00 on Pure Lavender and Pure Peppermint!
+08:15:19      offer card 8216 | promo 2013919 | Save $4.00 on Tough & Tender All-Purpose Cleaner 2-Pack!
+08:15:19      offer card 4251 | promo 2013920 | Buy one Renew Body Wash, get one for $2.49!
+08:15:19      offer card 8195 | promo 2013912 | Buy one Sol-U-Guard Botanical, get one for $3.74!
+08:15:19      offer card 5563 | promo 2013924 | Save $5.00 on MelaBrite Plus Oxi 2-Pack!
+08:15:19      offer card 69222 | promo 2013970 | Save $6.50 on K2-D3 Optimal Calcium Delivery Smart Chew!
+08:15:26   added offer 39732 x1 Buy one PreSpot Concentrate, get one for $2.49! 
+08:15:32   added offer 4251 x1 Buy one Renew Body Wash, get one for $2.49! 
+08:15:38   added offer 49940 x1 Save $6.00 on Renew Hand Wash 2-Pack! (pumps sold separ 
+08:15:38   credit  : Credit 1 -> box 'Buy with Loyalty Shopping Dollars' ticked on Ecosense - Prespot - 8oz with Bottle
+08:15:39   credit  : Credit 2 -> box 'Buy with Loyalty Shopping Dollars' ticked on Haircare - Sei Bella Argan Oil and Coconut Shampoo
+08:15:39 
+CART NOW: 29 items | 149 points | gross 476.95 | net 463.83 | discount 0
+08:15:39 SHEET   : 149 points count for the limit (TOTAL row: 149) + 13 points of credit items | cost of all lines 367.36
+08:15:39 CREDIT  : $13.12 of loyalty dollars used by the cart
+08:15:39 RESULT  : points MATCH | cost not compared (Canadian dollars in the store, US dollars in the sheet)
+08:15:39   every line of the cart equals the sheet.
+08:15:59 lab: emptied the cart again: 28 lines
+
+============================== tab 1 set 2 08:16:00
+08:16:01   proxy port 10001 | location: cr.ca;city.vancouver
+08:16:36 signed in as David H | plan: 43 lines, TOTAL points 149.0 cost 370.74
+08:16:52 lab cleanup attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+08:17:15 lab cleanup attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+08:17:46 lab cleanup attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+08:18:26 lab cleanup attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+08:18:58 LAB CLEANUP PROBLEM - empty the cart of the test account by hand
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1187, in run
+    js, sm = fl.summary()
+             ^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 925, in summary
+    js = self.cart()
+         ^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 921, in cart
+    r = self.s.fetch(self.s.cart_url())
+                     ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_scan.py", line 304, in cart_url
+    self.page.goto(BASE + "/cart?sc_lang=en-US", wait_until="domcontentloaded", timeout=60000)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_lang=en-US
+Call log:
+  - navigating to "https://www.melaleuca.com/cart?sc_lang=en-US", waiting until "domcontentloaded"
+
+
+============================== tab 2 set 1 08:18:58
+08:18:58   proxy port 10002 | location: cr.ca;city.vancouver
+08:18:58 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:18:58 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:19:13   proxy port 10202 | location: cr.ca;city.vancouver
+08:19:14 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:19:14 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:19:44   proxy port 10302 | location: cr.ca
+08:19:44 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:19:44 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:20:29   proxy port 10402 | location: cr.ca
+08:20:30 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:20:30 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:21:30   proxy port 10502 | location: cr.ca
+08:21:31 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:21:31 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:22:46   proxy port 10602 | location: cr.ca
+08:22:47 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:22:47 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:24:17   proxy port 10702 | location: cr.ca
+08:24:18 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:24:18 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:25:48   proxy port 10802 | location: cr.ca
+08:25:49 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+============================== tab 2 set 2 08:25:49
+08:25:49   proxy port 10002 | location: cr.ca;city.vancouver
+08:25:50 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:25:50 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:26:05   proxy port 10202 | location: cr.ca;city.vancouver
+08:26:05 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:26:05 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:26:35   proxy port 10302 | location: cr.ca
+08:26:35 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:26:35 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:27:20   proxy port 10402 | location: cr.ca
+08:27:21 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:27:21 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:28:21   proxy port 10502 | location: cr.ca
+08:28:22 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:28:22 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:29:37   proxy port 10602 | location: cr.ca
+08:29:38 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:29:38 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:31:08   proxy port 10702 | location: cr.ca
+08:31:09 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:31:09 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:32:39   proxy port 10802 | location: cr.ca
+08:32:40 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+============================== tab 3 set 1 08:32:40
+08:32:40   proxy port 10003 | location: cr.ca;city.vancouver
+08:32:41 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:32:41 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:32:56   proxy port 10203 | location: cr.ca;city.vancouver
+08:32:56 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:32:56 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:33:26   proxy port 10303 | location: cr.ca
+08:33:27 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:33:27 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:34:12   proxy port 10403 | location: cr.ca
+08:34:12 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:34:12 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:35:12   proxy port 10503 | location: cr.ca
+08:35:13 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:35:13 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:36:28   proxy port 10603 | location: cr.ca
+08:36:29 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:36:29 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:37:59   proxy port 10703 | location: cr.ca
+08:37:59 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:38:00 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:39:30   proxy port 10803 | location: cr.ca
+08:39:30 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+============================== tab 3 set 2 08:39:30
+08:39:31   proxy port 10003 | location: cr.ca;city.vancouver
+08:39:31 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:39:31 the proxy service refused the connection (not the store) - waiting 15 s, then trying again on another port
+08:39:46   proxy port 10203 | location: cr.ca;city.vancouver
+08:39:47 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:39:47 the proxy service refused the connection (not the store) - waiting 30 s, then trying again on another port
+08:40:17   proxy port 10303 | location: cr.ca
+08:40:17 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:40:17 the proxy service refused the connection (not the store) - waiting 45 s, then trying again on another port
+08:41:02   proxy port 10403 | location: cr.ca
+08:41:03 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:41:03 the proxy service refused the connection (not the store) - waiting 60 s, then trying again on another port
+08:42:03   proxy port 10503 | location: cr.ca
+08:42:04 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:42:04 the proxy service refused the connection (not the store) - waiting 75 s, then trying again on another port
+08:43:19   proxy port 10603 | location: cr.ca
+08:43:20 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:43:20 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:44:50   proxy port 10703 | location: cr.ca
+08:44:51 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+08:44:51 the proxy service refused the connection (not the store) - waiting 90 s, then trying again on another port
+08:46:21   proxy port 10803 | location: cr.ca
+08:46:22 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+Call log:
+  - navigatin
+Traceback (most recent call last):
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1669, in <module>
+    rc = run(n, dry="--dry" in sys.argv, lab="--lab" in sys.argv, final="--nofinal" not in sys.argv, audit="--audit" in sys.argv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/melaleuca-orders/melaleuca-orders/local/melaleuca_fill.py", line 1179, in run
+    raise RuntimeError("could not sign in")
+RuntimeError: could not sign in
+
+
+############################## SUMMARY
+TAB 1 SET 1 PASS
+      08:09:44 signed in as David H | plan: 41 lines, TOTAL points 149.0 cost 367.36
+      08:15:39 RESULT  : points MATCH | cost not compared (Canadian dollars in the store, US dollars in the sheet)
+      08:15:39   every line of the cart equals the sheet.
+      08:15:59 lab: emptied the cart again: 28 lines
+TAB 1 SET 2 FAIL rc=1
+      08:16:36 signed in as David H | plan: 43 lines, TOTAL points 149.0 cost 370.74
+      08:16:52 lab cleanup attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+      08:17:15 lab cleanup attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+      08:17:46 lab cleanup attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+      08:18:26 lab cleanup attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_
+      08:18:58 LAB CLEANUP PROBLEM - empty the cart of the test account by hand
+      Traceback (most recent call last):
+      playwright._impl._errors.Error: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart?sc_lang=en-US
+TAB 2 SET 1 FAIL rc=1
+      08:18:58 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:19:14 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:19:44 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:20:30 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:21:31 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:22:47 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:24:18 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:25:49 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
+TAB 2 SET 2 FAIL rc=1
+      08:25:50 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:26:05 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:26:35 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:27:21 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:28:22 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:29:38 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:31:09 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:32:40 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
+TAB 3 SET 1 FAIL rc=1
+      08:32:41 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:32:56 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:33:27 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:34:12 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:35:13 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:36:29 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:37:59 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:39:30 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
+TAB 3 SET 2 FAIL rc=1
+      08:39:31 sign-in attempt 1 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:39:47 sign-in attempt 2 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:40:17 sign-in attempt 3 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:41:03 sign-in attempt 4 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:42:04 sign-in attempt 5 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:43:20 sign-in attempt 6 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:44:51 sign-in attempt 7 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      08:46:22 sign-in attempt 8 failed: Page.goto: net::ERR_PROXY_AUTH_UNSUPPORTED at https://www.melaleuca.com/cart
+      Traceback (most recent call last):
+      raise RuntimeError("could not sign in")
+      RuntimeError: could not sign in
