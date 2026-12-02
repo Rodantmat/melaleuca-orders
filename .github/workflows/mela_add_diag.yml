@@ -18,4 +18,4 @@ jobs:
           MELA_PASS_1: ${{ secrets.MELA_PASS_1 }}
           MELA_USER_15: ${{ secrets.MELA_USER_15 }}
           MELA_PASS_15: ${{ secrets.MELA_PASS_15 }}
-        run: python tools/mela_add_diag.py 2>&1 | head -120
+        run: xvfb-run -a python tools/mela_add_diag.py 2>&1 | head -120
