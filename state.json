@@ -50,26 +50,26 @@
    "tab": "Rudy A",
    "mode": "waiting",
    "armed": "2026-12-02T20:51:19Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
-   "tries": 0,
+   "next_scrape": "2026-12-04T14:00:00Z",
+   "tries": 1,
    "note": "",
    "last_error": ""
   },
   "7": {
    "tab": "Antonio M",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T20:56:51Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "8": {
    "tab": "William Y",
    "mode": "waiting",
    "armed": "2026-12-02T20:59:50Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
-   "tries": 0,
+   "next_scrape": "2026-12-04T14:00:00Z",
+   "tries": 1,
    "note": "",
    "last_error": ""
   },
@@ -77,83 +77,83 @@
    "tab": "Adriana M",
    "mode": "waiting",
    "armed": "2026-12-02T21:02:15Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
-   "tries": 0,
+   "next_scrape": "2026-12-04T14:00:00Z",
+   "tries": 1,
    "note": "",
    "last_error": ""
   },
   "10": {
    "tab": "Liz C",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:05:02Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "11": {
    "tab": "Karina G",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:11:11Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "12": {
    "tab": "Jonathan A",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:14:06Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "13": {
    "tab": "Jessica M",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:17:37Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "14": {
    "tab": "Juan R",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:20:32Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "15": {
    "tab": "Abel P",
    "mode": "waiting",
    "armed": "2026-12-02T21:23:46Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
-   "tries": 0,
+   "next_scrape": "2026-12-04T14:00:00Z",
+   "tries": 1,
    "note": "",
    "last_error": ""
   },
   "16": {
    "tab": "Dyorgenes O",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:25:42Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   },
   "17": {
    "tab": "Alfonso L",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:28:41Z",
-   "next_scrape": "2026-12-03T14:00:00Z",
+   "next_scrape": "",
    "tries": 0,
-   "note": "",
+   "note": "tracking numbers found 2026-12-03T14:07:02Z",
    "last_error": ""
   }
  },
- "updated": "2026-12-02T21:32:30Z"
+ "updated": "2026-12-03T14:07:02Z"
 }
