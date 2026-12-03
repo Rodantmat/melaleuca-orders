@@ -1,14 +1,14 @@
-# 2026-12-02T09:29:41Z  feed  success  run 46850385670
+# 2026-12-03T13:54:45Z  feed  success  run 47119591387
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
+  myi                          DONE
+  listings                     DONE
   feeprev                      DONE
   orders_00                    DONE
   orders_01                    DONE
-  listings                     DONE
   orders_02                    DONE
   orders_03                    DONE
-  myi                          DONE
 Reading the live Buy Box price of 176 ASINs (about 4 minutes) ...
   live Buy Box prices: 20 of 176 ASINs read
   live Buy Box prices: 40 of 176 ASINs read
@@ -23,24 +23,24 @@ Reading the live Buy Box price of 176 ASINs (about 4 minutes) ...
 
 Summary
   planning       OK
+  myi            OK
+  listings       OK
   feeprev        OK
   orders_00      OK
   orders_01      OK
-  listings       OK
   orders_02      OK
   orders_03      OK
-  myi            OK
   pricing        OK
 
 Files are in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/raw
 Send Claude the file raw\headers_summary.txt (it contains no sales data).
 Asking Amazon for fee estimates on 166 products ...
   (Amazon busy / rate limit, HTTP 429 - waiting 5s)
-demand history: 135 products with orders, 182 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
+demand history: 137 products with orders, 182 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
 
 Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed
   Inventory rows: 176 | FBA rows: 174 | fees known: 176
-  note: 13 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1128, ME1201, ME1252, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828
+  note: 14 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1128, ME1201, ME1252, ME1424, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828
   note: sales history carried over to B0HF3N73XB from B007134WGC: 4 units in 90 days
   note: 2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083
   note: incomplete fee (no FBA fee) for 9P-4ZS7-QV81 - not used
