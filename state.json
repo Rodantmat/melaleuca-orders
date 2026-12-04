@@ -48,11 +48,11 @@
   },
   "6": {
    "tab": "Rudy A",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T20:51:19Z",
-   "next_scrape": "2026-12-04T14:00:00Z",
+   "next_scrape": "",
    "tries": 1,
-   "note": "",
+   "note": "tracking numbers found 2026-12-04T14:12:49Z",
    "last_error": ""
   },
   "7": {
@@ -66,20 +66,20 @@
   },
   "8": {
    "tab": "William Y",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T20:59:50Z",
-   "next_scrape": "2026-12-04T14:00:00Z",
+   "next_scrape": "",
    "tries": 1,
-   "note": "",
+   "note": "tracking numbers found 2026-12-04T14:12:49Z",
    "last_error": ""
   },
   "9": {
    "tab": "Adriana M",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:02:15Z",
-   "next_scrape": "2026-12-04T14:00:00Z",
+   "next_scrape": "",
    "tries": 1,
-   "note": "",
+   "note": "tracking numbers found 2026-12-04T14:12:49Z",
    "last_error": ""
   },
   "10": {
@@ -129,11 +129,11 @@
   },
   "15": {
    "tab": "Abel P",
-   "mode": "waiting",
+   "mode": "tracking",
    "armed": "2026-12-02T21:23:46Z",
-   "next_scrape": "2026-12-04T14:00:00Z",
+   "next_scrape": "",
    "tries": 1,
-   "note": "",
+   "note": "tracking numbers found 2026-12-04T14:12:49Z",
    "last_error": ""
   },
   "16": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-04T13:45:28Z"
+ "updated": "2026-12-04T14:12:49Z"
 }
