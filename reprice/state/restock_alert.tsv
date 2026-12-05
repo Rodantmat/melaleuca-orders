@@ -1,0 +1,12 @@
+sku	product	units_now	sold_per_month	profit_per_unit	profit_at_risk_per_month	days_out_of_stock	status	signal
+ME0070	Laundry - MelaPower - Mountain Fresh	0	5.7	17.95	102	0	OUT OF STOCK	BUY (out of stock, sells 5.7/mo)
+ME0277	Soap Bar - Pineapple Mango Bar	0	4.0	5.76	23	0	OUT OF STOCK	BUY (out of stock, sells 4.0/mo)
+ME049	Ecosense - Clear Power - 8oz	0	2.7	8.48	23	0	OUT OF STOCK	BUY (out of stock, sells 2.7/mo)
+ME1102	Mela-Pharmacy - Florify Daily Probiotic	0	1.3	13.04	17	0	OUT OF STOCK	BUY (out of stock, sells 1.3/mo)
+ME0003	Renew - Lotion - 1oz	0	4.0	1.15	5	0	OUT OF STOCK	BUY (out of stock, sells 4.0/mo)
+ME1124	Mela-Pharmacy - Coldwater Omega 3	0	0.7	5.68	4	0	OUT OF STOCK	BUY (out of stock, sells 0.7/mo)
+ME0114	Sun Shades - Mineral Plus SPF 30+ Sunscr	0	0.3	0.46	0	0	OUT OF STOCK	BUY (out of stock, sells 0.3/mo)
+2Y-LBJT-OTHD	Dental - Exceed Cinnamon	0	1.3	-4.59	-6	0	OUT OF STOCK	BUY (out of stock, sells 1.3/mo)
+ME1409	Mela-Pharmacy - Good Zymes	0	1.5	-16.99	-25	0	OUT OF STOCK	BUY (out of stock, sells 1.5/mo)
+ME0276	Haircare - Original Shampoo - 8oz	1	9.3	13.70	127	0	LOW	BUY MORE (3 d cover)
+ME0050	Ecosense - Sol-U-Mel - Lemon Blossom - 8	1	2.2	4.84	11	0	LOW	BUY MORE (14 d cover)
