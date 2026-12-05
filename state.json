@@ -57,11 +57,11 @@
   },
   "7": {
    "tab": "Antonio M",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T20:56:51Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-03T14:07:02Z",
+   "note": "all delivered 2026-12-05T23:17:39Z",
    "last_error": ""
   },
   "8": {
@@ -93,20 +93,20 @@
   },
   "11": {
    "tab": "Karina G",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T21:11:11Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-03T14:07:02Z",
+   "note": "all delivered 2026-12-05T23:17:39Z",
    "last_error": ""
   },
   "12": {
    "tab": "Jonathan A",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T21:14:06Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-03T14:07:02Z",
+   "note": "all delivered 2026-12-05T23:17:39Z",
    "last_error": ""
   },
   "13": {
@@ -138,11 +138,11 @@
   },
   "16": {
    "tab": "Dyorgenes O",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T21:25:42Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-03T14:07:02Z",
+   "note": "all delivered 2026-12-05T23:17:39Z",
    "last_error": ""
   },
   "17": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-05T21:47:16Z"
+ "updated": "2026-12-05T23:17:39Z"
 }
