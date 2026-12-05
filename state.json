@@ -48,11 +48,11 @@
   },
   "6": {
    "tab": "Rudy A",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T20:51:19Z",
    "next_scrape": "",
    "tries": 1,
-   "note": "tracking numbers found 2026-12-04T14:12:49Z",
+   "note": "all delivered 2026-12-05T21:47:16Z",
    "last_error": ""
   },
   "7": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-05T21:17:12Z"
+ "updated": "2026-12-05T21:47:16Z"
 }
