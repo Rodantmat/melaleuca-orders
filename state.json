@@ -120,11 +120,11 @@
   },
   "14": {
    "tab": "Juan R",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-02T21:20:32Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-03T14:07:02Z",
+   "note": "all delivered 2026-12-06T03:12:42Z",
    "last_error": ""
   },
   "15": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-06T01:42:29Z"
+ "updated": "2026-12-06T03:12:42Z"
 }
