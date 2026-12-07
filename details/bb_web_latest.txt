@@ -1,22 +1,22 @@
-# 2026-12-07T14:54:23Z  bb_web  success  run 47842627831
+# 2026-12-07T18:54:14Z  bb_web  success  run 47891398292
 rival stock reads: off (budget 80)
-browser session 1 on proxy port 10094  (0 of 179 products read so far, wire 0.0 MB)
+browser session 1 on proxy port 10092  (0 of 179 products read so far, wire 0.0 MB)
   1/30  price=56.95 seller=MEGA SAVINGS  (0.1 MB so far)
-  21/30  price=None seller=None  (9.0 MB so far)
-browser session 2 on proxy port 10101  (30 of 179 products read so far, wire 4.0 MB)
+  21/30  price=None seller=None  (10.7 MB so far)
+browser session 2 on proxy port 10103  (30 of 179 products read so far, wire 4.3 MB)
   1/30  price=24.98 seller=None  (2.0 MB so far)
-  21/30  price=23.99 seller=Oasis Enterprises LLC  (13.4 MB so far)
-browser session 3 on proxy port 10115  (60 of 179 products read so far, wire 7.6 MB)
+  21/30  price=24.2 seller=aboutcare00  (13.5 MB so far)
+browser session 3 on proxy port 10114  (60 of 179 products read so far, wire 7.7 MB)
   1/30  price=81.87 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=61.79 seller=Flipping Magic  (13.5 MB so far)
-browser session 4 on proxy port 10123  (90 of 179 products read so far, wire 11.3 MB)
+  21/30  price=61.79 seller=Flipping Magic  (13.7 MB so far)
+browser session 4 on proxy port 10128  (90 of 179 products read so far, wire 11.4 MB)
   1/30  price=None seller=None  (0.0 MB so far)
-  21/30  price=15.3 seller=aboutcare00  (13.5 MB so far)
-browser session 5 on proxy port 10135  (120 of 179 products read so far, wire 15.1 MB)
+  21/30  price=15.3 seller=aboutcare00  (12.0 MB so far)
+browser session 5 on proxy port 10139  (120 of 179 products read so far, wire 15.2 MB)
   1/30  price=None seller=None  (0.0 MB so far)
-  21/30  price=61.0 seller=Lamoure INC  (13.1 MB so far)
-browser session 6 on proxy port 10151  (150 of 179 products read so far, wire 19.2 MB)
-  1/29  price=27.95 seller=balabasics  (0.1 MB so far)
-  21/29  price=None seller=None  (8.9 MB so far)
-proxy traffic on the wire: 21.2 MB in 249 requests; by type: {'document': 19.2, 'fetch': 1.8}
-web Buy Box: 179 ASINs read, 126 with a price, we win 53, errors 8
+  21/30  price=None seller=balabasics  (0.7 MB so far)
+browser session 6 on proxy port 10145  (150 of 179 products read so far, wire 15.7 MB)
+  1/29  price=27.95 seller=balabasics  (0.2 MB so far)
+  21/29  price=40.01 seller=Flipping Magic  (13.8 MB so far)
+proxy traffic on the wire: 19.2 MB in 241 requests; by type: {'document': 17.3, 'fetch': 1.7}
+web Buy Box: 179 ASINs read, 111 with a price, we win 54, errors 8
