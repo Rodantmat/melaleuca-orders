@@ -1,13 +1,13 @@
-# 2026-12-06T19:35:58Z  feed  success  run 47691705935
+# 2026-12-08T00:51:27Z  feed  success  run 47956546439
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
   myi                          DONE
-  listings                     DONE
   feeprev                      DONE
   orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
+  listings                     DONE
   orders_03                    DONE
 Reading the live Buy Box price of 176 ASINs (about 4 minutes) ...
   live Buy Box prices: 20 of 176 ASINs read
@@ -24,11 +24,11 @@ Reading the live Buy Box price of 176 ASINs (about 4 minutes) ...
 Summary
   planning       OK
   myi            OK
-  listings       OK
   feeprev        OK
   orders_00      OK
   orders_01      OK
   orders_02      OK
+  listings       OK
   orders_03      OK
   pricing        OK
 
@@ -36,7 +36,7 @@ Files are in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/raw
 Send Claude the file raw\headers_summary.txt (it contains no sales data).
 Asking Amazon for fee estimates on 166 products ...
   (Amazon busy / rate limit, HTTP 429 - waiting 5s)
-demand history: 138 products with orders, 182 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
+demand history: 139 products with orders, 182 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
 
 Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed
   Inventory rows: 176 | FBA rows: 174 | fees known: 176
