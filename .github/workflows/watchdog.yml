@@ -1,0 +1,39 @@
+name: watchdog
+# Twice-daily health check of the Amazon pipeline (03:47 and 15:47 Pacific). Counts only - no products, prices or credentials are ever written.
+on:
+  schedule:
+    - cron: '47 11,23 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: write
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: check, self-heal, log
+        run: |
+          set -u
+          now=$(date +%s); line="$(date -u +%Y-%m-%dT%H:%MZ)"; fix=""
+          for wf in heartbeat reprice bb_web feed status_auto guard; do
+            j=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$wf.yml/runs?per_page=10" --jq '[.workflow_runs[]|{s:.status,c:.conclusion,t:.created_at}]' 2>/dev/null || echo '[]')
+            ok=$(echo "$j" | jq '[.[]|select(.c=="success")]|length')
+            act=$(echo "$j" | jq '[.[]|select(.s!="completed")]|length')
+            last=$(echo "$j" | jq -r '[.[]|select(.c=="success")][0].t // empty')
+            age=-1; [ -n "$last" ] && age=$(( (now - $(date -d "$last" +%s)) / 3600 ))
+            line="$line | $wf ok=$ok/10 active=$act last_ok_h=$age"
+            if [ "$wf" = "feed" ] && { [ "$age" -lt 0 ] || [ "$age" -gt 26 ]; } && [ "$act" -eq 0 ]; then gh workflow run feed.yml --repo "$GITHUB_REPOSITORY" && fix="$fix feed_dispatched"; fi
+            if [ "$wf" = "heartbeat" ] && [ "$act" -eq 0 ]; then gh workflow run heartbeat.yml --repo "$GITHUB_REPOSITORY" && fix="$fix heartbeat_restarted"; fi
+          done
+          line="$line |$fix"
+          echo "$line"
+          git config user.name "watchdog"; git config user.email "watchdog@users.noreply.github.com"
+          git clone --quiet --depth 1 --branch ops-log "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" log 2>/dev/null || { git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" log && cd log && git checkout --orphan ops-log && git rm -rf . -q; cd ..; }
+          cd log; echo "$line" >> watchdog.log; tail -n 400 watchdog.log > w.tmp && mv w.tmp watchdog.log
+          git add watchdog.log; git commit -q -m "watchdog log"; git push -q origin HEAD:ops-log
