@@ -33,7 +33,7 @@ jobs:
           done
           line="$line |$fix"
           echo "$line"
-          git config user.name "watchdog"; git config user.email "watchdog@users.noreply.github.com"
+          git config --global user.name "watchdog"; git config --global user.email "watchdog@users.noreply.github.com"
           git clone --quiet --depth 1 --branch ops-log "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" log 2>/dev/null || { git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" log && cd log && git checkout --orphan ops-log && git rm -rf . -q; cd ..; }
           cd log; echo "$line" >> watchdog.log; tail -n 400 watchdog.log > w.tmp && mv w.tmp watchdog.log
           git add watchdog.log; git commit -q -m "watchdog log"; git push -q origin HEAD:ops-log
