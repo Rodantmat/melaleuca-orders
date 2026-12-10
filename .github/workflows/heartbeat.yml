@@ -28,6 +28,7 @@ jobs:
           exec > >(tee -a /tmp/hb.log) 2>&1
           start=$(date +%s); end=$((start+20400))
           last_status=0
+          last_feed=0
           while :; do
             now=$(date +%s)
             # status update every 15 min, unless one is already queued or running
@@ -57,6 +58,14 @@ jobs:
                 fi
               fi
             done
+            # daily feed safety net (GitHub cron skipped 2 of the last 10 days): dispatch feed.yml when no run succeeded or is active in the last 22 h
+            if [ $((now-last_feed)) -ge 3600 ]; then
+              last_feed=$now
+              fresh=$(gh api "repos/$REPO/actions/workflows/feed.yml/runs?per_page=4" -q "[.workflow_runs[]|select((.created_at|fromdateiso8601) > $((now-79200)) and (.status!=\"completed\" or .conclusion==\"success\"))]|length" 2>/dev/null || echo 1)
+              if [ "${fresh:-1}" = "0" ]; then
+                gh api -X POST "repos/$REPO/actions/workflows/feed.yml/dispatches" -f ref=main >/dev/null 2>&1 && echo "feed dispatched $(date -u +%H:%M)" || echo "feed dispatch failed"
+              fi
+            fi
             [ $(date +%s) -ge $end ] && break
             sleep 60
           done
