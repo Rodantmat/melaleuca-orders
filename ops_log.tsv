@@ -222,3 +222,4 @@ utc	job	status	trigger	run_id	summary
 2026-12-10T00:26:42Z	heartbeat	success	workflow_dispatch	48377835191	status dispatched 00:17 (x25) | next heartbeat started
 2026-12-10T01:50:20Z	feed	success	schedule	48450692266	Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed | Inventory rows: 177 | FBA rows: 174 | fees known: 177 | note: incomplete fee (no FBA fee) for P9-9LY1-OBH4 - not used (x2)
 2026-12-10T06:06:58Z	heartbeat	success	workflow_dispatch	48439778844	status dispatched 05:57 (x23) | next heartbeat started
+2026-12-10T06:55:18Z	bb_web	success	workflow_dispatch	48487861009	21/29  price=40.01 seller=Flipping Magic  (14.1 MB so far) (x12) | web Buy Box: 179 ASINs read, 132 with a price, we win 52, errors 8 | rival stock reads: off (budget 80) | proxy traffic on the wire: 23.4 MB in 253 requests; by type: {'document': 21.3, 'fetch': 1.8} | errors=1 first: web Buy Box: 179 ASINs read, 132 with a price, we win 52, errors 8
