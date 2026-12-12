@@ -1,0 +1,17 @@
+{
+  "built": "2026-12-12T04:35:24",
+  "amazon_snapshot": "2026-12-11",
+  "inventory_rows": 178,
+  "fba_rows": 175,
+  "fees_known": 177,
+  "warnings": [
+    "13 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1201, ME1252, ME1424, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828",
+    "sales history carried over to B0HF3N73XB from B007134WGC: 1 units in 90 days",
+    "2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083",
+    "no fee for 7T-WC7K-W0T9: {'Type': 'Sender', 'Code': 'InvalidParameterValue', 'Message': 'There is an clie",
+    "incomplete fee (no FBA fee) for OI-SORQ-OAIE - not used",
+    "incomplete fee (no FBA fee) for P9-9LY1-OBH4 - not used",
+    "10 fee(s) are the last known complete fee (Amazon gave none/incomplete today): GF-Y56X-CX1Z, HN-7OON-4N0S, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828, OI-SORQ-OAIE, P9-9LY1-OBH4",
+    "1 fee(s) are ESTIMATES (15% referral + typical FBA fee) until Amazon gives a real one: 7T-WC7K-W0T9"
+  ]
+}
