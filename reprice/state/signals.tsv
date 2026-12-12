@@ -1,0 +1,176 @@
+sku	group	sellable_units	sold_per_month	days_cover	cost	price_base	price_cons	profit_unit_cons	value_cons	value_base	signal	unfulfillable
+ME0029	Ecosense - Diamond Brite - 25 Loads	53	13.2	121	8.19	34.88	34.88	14.98	1226.67	1227.82	BUY LESS (121 d cover)	0
+ME0096	Renew - Lotion - 20oz	25	15.5	48	9.99	64.12	64.12	38.71	1217.48	1217.48	OK (48 d cover)	0
+ME0022	Ecosense - PreSpot - 8oz	61	19.7	93	6.99	25.3	25.3	10.17	1046.46	1046.46	BUY LESS (93 d cover)	0
+ME1301	Ecosense - Sol U Guard	43	9.2	141	9.39	33.95	32.84	13.3	954.22	1016.35	BUY LESS (141 d cover)	0
+9C-A4T7-C308	Laundry - Melabrite - 96 loads	20	2.5	240	15.99	59.19	57.74	26.8	791.57	880.32	STOP buying (240 d cover)	0
+VI-4LX8-XEFI	Ecosense - Safe and Mighty	29	3.3	261	6.19	38.47	38.47	21.45	736.55	801.5	STOP buying (261 d cover)	0
+ME0266	Mela-Pharmacy - Pain A Trate - Ultra	25	6.3	118	12.79	36.99	36.99	14.79	689.6	689.6	BUY LESS (118 d cover)	0
+ME0130	Laundry - Melapower - Garden Lavender	17	7.3	70	19.49	54.95	54.95	20.63	682.08	682.08	OK (70 d cover)	0
+ME1433	Laundry - MelaBoost - Island Breeze	20	5.0	120	7.99	43.19	43.19	22.59	611.7	611.7	BUY LESS (120 d cover)	0
+ME1419	Haircare - Affinia Volume Shampoo	20	6.5	92	8.49	40.55	40.55	20.76	584.92	584.92	BUY LESS (92 d cover)	0
+ME1158	Renew - Eczema Treatment - 1.7oz	35	9.8	107	7.49	23.99	23.99	9.04	578.69	578.69	BUY LESS (107 d cover)	5
+ZG-3DR2-6CUW	Ecosense - Sol-U-Mel - Original - 16oz (	12	1.5	240	21.49	78.73	66.92	30.06	572.22	739.07	STOP buying (240 d cover)	0
+ME1304	Ecosense - Harvest Pure - 8oz	22	14.0	47	6.99	33.95	33.95	17.52	539.13	539.13	OK (47 d cover)	0
+76-KHS9-9FXW	Ecosense - Clean And Gleam - 8oz	17	3.0	170	4.615	43.19	43.19	27.74	525.85	550.12	STOP buying (170 d cover)	0
+ME0102	Renew - Body Wash 12oz	30	6.5	138	6.49	25.95	25.95	10.81	508.62	519.0	BUY LESS (138 d cover)	0
+OI-SORQ-OAIE	Laundry - MelaBoost - Garden Lavender	19	1.3	428	7.99	51.49	43.77	23.08	483.14	715.06	STOP buying (428 d cover)	0
+ME0125	Laundry - Melapower - Island Breeze	16	2.7	180	19.49	51.99	44.19	10.42	454.65	584.64	STOP buying (180 d cover)	0
+ME0112	Toothcare - Breath-Away Mouth Rinse - 16	32	6.8	140	8.59	22.92	22.92	5.67	446.48	456.46	BUY LESS (140 d cover)	0
+ME0128	Laundry - MelaPower - Scent Free	10	3.2	95	19.49	59.99	59.99	24.92	444.1	444.1	BUY LESS (95 d cover)	0
+ME1432	Mela-Pharmacy - Activate-C - Raspberry	16	9.5	51	7.99	37.99	37.99	19.55	440.56	440.56	OK (51 d cover)	0
+ME1135	Mela-Pharmacy - Activate-C - Orange	14	12.5	34	7.99	41.79	41.79	23.44	440.0	440.0	OK (34 d cover)	0
+ME0046	Toothcare - Classic - Fresh Mint	37	16.3	68	4.59	18.18	18.18	6.77	420.38	420.38	OK (68 d cover)	0
+ME1813	Ecosense - Revive - Original with Bottle	13	2.8	138	7.68	45.82	42.43	23.62	399.13	444.41	BUY LESS (138 d cover)	0
+ME1235	Laundry - MelaBoost - Mountain Fresh	14	4.3	97	7.99	39.99	39.99	19.88	390.11	390.11	BUY LESS (97 d cover)	0
+LP-R08I-0PFV	Ecosense - Sol-U-Mel - Lemon Blossom - 1	10	0.3	900	21.49	76.37	64.91	28.36	363.87	595.83	STOP buying (900 d cover)	0
+ME1418	Haircare - Affinia Volume Conditioner	14	3.7	115	8.49	35.99	35.99	16.9	355.46	355.46	BUY LESS (115 d cover)	0
+ME1412	Laundry - Melasoft Dryer Sheets - Scent 	22	4.0	165	6.49	24.79	24.79	10.23	352.79	367.84	STOP buying (165 d cover)	0
+AB0003	Other - GEMOX Finger Guard	175	6.7	788	2.5	6.99	6.99	0.18	347.73	469.0	STOP buying (788 d cover)	0
+E0-FNUP-YHBK	Deodorant - Affinia Sweet Cream and Will	18	4.8	112	5.79	27.03	27.03	13.32	344.05	344.05	BUY LESS (112 d cover)	0
+ME0032	Mela-Pharmacy - Vitality 50+	10	3.2	95	14.99	44.92	44.88	19.3	342.9	343.24	BUY LESS (95 d cover)	0
+ME0002	Ecosense - Tub and Tile - 8oz	21	15.5	41	6.99	24.17	24.17	9.23	340.71	340.71	OK (41 d cover)	0
+ME1414	Laundry - MelaSoft Bottle - Clean Cotton	13	2.0	195	12.59	49.54	42.11	15.16	339.95	442.88	STOP buying (195 d cover)	0
+ME0068	EcoSense - Lemon Brite - 16oz - Tropical	29	8.3	104	4.39	19.89	19.89	7.29	338.76	338.76	BUY LESS (104 d cover)	0
+ME0360	Ecosense - Mela-magic - 16oz	21	11.0	57	6.99	24.49	24.49	8.61	327.6	327.6	OK (57 d cover)	0
+ME0070	Laundry - MelaPower - Mountain Fresh	11	3.3	99	19.49	41.99	41.99	9.62	320.21	320.21	BUY LESS (99 d cover)	0
+ME0092	Exercise - Sustain Sport - Orange Splash	11	2.7	124	7.99	38.95	38.95	21.04	317.83	319.29	BUY LESS (124 d cover)	0
+ME0285	Sun Shades - Lip Balm - Cranberry Tanger	30	13.5	67	2.69	16.5	16.5	7.8	314.66	314.66	OK (67 d cover)	0
+P9-9LY1-OBH4	Deodorant - Alloy Antiperspirant	19	2.0	285	5.79	28.07	25.99	12.44	312.64	379.96	STOP buying (285 d cover)	0
+MQ-F85D-3ON7	Deodorant - Affinia Vanilla Musk and Jas	16	2.2	222	5.79	33.43	28.42	14.5	302.35	392.86	STOP buying (222 d cover)	0
+ME0020	EcoSense - Lemon Brite - 16oz - Lemon Sc	27	16.7	49	4.39	18.84	18.84	6.4	291.3	291.3	OK (49 d cover)	0
+ME0027	Ecosense - Prespot with Scrubbing Brush	17	12.5	41	4.19	24.99	24.99	12.7	287.13	287.13	OK (41 d cover)	0
+ME0276	Haircare - Original Shampoo - 8oz	14	6.8	61	5.39	27.99	27.99	14.54	279.04	279.04	OK (61 d cover)	0
+ME0286	Sun Shades - Lip Balm - Pina Colada	38	21.5	53	2.69	13.96	13.39	4.6	277.02	295.43	OK (53 d cover)	0
+ME1202	Toothcare - Exceed - Cinnamon	23	8.7	80	4.59	18.89	18.89	7.38	275.19	275.19	OK (80 d cover)	0
+ME0357	EcoSense - Lemon Brite - 16oz - Apple Sc	29	18.0	48	4.39	17.21	17.21	5.02	272.98	272.98	OK (48 d cover)	0
+ME1416	Haircare - Affinia Moisture Shampoo 	11	6.3	52	8.49	34.96	34.96	16.01	269.46	269.46	OK (52 d cover)	0
+ME1833	Exercise - Splash H2O - Lemonade	12	2.0	180	5.223333333333334	37.78	32.11	18.21	267.15	339.02	STOP buying (180 d cover)	0
+ME1651	Beauty - Sei Bella Gentle Daily Cleanser	10	0.8	360	10.5	48.6	41.31	20.52	263.69	372.19	STOP buying (360 d cover)	0
+ME1430	Exercise - Sustain Sport - Lemon	8	4.2	58	7.99	42.99	42.99	24.46	259.6	259.6	OK (58 d cover)	0
+ME1629	Koala Pals - Body Wash	20	3.2	189	3.84	21.49	21.49	9.66	255.06	269.9	STOP buying (189 d cover)	0
+ME1413	Laundry - MelaSoft Bottle - Garden Laven	7	2.8	74	12.59	48.99	48.99	23.83	254.94	254.94	OK (74 d cover)	0
+ME1621	Ecosense - Prespot Instant Stain Remover	13	1.0	390	6.77	37.78	32.11	16.43	251.77	364.28	STOP buying (390 d cover)	0
+ME1635	Haircare - Affinia Moisture Conditioner 	7	3.5	60	8.49	46.43	46.43	25.75	239.71	239.71	OK (60 d cover)	0
+ME0039	Renew - Lotion - 8oz - Pure Lavender	11	3.3	99	9.49	28.39	28.39	10.55	220.48	220.48	BUY LESS (99 d cover)	0
+ME0111	Laundry - Melasoft Dryer Sheets - Garden	16	0.8	576	6.49	28.99	24.64	10.1	205.76	324.64	STOP buying (576 d cover)	2
+ME0009	Mela-Pharmacy - MelaGel .4oz Disk	12	4.8	74	8.39	24.88	24.88	8.67	204.73	204.73	OK (74 d cover)	0
+ME0100	Laundry - MelaSoft Bottle - Spring Breez	8	1.7	144	12.59	44.96	38.22	13.58	204.14	255.24	BUY LESS (144 d cover)	0
+ME1123	Mela-Pharmacy - Vitality Calcium Complet	9	11.5	23	11.49	29.95	29.95	9.88	192.34	192.34	BUY MORE (23 d cover)	0
+ME1411	Laundry - Melasoft Dryer Sheets - Clean 	10	3.0	100	6.49	27.07	27.07	12.17	186.58	186.58	BUY LESS (100 d cover)	1
+ME0050	Ecosense - Sol-U-Mel - Lemon Blossom - 8	9	2.8	95	11.99	28.96	28.96	8.53	184.72	184.72	BUY LESS (95 d cover)	0
+ME1300	Ecosense - Safe and Mighty	9	2.7	101	6.19	36.04	30.63	14.24	183.85	225.2	BUY LESS (101 d cover)	0
+ME1410	Laundry - Melasoft Dryer Sheets - Spring	10	4.0	75	6.49	29.99	25.49	10.83	173.16	211.4	OK (75 d cover)	2
+ME0052	Ecosense - No Work - 8oz	11	10.8	30	6.99	22.89	22.89	8.12	166.2	166.2	OK (30 d cover)	0
+ME1802	Exercise - Splash H2O - Strawberry Kiwi	7	4.7	45	5.223333333333334	34.98	32.39	18.45	165.69	181.1	OK (45 d cover)	0
+ME0033	Mela-Pharmacy - Pain A Trate - Original	15	0.3	1350	10.69	26.92	22.88	4.9	164.5	285.37	STOP buying (1350 d cover)	0
+ME1132	Toothcare - Koala Pals - Apple	13	4.3	90	4.59	19.5	19.5	7.89	162.29	162.29	OK (90 d cover)	0
+ME0279	Ecosense - Diamond Brite - Packs	10	2.7	112	9.49	23.95	23.95	6.59	160.81	160.81	BUY LESS (112 d cover)	0
+ME1654	Beauty - Sei Bella Volume Extreme Mascar	5	0.8	180	15.5	51.02	43.37	17.27	155.66	196.38	STOP buying (180 d cover)	0
+ME0063	Toothcare - Koala Pals - Berrylicious	12	10.7	34	4.59	18.99	18.99	8.11	152.4	152.4	OK (34 d cover)	0
+ME0275	Ecosense - Tough and Tender - 8oz	10	2.8	106	4.615	22.9	22.9	10.47	150.83	150.83	BUY LESS (106 d cover)	0
+ME1628	Koala Pals - Hair Wash	9	2.8	95	3.84	23.89	23.89	12.12	143.64	143.64	BUY LESS (95 d cover)	0
+ME1303	Beauty - Sei Bella Facial Scrub	8	3.0	80	6.5	25.97	24.84	10.52	136.16	143.84	OK (80 d cover)	0
+ME1431	Exercise - Sustain Sport - Blueberry Pom	4	11.5	10	7.99	44.23	44.23	25.52	134.03	134.03	BUY MORE (10 d cover)	0
+ME0153	Haircare - Original Shampoo - 32oz	4	0.7	180	17.49	57.92	49.23	17.78	134.01	170.61	STOP buying (180 d cover)	0
+NI-S69F-14K1	Ecosense - Rustic - 8oz	8	2.5	96	6.99	26.17	23.99	9.31	130.4	145.22	BUY LESS (96 d cover)	0
+ME1810	Exercise - Splash H2O - Peach Ice Tea	6	1.5	120	5.223333333333334	34.98	29.73	16.19	128.47	155.23	BUY LESS (120 d cover)	0
+ME0031	Laundry - Melabrite - Oxi Packs	9	2.5	108	7.99	21.68	20.77	5.38	120.33	127.3	BUY LESS (108 d cover)	0
+ME0023	Haircare - Herbal Shampoo - 32oz	4	2.7	45	17.49	49.96	42.47	12.25	118.98	144.46	OK (45 d cover)	0
+PQ-6D5S-MTW1	Exercise - Sustain Electrolyte Tub - Ras	2	0.7	90	25.29	88.17	74.94	34.05	118.68	141.17	OK (90 d cover)	0
+OW-XR49-VB3T	(not in sheet) Melaleuca Multivitamin & 	9	0.0	999	0.0	39.95	33.96	25.36	114.14	274.12	STOP buying - no sales 90d	0
+ME1659	Ecosense - Clear Power Glass Cleaner - 8	4	0.7	180	8.780000000000001	47.85	40.67	21.03	113.28	143.64	STOP buying (180 d cover)	0
+ME1655	Oil - T36-C5-0.5 fl.oz.	6	0.7	270	8.75	33.27	28.28	11.2	109.7	145.13	STOP buying (270 d cover)	0
+ME0127	Haircare - Herbal Shampoo - 8oz	5	2.5	60	5.39	30.0	30.0	15.76	105.74	105.74	OK (60 d cover)	0
+ME0030	Renew - Hand Wash - Refill - 18oz Refill	5	2.0	75	12.79	36.96	31.42	8.3	105.46	129.02	OK (75 d cover)	0
+4K-5OF1-YPS3	Ecosense - Sol-U-Guard Wipes	10	1.0	300	6.19	21.59	18.35	5.32	102.41	142.6	STOP buying (300 d cover)	0
+ME1627	Exercise - Sustain Electrolyte Tub - Lem	2	0.8	72	25.29	75.59	64.25	24.29	99.16	118.44	OK (72 d cover)	0
+ME0011	Mela-Pharmacy - Vitality Women	3	1.8	49	14.99	42.0	42.0	16.58	94.71	94.71	OK (49 d cover)	0
+ME1305	Renew - Bath Oil 	7	1.3	158	7.59	24.96	21.22	6.35	94.12	119.88	STOP buying (158 d cover)	0
+ME1131	Sun Shades - Lip Balm - Mountain Mist	19	4.0	142	2.69	9.99	9.99	2.36	93.63	95.9	BUY LESS (142 d cover)	0
+ME0066	Exercise - Sustain Sport - Raspberry Lem	4	4.8	25	7.99	32.62	32.62	15.4	93.54	93.54	BUY MORE (25 d cover)	0
+9P-4ZS7-QV81	Beauty - Sei Bella SPF 25 Sunscreen - 2.	4	0.7	180	15.5	38.7	32.9	8.92	92.79	117.41	STOP buying (180 d cover)	0
+ME1609	Ecosense - Tough and Tender - 8oz - 2-Pa	2	0.7	90	9.23	62.97	53.52	31.5	81.47	97.53	OK (90 d cover)	0
+ME0024	Exercise - FiberWise Orange No Sugar	2	0.8	72	23.99	63.99	54.39	16.21	80.4	96.72	OK (72 d cover)	0
+ME1415	Exercise - FiberWise Green Apple with St	2	2.0	30	23.99	63.93	54.34	16.17	80.32	96.62	OK (30 d cover)	0
+ME1650	Haircare - Sei Bella Argan Oil and Cocon	4	0.0	999	20.0	61.79	52.52	20.02	80.04	191.6	STOP buying - no sales 90d	0
+8B-GMC4-4EZ8	Ecosense - Sol-U-Mel - Lemon - 8oz with 	2	1.0	60	13.78	59.48	50.56	24.28	76.13	91.29	OK (60 d cover)	0
+ME1406	Deodorant - Herbal	6	1.7	108	5.79	21.89	18.61	6.17	71.75	88.5	BUY LESS (108 d cover)	0
+ME0021	Renew - Hand Wash 8oz	4	3.3	36	7.39	26.67	26.67	10.52	71.63	71.63	OK (36 d cover)	0
+ME0008	Renew - Lotion - 8oz	4	2.8	42	10.29	25.94	25.94	7.41	70.79	70.79	OK (42 d cover)	0
+ME1815	Mela-Pharmacy - Mela-Out Magnesium	1	4.5	7	24.59	88.19	88.19	44.49	69.08	69.08	BUY MORE (7 d cover)	0
+ME1441	Exercise - Simply Fit Vanilla Greek Yogu	5	1.3	112	6.79	24.96	21.22	6.89	68.41	84.32	BUY LESS (112 d cover)	0
+ME0287	Sun Shades - Lip Balm - Vanilla Bean	12	6.0	60	2.69	9.28	9.28	2.81	66.01	66.01	OK (60 d cover)	0
+ME1165	Exercise - FiberWise Drink-Berry Sugar-f	1	3.0	10	23.99	84.91	81.64	39.37	63.36	66.14	BUY MORE (10 d cover)	0
+ME0282	Ecosense - Prespot Instant Stain Remover	11	11.0	30	2.59	10.99	10.99	2.89	60.24	60.24	BUY MORE (30 d cover)	0
+ME1485	Ecosense - Rustic - 8oz - 2-Pack	2	0.3	180	13.98	49.49	42.07	17.02	58.9	74.62	STOP buying (180 d cover)	0
+ME1302	EcoSense - Rinse Aid - 16oz	4	3.2	38	6.99	23.98	22.79	7.16	56.6	60.65	OK (38 d cover)	0
+ME1649	Ecosense - Prespot - 8oz with Bottle	3	0.7	135	8.780000000000001	32.92	27.98	9.78	54.77	68.29	BUY LESS (135 d cover)	0
+ME1653	Toothcare - Exceed - Mints - Wintergreen	6	3.5	51	2.69	16.36	15.15	6.34	54.16	60.33	OK (51 d cover)	0
+ME1646	Haircare - Sei Bella Argan Oil and Cocon	2	1.0	60	20.0	43.97	37.37	7.01	54.01	65.23	OK (60 d cover)	0
+ME1775	Ecosense - Sol-U-Mel - Original - 8oz	2	0.7	90	11.99	42.99	36.54	14.98	53.94	64.9	OK (90 d cover)	0
+ME0361	Ecosense - Mela-magic - 16oz - 2-Pack	2	0.3	180	13.98	46.95	39.91	13.36	51.94	66.65	STOP buying (180 d cover)	0
+ME001502	Mela-Pharmacy - Replenex Extra Strength 	1	1.8	16	22.39	70.19	64.99	28.49	50.88	55.3	BUY MORE (16 d cover)	0
+ME1811	Exercise - Access - Chocolate Caramel Kr	3	0.0	999	16.99	54.79	46.57	15.7	49.03	119.02	STOP buying - no sales 90d	0
+ME0291	Ecosense - Sol-U-Guard with Bottle	2	0.7	90	11.18	40.0	34.0	12.11	46.58	56.78	OK (90 d cover)	0
+ME1814	Ecosense - Clear Power Glass Cleaner Wip	4	1.0	120	4.29	19.56	16.63	5.75	40.16	50.14	BUY LESS (120 d cover)	0
+ME1434	Renew - Lotion - 1oz - Pure Lavender	8	1.7	144	2.29	11.96	10.17	2.49	37.28	50.44	BUY LESS (144 d cover)	0
+ME0043	Soap Bar - Exfoliating Bar - Almond Vani	6	0.7	270	4.79	14.86	12.63	1.86	36.57	51.27	STOP buying (270 d cover)	0
+ME0289	Toothcare - Exceed - Spearmint with Fluo	4	1.7	72	4.59	17.92	15.23	4.27	35.44	44.58	OK (72 d cover)	0
+ME1647	Ecosense - Tough and Tender - 8oz with B	2	1.3	45	6.405	31.47	26.75	10.72	34.24	42.27	OK (45 d cover)	0
+ME0256	Soap Bar - Exfoliating Bar	5	1.5	100	4.79	14.92	12.68	1.9	33.44	42.95	BUY LESS (100 d cover)	0
+DE-QFMC-M0RB	Sun Valley  - Foaming Hand Wash - Refill	1	1.5	20	19.69	46.88	39.85	13.43	33.12	39.1	BUY MORE (20 d cover)	0
+ME0018	Toothcare - Exceed - Fresh Mint	4	1.3	90	4.59	15.46	13.14	2.72	29.23	37.11	OK (90 d cover)	0
+ME1134	Mela-Pharmacy - Creme Delight - Peach Ma	1	0.3	90	22.79	47.01	39.96	6.41	29.2	35.19	OK (90 d cover)	0
+ME0017	Soap Bar - Platinum Bar	3	4.3	21	4.79	16.09	16.09	4.8	28.77	28.77	BUY MORE (21 d cover)	0
+ME1805	Ecosense - Tough and Tender Wipes	4	1.3	90	4.29	15.44	13.12	2.77	28.26	36.13	OK (90 d cover)	0
+ME0088	Soap Bar - Gold Bar	3	1.8	49	4.79	15.47	15.47	4.26	27.16	27.16	OK (49 d cover)	0
+ME1429	Exercise - Access - Chocolate Raspberry 	2	0.0	999	16.99	39.51	33.58	6.79	23.78	57.64	STOP buying - no sales 90d	0
+ME0062	Soap Bar - Pink Grapefruit Bar	3	0.7	135	4.79	16.46	13.99	3.01	23.01	29.69	BUY LESS (135 d cover)	0
+ME0064	Sun Shades - After Sun Relief Gel - 7.3o	3	0.0	999	10.19	25.86	21.98	4.15	21.51	52.9	STOP buying - no sales 90d	0
+ME0277	Soap Bar - Pineapple Mango Bar	2	4.0	15	4.79	17.24	17.24	5.76	21.09	21.09	BUY MORE (15 d cover)	0
+ME1482	Ecosense - Diamond Brite - 25 Loads - 2-	1	0.0	999	15.38	65.99	56.09	24.4	19.89	48.19	STOP buying - no sales 90d	0
+ME1812	Ecosense - No Work - 8oz with Bottle	2	0.0	999	8.780000000000001	33.92	28.83	10.97	19.75	48.14	STOP buying - no sales 90d	0
+ME1648	Ecosense - Tub and Tile - 8oz with Bottl	1	0.7	45	8.780000000000001	31.6	26.86	8.83	17.61	21.63	OK (45 d cover)	0
+ME1652	Sun Valley - Hand Wash - Mint and Herb -	1	0.0	999	7.48	27.7	23.54	8.44	7.96	19.45	STOP buying - no sales 90d	0
+GV-PN7P-3X4C	Mela-Pharmacy - MelaGel .5oz Tube	2	0.0	999	8.39	15.3	13.01	-0.77	7.62	19.14	STOP buying - no sales 90d	0
+G0-PSSY-WZVQ	(not in sheet) Melaleuca Gold Bar Soap -	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME1252	"(not in sheet) Melaleuca""Cell Wise"" Broa"	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME1138	Mela-Pharmacy - Activate-C - Bottle	0	1.3	0	13.29	0	0.0	-13.29	0.0	0.0	BUY (out of stock, sells 1.3/mo)	0
+ME1133	Mela-Pharmacy - Vitality Vitamin D3 	0	1.5	0	8.39	23.96	20.37	5.06	0.0	0.0	BUY (out of stock, sells 1.5/mo)	0
+ME0114	Sun Shades - Mineral Plus SPF 30+ Sunscr	0	0.3	0	13.49	24.99	21.24	0.46	0.0	0.0	BUY (out of stock, sells 0.3/mo)	0
+ME1828	Mela-Pharmacy - Vitality Essential Nutri	0	0.0	0	44.99	0	0.0	-44.99	0.0	0.0	OK (0 d cover)	0
+ME1824	Mela-Pharmacy - Peak Performance Nutriti	0	0.0	0	81.99	0	0.0	-81.99	0.0	0.0	OK (0 d cover)	0
+37-VS1C-79P5	Mela-Pharmacy - Activate-C - Family Size	0	1.5	0	30.19	0	0.0	-30.19	0.0	0.0	BUY (out of stock, sells 1.5/mo)	0
+ME1622	Ecosense - Tough and Tender - Lavender -	0	0.0	0	6.99	0	0.0	-6.99	0.0	0.0	OK (0 d cover)	0
+ME0090	(not in sheet) Melaleuca Oil T36-C5, 1 f	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME1645	Mela-Pharmacy - Peak Performance Nutriti	0	0.0	0	81.99	129.5	110.08	5.17	0.0	0.0	BUY MORE (0 d cover)	0
+ME1507	Toothcare - Breath-Away Mouth Rinse - 16	4	0.7	180	14.18	0	0.0	-14.18	0.0	0.0	STOP buying (180 d cover)	0
+ME1826	Mela-Pharmacy - Vitality Essential Nutri	0	0.0	0	44.99	0	0.0	-44.99	0.0	0.0	OK (0 d cover)	0
+I0-FUBR-S9CU	Ecosense - Clear Power Glass Cleaner - 8	0	0.0	0	6.99	0	0.0	-6.99	0.0	0.0	OK (0 d cover)	0
+ME1819	Mela-Pharmacy - Collagen Boost with Cera	0	0.7	0	39.89	84.99	72.24	15.63	0.0	0.0	BUY (out of stock, sells 0.7/mo)	0
+ME0003	Renew - Lotion - 1oz	0	4.0	0	2.09	6.24	6.24	1.15	0.0	0.0	BUY (out of stock, sells 4.0/mo)	0
+ME1201	Mela-Pharmacy - ProvexCV	0	0.0	0	30.19	55.99	47.59	2.45	0.0	0.0	BUY MORE (0 d cover)	0
+ME0083	(not in sheet) Melaleuca MELABRITE 6X, C	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME1657	Exercise - B-Fuel - Raspberry Lemonade -	0	0.0	0	2.375	0	0.0	-2.38	0.0	0.0	OK (0 d cover)	0
+GF-Y56X-CX1Z	Mela-Pharmacy - MelaGel Tube (new listin	0	0.0	0	8.39	0	0.0	-8.39	0.0	0.0	OK (0 d cover)	0
+ME1623	Ecosense - Lemon Brite - 16oz - Lavender	0	0.0	0	4.39	0	0.0	-4.39	0.0	0.0	OK (0 d cover)	0
+HB-YB7V-EIA1	Ecosense - Tub and Tile - 8oz - 2-Pack	3	0.3	270	13.98	0	0.0	-13.98	0.0	0.0	STOP buying (270 d cover)	0
+ME1827	Mela-Pharmacy - Vitality Essential Nutri	0	0.0	0	44.99	0	0.0	-44.99	0.0	0.0	OK (0 d cover)	0
+ME1238	Mela-Pharmacy - Phytomega 	0	1.3	0	16.595	0	0.0	-16.59	0.0	0.0	BUY (out of stock, sells 1.3/mo)	0
+ME1806	Mela-Pharmacy - Peak Performance Nutriti	0	0.0	0	81.99	0	0.0	-81.99	0.0	0.0	OK (0 d cover)	0
+ME1505	Ecosense - PreSpot - 8oz - 2-Pack	2	0.7	90	12.98	0	0.0	-12.98	0.0	0.0	OK (90 d cover)	0
+ME1236	Laundry - MelaBoost - Garden Lavender (M	0	0.0	0	11.99	0	0.0	-11.99	0.0	0.0	OK (0 d cover)	0
+ME1124	Mela-Pharmacy - Coldwater Omega 3	0	0.7	0	17.19	40.0	34.0	7.85	0.0	0.0	BUY (out of stock, sells 0.7/mo)	0
+ME1102	Mela-Pharmacy - Florify Daily Probiotic	0	1.3	0	18.49	0	0.0	-18.49	0.0	0.0	BUY (out of stock, sells 1.3/mo)	0
+ME1673	Beauty - Sei Bella Defense and Repair Tr	0	0.0	0	35.5	56.95	48.41	1.52	0.0	0.0	BUY MORE (0 d cover)	0
+ME049	Ecosense - Clear Power - 8oz	0	2.7	0	6.99	29.5	25.07	8.48	0.0	0.0	BUY (out of stock, sells 2.7/mo)	0
+ME1409	Mela-Pharmacy - Good Zymes	0	1.0	0	16.99	0	0.0	-16.99	0.0	0.0	BUY (out of stock, sells 1.0/mo)	0
+GE-Z30Q-AZH6	(not in sheet) Activate-C Melaleuca Immu	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+2Y-LBJT-OTHD	Dental - Exceed Cinnamon	0	0.8	0	4.59	0	0.0	-4.59	0.0	0.0	BUY (out of stock, sells 0.8/mo)	0
+HN-7OON-4N0S	Ecosense - PreSpot Gel with Brush (new l	0	0.0	0	4.19	0	0.0	-4.19	0.0	0.0	OK (0 d cover)	0
+PO-PSQI-PHBJ	(not in sheet) Melaleuca Replenex Rebuil	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME0048	(not in sheet) Melaleuca Rustic Touch Fu	0	0.0	0	0.0	0	0.0	0.0	0.0	0.0	OK (0 d cover)	0
+ME1641	Ecosense - Sol-U-Mel - Lavender - 8oz	0	0.0	0	11.99	0	0.0	-11.99	0.0	0.0	OK (0 d cover)	0
+05-SH42-DDII	Exercise - GC Control Creamy Vanilla Bea	0	0.7	0	27.29	81.87	69.59	26.83	0.0	0.0	BUY (out of stock, sells 0.7/mo)	0
+ME1424	Exercise - Access - Chocolate S'mores Sp	0	0.0	0	16.99	0	0.0	-16.99	0.0	0.0	OK (0 d cover)	0
