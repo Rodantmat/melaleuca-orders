@@ -1,11 +1,11 @@
-# 2026-12-11T04:48:44Z  feed  success  run 48715219466
+# 2026-12-12T02:57:47Z  feed  success  run 48921657094
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
   myi                          DONE
   feeprev                      DONE
-  orders_00                    DONE
   listings                     DONE
+  orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
   orders_03                    DONE
@@ -25,8 +25,8 @@ Summary
   planning       OK
   myi            OK
   feeprev        OK
-  orders_00      OK
   listings       OK
+  orders_00      OK
   orders_01      OK
   orders_02      OK
   orders_03      OK
@@ -40,7 +40,7 @@ demand history: 144 products with orders, 182 with a stock ledger (folder /home/
 
 Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed
   Inventory rows: 178 | FBA rows: 175 | fees known: 177
-  note: 14 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1201, ME1236, ME1252, ME1424, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828
+  note: 13 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME0090, ME1201, ME1252, ME1424, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828
   note: sales history carried over to B0HF3N73XB from B007134WGC: 1 units in 90 days
   note: 2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083
   note: no fee for 7T-WC7K-W0T9: {'Type': 'Sender', 'Code': 'InvalidParameterValue', 'Message': 'There is an clie
