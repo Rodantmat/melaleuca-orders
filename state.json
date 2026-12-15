@@ -21,18 +21,18 @@
   },
   "3": {
    "tab": "Liliana C",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-15T04:24:54Z",
+   "next_scrape": "2026-12-15T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
   },
   "4": {
    "tab": "Marcos F",
-   "mode": "idle",
-   "armed": "2026-11-25T03:42:14Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-15T04:33:31Z",
+   "next_scrape": "2026-12-15T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-15T04:22:15Z"
+ "updated": "2026-12-15T04:37:18Z"
 }
