@@ -1,10 +1,10 @@
-# 2026-12-15T01:44:59Z  feed  success  run 49439677048
+# 2026-12-15T09:02:24Z  feed  success  run 49502101663
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
-  myi                          DONE
   listings                     DONE
   feeprev                      DONE
+  myi                          DONE
   orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
@@ -23,9 +23,9 @@ Reading the live Buy Box price of 178 ASINs (about 4 minutes) ...
 
 Summary
   planning       OK
-  myi            OK
   listings       OK
   feeprev        OK
+  myi            OK
   orders_00      OK
   orders_01      OK
   orders_02      OK
