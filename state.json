@@ -5,37 +5,37 @@
    "tab": "David H",
    "mode": "waiting",
    "armed": "2026-12-15T03:59:37Z",
-   "next_scrape": "2026-12-15T14:00:00Z",
+   "next_scrape": "2026-12-15T16:16:01Z",
    "tries": 0,
    "note": "",
-   "last_error": ""
+   "last_error": "order history showed no orders | url https://ca.melaleuca.com/my-account/order-history?sc_lang=en-ca | Skip to Main Navi"
   },
   "2": {
    "tab": "Liliana O",
    "mode": "waiting",
    "armed": "2026-12-15T04:15:16Z",
-   "next_scrape": "2026-12-15T14:00:00Z",
+   "next_scrape": "2026-12-15T16:16:01Z",
    "tries": 0,
    "note": "",
-   "last_error": ""
+   "last_error": "order history showed no orders | url https://ca.melaleuca.com/my-account/order-history?sc_lang=en-ca | Skip to Main Navi"
   },
   "3": {
    "tab": "Liliana C",
    "mode": "waiting",
    "armed": "2026-12-15T04:24:54Z",
-   "next_scrape": "2026-12-15T14:00:00Z",
+   "next_scrape": "2026-12-15T16:16:01Z",
    "tries": 0,
    "note": "",
-   "last_error": ""
+   "last_error": "order history showed no orders | url https://ca.melaleuca.com/my-account/order-history?sc_lang=en-ca | Skip to Main Navi"
   },
   "4": {
    "tab": "Marcos F",
    "mode": "waiting",
    "armed": "2026-12-15T04:33:31Z",
-   "next_scrape": "2026-12-15T14:00:00Z",
+   "next_scrape": "2026-12-15T16:16:01Z",
    "tries": 0,
    "note": "",
-   "last_error": ""
+   "last_error": "order history showed no orders | url https://ca.melaleuca.com/my-account/order-history?sc_lang=en-ca | Skip to Main Navi"
   },
   "5": {
    "tab": "Alexandra S",
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-15T04:37:18Z"
+ "updated": "2026-12-15T14:16:01Z"
 }
