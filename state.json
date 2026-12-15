@@ -3,9 +3,9 @@
  "accounts": {
   "1": {
    "tab": "David H",
-   "mode": "idle",
-   "armed": "2026-11-26T21:25:43Z",
-   "next_scrape": "",
+   "mode": "waiting",
+   "armed": "2026-12-15T03:59:37Z",
+   "next_scrape": "2026-12-15T14:00:00Z",
    "tries": 0,
    "note": "",
    "last_error": ""
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-07T23:28:49Z"
+ "updated": "2026-12-15T04:07:11Z"
 }
