@@ -1,4 +1,4 @@
-# 2026-12-16T19:27:38Z  reprice  success  run 49882531702
+# 2026-12-16T23:30:57Z  reprice  success  run 49930311564
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -11,23 +11,23 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 140 of 179 ASINs read
   live Buy Box prices: 160 of 179 ASINs read
   live Buy Box prices: 179 of 179 ASINs read
-Amazon target prices (FOEP) read for 72 products
+Amazon target prices (FOEP) read for 74 products
 seller id found
-decided 159 products: {'hold': 149, 'down': 6, 'up': 4} ; applied this run: 3
-  76-KHS9-9FXW down 48.29 -> 46.84  drought/surplus: 22 days without sale (limit 14), 69 days of supply | SHADOW (not applied)
+decided 159 products: {'hold': 149, 'revert': 1, 'down': 7, 'up': 2} ; applied this run: 4
+  4K-5OF1-YPS3 revert 21.59 -> 19.99  after the raise to 21.59 the sales speed fell to 0% of before - back to 19.99
+  76-KHS9-9FXW down 48.29 -> 46.84  drought/surplus: 22 days without sale (limit 18), 108 days of supply | SHADOW (not applied)
+  ME0008 down 28.17 -> 27.47  no stock, market (Buy Box) at 27.50 and we are at 28.17: priced for the market (27.47, floor 19.65) so the uni
   ME0111 down 28.99 -> 28.12  drought/surplus: 3 days without sale (limit 30), 120 days of supply | SHADOW (not applied)
-  ME0266 down 39.97 -> 37.92  no stock, market (Buy Box) at 37.95 and we are at 39.97: priced for the market (37.92, floor 36.99) so the uni
   ME0357 up 18.47 -> 19.98  Buy Box owner nearly sold out (owner has 1 left): raise ahead of it to 19.98, below the next seller at 19.99 |
-  ME1135 up 41.79 -> 45.13  no stock and nobody else sells it: raise to 45.13 so the price is strong when the units land
+  ME1138 up 48.93 -> 52.84  no stock and nobody else sells it: raise to 52.84 so the price is strong when the units land
   ME1410 down 29.99 -> 29.09  drought/surplus: 12 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
   ME1441 down 24.96 -> 24.21  drought/surplus: 3 days without sale (limit 30), 102 days of supply | SHADOW (not applied)
-  ME1485 up 49.49 -> 51.98  Buy Box owner nearly sold out (owner has 1 left): raise ahead of it to 51.98, below the next seller at 51.99 |
-  ME1655 up 33.27 -> 34.6  alone on the listing, sells 0.04/day: test 34.60
   MQ-F85D-3ON7 down 33.43 -> 32.43  drought/surplus: 8 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
-units to sell 1337 | cost paid 10183 | at your listed prices 39554 | net payout base 28034 | net payout conservative 25503
-Counter({'OK': 87, 'STOP buying': 23, 'BUY MORE': 22, 'BUY LESS': 19, 'BUY': 17, 'STOP buying - no sales 90d': 7})
-market depth for 156 products: {'LOW': 93, 'MEDIUM': 49, 'HIGH': 14}
-bb intel: 151 ASINs, we own the box in 39% of web scans; API vs web: {('same seller', 'same price'): 118, ('different seller', 'different price'): 29, ('same seller', 'different price'): 3, ('different seller', 'same price'): 1}
+  PQ-6D5S-MTW1 down 82.95 -> 80.46  drought/surplus: 34 days without sale (limit 30), 90 days of supply
+units to sell 1238 | cost paid 9510 | at your listed prices 36844 | net payout base 26226 | net payout conservative 23807
+Counter({'OK': 86, 'BUY MORE': 26, 'STOP buying': 21, 'BUY LESS': 18, 'BUY': 17, 'STOP buying - no sales 90d': 7})
+market depth for 156 products: {'LOW': 93, 'MEDIUM': 48, 'HIGH': 15}
+bb intel: 152 ASINs, we own the box in 39% of web scans; API vs web: {('different seller', 'same price'): 3, ('same seller', 'same price'): 131, ('different seller', 'different price'): 18}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 10, 'DROP-CANDIDATE': 9, 'WATCH': 8, 'HOLD': 45} | restock alerts 21 (profit at risk $911/month) | rival alerts 31 | outcomes 326
+reports: rival stock hints {'WAIT': 12, 'DROP-CANDIDATE': 8, 'WATCH': 8, 'HOLD': 48} | restock alerts 21 (profit at risk $1034/month) | rival alerts 31 | outcomes 326
