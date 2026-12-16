@@ -1,4 +1,4 @@
-# 2026-12-16T07:26:50Z  reprice  success  run 49742317316
+# 2026-12-16T15:28:15Z  reprice  success  run 49830706770
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,18 +13,22 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 73 products
 seller id found
-decided 159 products: {'hold': 152, 'down': 5, 'up': 1, 'revert': 1} ; applied this run: 3
+decided 159 products: {'hold': 148, 'down': 8, 'up': 2, 'revert': 1} ; applied this run: 6
   76-KHS9-9FXW down 48.29 -> 46.84  drought/surplus: 22 days without sale (limit 14), 69 days of supply | SHADOW (not applied)
+  LP-R08I-0PFV down 74.08 -> 71.86  drought/surplus: 37 days without sale (limit 30), 810 days of supply
+  ME0066 down 39.92 -> 38.92  no stock, market (Buy Box) at 38.95 and we are at 39.92: priced for the market (38.92, floor 38.51) so the uni
   ME0068 up 19.89 -> 21.88  Buy Box owner nearly sold out (owner has 2 left, gone in ~5 days): raise ahead of it to 21.88, below the next 
   ME0111 down 28.99 -> 28.12  drought/surplus: 3 days without sale (limit 30), 120 days of supply | SHADOW (not applied)
-  ME1165 down 125.96 -> 110.84  no Buy Box shown (only offer, price 125.96 is above the 96.99 ceiling): step toward the ceiling so the stock c
+  ME1131 down 10.03 -> 9.73  drought/surplus: 40 days without sale (limit 22), 82 days of supply; market price 8.84
   ME1410 down 29.99 -> 29.09  drought/surplus: 12 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
-  ME1415 down 63.93 -> 58.92  no stock, market (Buy Box) at 58.95 and we are at 63.93: priced for the market (58.92, floor 40.96) so the uni
-  OI-SORQ-OAIE revert 51.49 -> 47.68  after the raise to 51.49 the sales speed fell to 0% of before - back to 47.68
-units to sell 1366 | cost paid 10445 | at your listed prices 40425 | net payout base 28131 | net payout conservative 25652
-Counter({'OK': 90, 'STOP buying': 24, 'BUY LESS': 20, 'BUY': 18, 'BUY MORE': 16, 'STOP buying - no sales 90d': 7})
-market depth for 156 products: {'LOW': 92, 'MEDIUM': 48, 'HIGH': 16}
-bb intel: 151 ASINs, we own the box in 39% of web scans; API vs web: {('same seller', 'same price'): 123, ('different seller', 'same price'): 8, ('different seller', 'different price'): 18, ('same seller', 'different price'): 2}
+  ME1418 up 38.96 -> 42.08  alone on the listing, sells 0.24/day: test 42.08
+  ME1635 revert 54.15 -> 50.14  after the raise to 54.15 the sales speed fell to 0% of before - back to 50.14
+  ME1649 down 32.92 -> 30.47  no stock, market (Buy Box) at 30.50 and we are at 32.92: priced for the market (30.47, floor 18.54) so the uni
+  MQ-F85D-3ON7 down 33.43 -> 32.43  drought/surplus: 8 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
+units to sell 1390 | cost paid 10553 | at your listed prices 41023 | net payout base 28511 | net payout conservative 26042
+Counter({'OK': 85, 'STOP buying': 24, 'BUY LESS': 23, 'BUY MORE': 18, 'BUY': 18, 'STOP buying - no sales 90d': 7})
+market depth for 156 products: {'LOW': 92, 'MEDIUM': 50, 'HIGH': 14}
+bb intel: 151 ASINs, we own the box in 39% of web scans; API vs web: {('same seller', 'same price'): 126, ('different seller', 'different price'): 23, ('different seller', 'same price'): 1, ('same seller', 'different price'): 1}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 12, 'DROP-CANDIDATE': 8, 'WATCH': 7, 'HOLD': 53} | restock alerts 21 (profit at risk $900/month) | rival alerts 30 | outcomes 326
+reports: rival stock hints {'WAIT': 10, 'DROP-CANDIDATE': 8, 'WATCH': 8, 'HOLD': 46} | restock alerts 21 (profit at risk $911/month) | rival alerts 31 | outcomes 326
