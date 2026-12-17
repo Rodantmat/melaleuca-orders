@@ -65,7 +65,16 @@ def scrape(an, days=50, log=print):
             for k in range(3):
                 pg.goto(ms.BASE + "/my-account/order-history", wait_until="domcontentloaded", timeout=60000)
                 s.settle(7000 + 4000 * k)
+                try: pg.wait_for_selector("text=Order #", timeout=25000)       # the order list loads after the page itself
+                except Exception: pass
                 cards = pg.evaluate(JS)
+                if not cards:                                                 # page layout changed: read the orders from the page text instead
+                    try:
+                        txt = pg.inner_text("body")
+                        cards = [{"date": m.group(1), "number": m.group(2), "total": m.group(3), "points": m.group(4), "opts": []} for m in re.finditer(
+                            r"Order Date:\s*([A-Za-z]+ \d+, \d{4})\s*Order #:\s*(\d+)\s*Total:\s*(\$[\d,.]+)\s*Points:\s*(\d+)", txt)]
+                    except Exception:
+                        cards = []
                 if cards: break
             if not cards:
                 try:
