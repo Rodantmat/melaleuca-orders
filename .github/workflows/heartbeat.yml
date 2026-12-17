@@ -43,7 +43,7 @@ jobs:
             hm=$(date -u +%H%M); h=$((10#${hm:0:2})); m=$((10#${hm:2:2})); mins=$((h*60+m))
             for slot in 197 437 677 917 1157 1397; do
               if [ $mins -ge $slot ] && [ $mins -lt $((slot+20)) ]; then
-                recent=$(gh api "repos/$REPO/actions/workflows/reprice.yml/runs?per_page=3" -q "[.workflow_runs[]|select((.created_at|fromdateiso8601) > $((now-10800)))]|length" 2>/dev/null || echo 0)
+                recent=$(gh api "repos/$REPO/actions/workflows/reprice.yml/runs?per_page=6" -q "[.workflow_runs[]|select((.created_at|fromdateiso8601) > $((now-10800)) and (.event==\"workflow_dispatch\" or ((.updated_at|fromdateiso8601)-(.run_started_at|fromdateiso8601) > 120)))]|length" 2>/dev/null || echo 0)
                 if [ "${recent:-0}" = "0" ]; then
                   gh api -X POST "repos/$REPO/actions/workflows/reprice.yml/dispatches" -f ref=main >/dev/null 2>&1 && echo "reprice dispatched $(date -u +%H:%M)" || echo "reprice dispatch failed"
                 fi
