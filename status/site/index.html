@@ -72,7 +72,7 @@ function fmt(s,withDow){const p=parse(s);if(!p)return"";const dt=new Date(Date.U
   if(p.h!==null&&!(p.h===0&&p.mi===0)){const ap=p.h>=12?"PM":"AM",h=p.h%12||12;t+=", "+h+":"+String(p.mi).padStart(2,"0")+" "+ap}return t}
 const TZ={main:"America/Los_Angeles",toronto:"America/Toronto",vancouver:"America/Vancouver"};
 function fmtTZ(iso,reg,dow){ // carrier times are UTC: shown in the time zone of the delivery address; a midnight result means "date only"
-  if(!iso||!/T\d\d:\d\d/.test(iso))return fmt(iso,dow);
+  if(!iso||!/T\d\d:\d\d/.test(iso)||/T00:00(:00(\.0+)?)?(Z|$)/.test(iso))return fmt(iso,dow); // midnight UTC = date only (do not shift it to the day before)
   try{const d=new Date(iso);if(isNaN(d))return fmt(iso,dow);
     const f=new Intl.DateTimeFormat("en-US",{timeZone:TZ[VIEW],weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",hour12:true,hourCycle:"h12"}).formatToParts(d);
     const g=t=>(f.find(p=>p.type===t)||{}).value||"";const hh=new Intl.DateTimeFormat("en-US",{timeZone:TZ[VIEW],hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
@@ -85,7 +85,7 @@ function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","
 const LBL={DELIVERED:"Delivered",TRANSIT:"In transit",PRE_TRANSIT:"Label created",FAILURE:"Problem",RETURNED:"Returned",NONE:"Not shipped",UNKNOWN:"No info"};
 function skey(r){return r.status||"UNKNOWN"}
 function etaText(r){if(r.status==="DELIVERED")return r.delivered_at?"Delivered "+fmtTZ(r.delivered_at,r.region,true):"Delivered";if(r.eta)return "ETA "+fmtTZ(r.eta,r.region,true);return r.status==="NONE"?"":"ETA not available yet"}
-function etaMs(r){if(!r.eta||r.status==="DELIVERED")return Infinity;const t=Date.parse(/T\d\d:\d\d/.test(r.eta)?r.eta:r.eta+"T12:00:00Z");return isNaN(t)?Infinity:t}
+function etaMs(r){if(!r.eta||r.status==="DELIVERED")return Infinity;const e0=/T00:00(:00(\.0+)?)?(Z|$)/.test(r.eta)?r.eta.slice(0,10):r.eta;const t=Date.parse(/T\d\d:\d\d/.test(e0)?e0:e0+"T12:00:00Z");return isNaN(t)?Infinity:t}
 function render(){
   if(!DATA)return;
   const rows=DATA.rows.slice();
@@ -114,7 +114,7 @@ function render(){
     const f=g.all[0], tot=g.all.filter(r=>r.tracking).length, dl=g.all.filter(r=>r.status==="DELIVERED").length, nxt=best(g);
     let sum="";
     if(tot&&dl===tot)sum=`<span class="pill s-DELIVERED">All delivered</span>`;
-    else if(tot)sum=`<span class="pill s-${dl?"TRANSIT":"UNKNOWN"}">${dl} of ${tot} delivered</span>`+(isFinite(nxt)?`<div class="nx">next ETA ${esc(fmtTZ(new Date(nxt).toISOString(),f.region,true))}</div>`:"");
+    else if(tot)sum=`<span class="pill s-${dl?"TRANSIT":"UNKNOWN"}">${dl} of ${tot} delivered</span>`+(isFinite(nxt)?`<div class="nx">next ETA ${esc(fmtTZ((f.all.find(x=>etaMs(x)===nxt)||{}).eta||new Date(nxt).toISOString(),f.region,true))}</div>`:"");
     const orders=[...new Set(g.list.map(r=>r.order_no))];
     const body=orders.map(o=>{const rs=g.list.filter(r=>r.order_no===o);
       return (orders.length>1?`<div class="oh">Order ${esc(fmt(rs[0].order_date,false))}</div>`:"")+rs.map(r=>`<div class="pk">
