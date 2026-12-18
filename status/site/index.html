@@ -71,11 +71,11 @@ function parse(s){const m=/^(\d{4})-(\d\d)-(\d\d)(?:[T ](\d\d):(\d\d))?/.exec(s|
 function fmt(s,withDow){const p=parse(s);if(!p)return"";const dt=new Date(Date.UTC(p.y,p.mo,p.d));let t=(withDow?DOW[dt.getUTCDay()]+" ":"")+MON[p.mo]+" "+p.d;
   if(p.h!==null&&!(p.h===0&&p.mi===0)){const ap=p.h>=12?"PM":"AM",h=p.h%12||12;t+=", "+h+":"+String(p.mi).padStart(2,"0")+" "+ap}return t}
 const TZ={main:"America/Los_Angeles",toronto:"America/Toronto",vancouver:"America/Vancouver"};
-function fmtTZ(iso,reg,dow){ // carrier times are UTC: shown in the time zone of the delivery address; a midnight result means "date only"
+function fmtTZ(iso,reg,dow){ // carrier times are UTC: shown in the viewing device time zone (auto-adjusts when travelling); a midnight result means "date only"
   if(!iso||!/T\d\d:\d\d/.test(iso)||/T00:00(:00(\.0+)?)?(Z|$)/.test(iso))return fmt(iso,dow); // midnight UTC = date only (do not shift it to the day before)
   try{const d=new Date(iso);if(isNaN(d))return fmt(iso,dow);
-    const f=new Intl.DateTimeFormat("en-US",{timeZone:TZ[VIEW],weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",hour12:true,hourCycle:"h12"}).formatToParts(d);
-    const g=t=>(f.find(p=>p.type===t)||{}).value||"";const hh=new Intl.DateTimeFormat("en-US",{timeZone:TZ[VIEW],hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
+    const f=new Intl.DateTimeFormat("en-US",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",hour12:true,hourCycle:"h12"}).formatToParts(d);
+    const g=t=>(f.find(p=>p.type===t)||{}).value||"";const hh=new Intl.DateTimeFormat("en-US",{hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
     const date=(dow?g("weekday")+" ":"")+g("month")+" "+g("day");
     return (hh==="24:00"||hh==="00:00")?date:date+", "+g("hour")+":"+g("minute")+" "+g("dayPeriod");
   }catch(e){return fmt(iso,dow)}}
@@ -92,7 +92,7 @@ function render(){
   $("ttl").textContent=VIEW==="main"?"Melaleuca orders - tracking":(VIEW==="toronto"?"Toronto - tracking":"Vancouver - tracking");
   const mn=DATA.month?new Date(Date.UTC(+DATA.month.slice(0,4),+DATA.month.slice(5,7)-1,1)).toLocaleString("en-US",{month:"long",year:"numeric",timeZone:"UTC"}):"";
   const people=new Set(rows.map(r=>r.account)).size;
-  $("sub").innerHTML=esc(mn)+" orders &middot; "+people+" people &middot; "+rows.length+" packages &middot; delivery status checked "+ago(DATA.generated_status)+(VIEW==="main"?" &middot; orders read "+ago(DATA.generated_full):"")+" &middot; times in "+TZNAME[VIEW];
+  $("sub").innerHTML=esc(mn)+" orders &middot; "+people+" people &middot; "+rows.length+" packages &middot; delivery status checked "+ago(DATA.generated_status)+(VIEW==="main"?" &middot; orders read "+ago(DATA.generated_full):"")+" &middot; times in "+(()=>{try{return "your device time ("+Intl.DateTimeFormat().resolvedOptions().timeZone.replace(/_/g," ")+")"}catch(e){return TZNAME[VIEW]}})();
   const cnt={};rows.forEach(r=>cnt[skey(r)]=(cnt[skey(r)]||0)+1);
   $("chips").innerHTML=`<span class="chip ${CHIP===""?"on":""}" data-c="">All ${rows.length}</span>`+["DELIVERED","TRANSIT","PRE_TRANSIT","FAILURE","RETURNED","UNKNOWN","NONE"].filter(k=>cnt[k]).map(k=>`<span class="chip ${CHIP===k?"on":""}" data-c="${k}">${LBL[k]} ${cnt[k]}</span>`).join("");
   document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{CHIP=c.dataset.c;render()});
