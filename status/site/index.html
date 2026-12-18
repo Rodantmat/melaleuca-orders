@@ -114,7 +114,7 @@ function render(){
     const f=g.all[0], tot=g.all.filter(r=>r.tracking).length, dl=g.all.filter(r=>r.status==="DELIVERED").length, nxt=best(g);
     let sum="";
     if(tot&&dl===tot)sum=`<span class="pill s-DELIVERED">All delivered</span>`;
-    else if(tot)sum=`<span class="pill s-${dl?"TRANSIT":"UNKNOWN"}">${dl} of ${tot} delivered</span>`+(isFinite(nxt)?`<div class="nx">next ETA ${esc(fmtTZ((f.all.find(x=>etaMs(x)===nxt)||{}).eta||new Date(nxt).toISOString(),f.region,true))}</div>`:"");
+    else if(tot)sum=`<span class="pill s-${dl?"TRANSIT":"UNKNOWN"}">${dl} of ${tot} delivered</span>`+(isFinite(nxt)?`<div class="nx">next ETA ${esc(fmtTZ((g.all.find(x=>etaMs(x)===nxt)||{}).eta||new Date(nxt).toISOString(),f.region,true))}</div>`:"");
     const orders=[...new Set(g.list.map(r=>r.order_no))];
     const body=orders.map(o=>{const rs=g.list.filter(r=>r.order_no===o);
       return (orders.length>1?`<div class="oh">Order ${esc(fmt(rs[0].order_date,false))}</div>`:"")+rs.map(r=>`<div class="pk">
