@@ -1,22 +1,24 @@
-# 2026-12-18T22:54:27Z  bb_web  success  run 50400832650
-rival stock reads: ON (budget 80)
-browser session 1 on proxy port 10090  (0 of 179 products read so far, wire 0.0 MB)
+# 2026-12-19T06:55:36Z  bb_web  success  run 50454669206
+rival stock reads: off (budget 80)
+browser session 1 on proxy port 10096  (0 of 179 products read so far, wire 0.0 MB)
   1/30  price=62.95 seller=Qmax Brands  (0.1 MB so far)
-  21/30  price=None seller=None  (12.3 MB so far)
-browser session 2 on proxy port 10104  (30 of 179 products read so far, wire 3.6 MB)
-  1/30  price=23.99 seller=None  (5.4 MB so far)
-  21/30  price=24.2 seller=aboutcare00  (36.0 MB so far)
-browser session 3 on proxy port 10113  (60 of 179 products read so far, wire 11.6 MB)
+  21/30  price=None seller=None  (4.9 MB so far)
+browser session 2 on proxy port 10103  (30 of 179 products read so far, wire 2.9 MB)
+rate limited (503) after 2 ASINs - switching IP
+browser session 3 on proxy port 10118  (30 of 179 products read so far, wire 2.9 MB)
+  1/30  price=22.95 seller=MEGA SAVINGS  (1.9 MB so far)
+  21/30  price=23.9 seller=Pure Science USA  (17.6 MB so far)
+browser session 4 on proxy port 10124  (60 of 179 products read so far, wire 7.1 MB)
   1/30  price=81.87 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=61.79 seller=Flipping Magic  (16.9 MB so far)
-browser session 4 on proxy port 10123  (90 of 179 products read so far, wire 16.7 MB)
+  21/30  price=61.79 seller=Flipping Magic  (8.2 MB so far)
+browser session 5 on proxy port 10137  (90 of 179 products read so far, wire 9.1 MB)
   1/30  price=59.99 seller=Flipping Magic  (0.1 MB so far)
-  21/30  price=15.3 seller=aboutcare00  (9.5 MB so far)
-browser session 5 on proxy port 10139  (120 of 179 products read so far, wire 20.8 MB)
+  21/30  price=15.3 seller=aboutcare00  (10.1 MB so far)
+browser session 6 on proxy port 10147  (120 of 179 products read so far, wire 12.8 MB)
   1/30  price=73.7 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=59.99 seller=E&C Sale  (30.0 MB so far)
-browser session 6 on proxy port 10150  (150 of 179 products read so far, wire 32.2 MB)
+  21/30  price=58.0 seller=GLSGoods  (16.9 MB so far)
+browser session 7 on proxy port 10162  (150 of 179 products read so far, wire 18.0 MB)
   1/29  price=25.89 seller=MIMI HEALTH  (1.6 MB so far)
-  21/29  price=40.01 seller=Flipping Magic  (28.7 MB so far)
-proxy traffic on the wire: 39.4 MB in 306 requests; by type: {'document': 37.2, 'fetch': 1.8}
-web Buy Box: 179 ASINs read, 134 with a price, we win 71, errors 8
+  21/29  price=40.01 seller=Flipping Magic  (21.4 MB so far)
+proxy traffic on the wire: 22.7 MB in 247 requests; by type: {'document': 20.5, 'fetch': 1.9}
+web Buy Box: 179 ASINs read, 139 with a price, we win 73, errors 8
