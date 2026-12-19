@@ -1,0 +1,50 @@
+asin	sku	box_owner	type	box_price	our_price	our_gap_pct	owner_left	reads	owner_sales_per_day	owner_days_to_zero	our_stock	our_sold_per_month	our_cover_days	hint	why	next_price	cheap_plenty_price
+B0F37XMH8Q	ME1304	MEGA SAVINGS	M	33.95	39.99	17.8	3	69	0.82	3.7	7.0	13.7	53.0	WAIT	owner has 3 left, gone in ~4 days		
+B08PSS11NS	ME0096	A19EVQ61SG2OSD	M	54.99	64.12	16.6	1	1			2.0	12.3	22.0	WAIT	owner has 1 left	58.0	
+B0DSVBYQ7M	ME1202	MIMI HEALTH	M	18.8	18.89	0.5	2	4	0.00		2.0	11.2	32.0	WAIT	owner has 2 left	18.99	
+B017RW4LTE	ME0066	Top Quality of Life	F	38.4	38.92	1.4	3	17	0.10	31.0	0.0	7.0	0.0	WAIT	owner has 3 left, gone in ~31 days	39.95	
+B00J4F85C2	ME0102	GLSGoods	M	22.99	26.89	17.0	2	10			24.0	6.0	120.0	WAIT	owner has 2 left	23.7	
+B01JKSBEKC	ME0009	Arantxa store	M	22.0	24.88	13.1	2	6	0.00		0.0	4.3	28.0	WAIT	owner has 2 left	23.0	
+B008L2GZJO	ME0070	GMVC Global Market Value Center LLC	M	41.99	44.49	6.0	2	5			6.0	4.0	82.0	WAIT	owner has 2 left	44.49	
+B00P1G0H24	ME0003	Holmes Market Co.	M	8.17	8.17	0.0	1	2	0.00		0.0	4.0	0.0	WAIT	owner has 1 left	8.2	
+B004OURVLI	ME0011	KHALMA	F	51.99	49.96	-3.9	3	40			0.0	3.8	55.0	WAIT	owner has 3 left		
+B0052H0OFC	ME0030	Making Memories Together	M	32.95	32.97	0.1	1	3			0.0	1.5	100.0	WAIT	owner has 1 left		
+B095XNBDGX	ME1646	Qmax Brands	M	44.0	43.97	-0.1	2	58	0.22	9.0	0.0	1.0	30.0	WAIT	owner has 2 left, gone in ~9 days		
+B00CBYCYD4	ME0361	A1Y5P7PMGQW2SO	M	51.0	50.97	-0.1	3	17	0.00		0.0	0.8	72.0	WAIT	owner has 3 left	51.9	
+B000NZ4ETK	ME1124	GLSGoods	M	38.99	46.35	18.9	2	53	0.00		0.0	0.7	0.0	WAIT	owner has 2 left	42.95	
+B0088VS4QK	ME0064	MIMI HEALTH	M	25.89	25.86	-0.1	1	5	0.00		0.0	0.7	0.0	WAIT	owner has 1 left	27.75	
+B07MWDCFRZ	ME0039	Vanessa’s Sales Corporation	M	27.0	28.39	5.1	4	1			3.0	8.2	18.0	DROP-CANDIDATE	a cheaper seller (26.79) has plenty of stock, we have 18 days of cover	27.99	26.79
+B00OH20CSC	ME0031	Vanessa’s Sales Corporation	M	19.5	20.86	7.0	4	2			2.0	2.5	60.0	DROP-CANDIDATE	a cheaper seller (19.50) has plenty of stock, we have 60 days of cover	19.95	19.5
+B0DS9JN9D7	ME1158	Brightlightning LLC	M	24.99	24.79	-0.8	2	1			20.0	13.2	68.0	WATCH		25.0	23.99
+B071CWBVBR	ME0033	Multyshops	F	28.0	26.92	-3.9	11	1			1.0	11.5	31.0	WATCH		30.0	
+B00UTYY4QS	ME0282	aboutcare00	F	10.99	10.99	0.0	7	3	0.46	15.2	1.0	10.8	39.0	WATCH		11.25	
+B00712RI3M	ME0360	Oasis Enterprises LLC	F	24.49	25.39	3.7	20+/none	5			5.0	9.8	24.0	WATCH		24.76	
+B018C5698G	ME1131	aboutcare00	F	9.99	9.73	-2.6	20+/none	0			2.0	6.0	60.0	WATCH		12.5	
+B001TNTWC4	ME0020	Pure Science USA	F	18.5	19.96	7.9	20+/none	0			0.0	15.8	28.0	HOLD	no stock: priced by the zero-stock rules	18.84	18.5
+B00C0L5282	ME0046	Pure Science USA	F	16.95	18.18	7.3	11	4			0.0	14.8	42.0	HOLD	no stock: priced by the zero-stock rules	18.99	
+B0F3BSMXPZ	ME1431	A1Y5P7PMGQW2SO	M	40.99	44.23	7.9	3	50	0.00		0.0	11.3	3.0	HOLD	no stock: priced by the zero-stock rules	41.99	39.99
+B004OV2DYW	ME0266	A1C9NU1F3O16W2	M	40.0	40.32	0.8	12	2			0.0	10.5	43.0	HOLD	no stock: priced by the zero-stock rules	41.97	40.0
+B00AA68KJC	ME0287	aboutcare00	F	9.28	9.28	0.0	20+/none	0			0.0	10.0	15.0	HOLD	no stock: priced by the zero-stock rules	9.99	9.03
+B00Q3HVF44	ME0276	Cronkai	M	27.99	30.33	8.4	20+/none	0			0.0	6.5	23.0	HOLD	no stock: priced by the zero-stock rules		
+B00NYAJ4GE	ME0127	Vanessa’s Sales Corporation	M	28.99	30.0	3.5	2	3			0.0	5.8	10.0	HOLD	no stock: priced by the zero-stock rules	30.0	28.99
+B00JO0FRBY	ME0277	Qmax Brands	M	15.99	18.96	18.6	20+/none	0			0.0	5.3	0.0	HOLD	no stock: priced by the zero-stock rules	18.99	15.99
+B004P9TVK2	ME0017	Premier Five Global Solutions	M	16.09	16.96	5.4	20+/none	1			0.0	5.0	0.0	HOLD	no stock: priced by the zero-stock rules	16.99	15.99
+B07P2F8GL8	ME0008	GMVC Global Market Value Center LLC	M	24.99	28.17	12.7	5	1			0.0	3.5	34.0	HOLD	no stock: priced by the zero-stock rules	25.9	26.0
+B008HVD8IK	ME0023	Pure Science USA	F	49.95	49.96	0.0	20+/none	2	0.00		0.0	3.3	9.0	HOLD	no stock: priced by the zero-stock rules	49.99	
+B00266EREQ	ME0088	aboutcare00	F	16.1	16.06	-0.2	20+/none	0			0.0	3.2	28.0	HOLD	no stock: priced by the zero-stock rules	16.49	15.99
+B005JKIIKU	ME0021	Multyshops	F	24.0	30.96	29.0	20+/none	0			0.0	2.8	32.0	HOLD	no stock: priced by the zero-stock rules	27.99	27.99
+B01INQN7FW	ME049	Pure Science USA	F	18.5	29.47	59.3	20+/none	0			0.0	2.2	0.0	HOLD	no stock: priced by the zero-stock rules	21.95	21.95
+B017J428HC	ME0018	Arabianperfumes	F	16.18	15.46	-4.4	20+/none	0			0.0	1.3	22.0	HOLD	no stock: priced by the zero-stock rules	16.19	
+B005MJD1L4	ME0256	Premier Five Global Solutions	M	14.95	14.92	-0.2	6	3	0.00		0.0	1.0	60.0	HOLD	no stock: priced by the zero-stock rules	14.99	
+B078XGM6XF	ME0043	balabasics	F	16.49	16.46	-0.2	20+/none	5	0.13	55.4	0.0	1.0	120.0	HOLD	no stock: priced by the zero-stock rules		15.99
+B008HUT1XC	ME0062	Qmax Brands	M	15.49	15.46	-0.2	20+/none	3	0.46	8.7	0.0	1.0	30.0	HOLD	no stock: priced by the zero-stock rules	16.09	
+B07RRFDLL5	ME1649	Pure Science USA	F	30.5	30.47	-0.1	20+/none	0			0.0	0.8	108.0	HOLD	no stock: priced by the zero-stock rules	32.95	
+B0090PZAE2	ME0114	Oasis Enterprises LLC	F	24.99	24.96	-0.1	20+/none	0			0.0	0.3	0.0	HOLD	no stock: priced by the zero-stock rules	28.0	
+B096HWPYWW	ME1673	Qmax Brands	M	62.95	62.92	-0.0	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules	63.99	
+B0F3WZ3K8Y	ME1482	Cronkai	M	65.99	65.96	-0.0	20+/none	0			0.0	0.0	999.0	HOLD	no stock: priced by the zero-stock rules		
+B07WCF5ZNW	ME1812	MEGA SAVINGS	M	33.95	33.92	-0.1	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules	33.99	
+B00TP98T0A	ME1128	Cronkai	M	24.99			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules		
+B00WVEW79K	GV-PN7P-3X4C	aboutcare00	F	15.3	15.39	0.6	20+/none	0			0.0	0.0	999.0	HOLD	no stock: priced by the zero-stock rules	15.4	
+B0DS9JG8YB	ME1201	Cronkai	M	55.99	56.88	1.6	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules		
+B0027V3W96	ME0146	Pure Science USA	F	29.5			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules	30.0	
+B0DYWSXFD4	ME1236	Cronkai	M	44.89	39.99	-10.9	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules		
