@@ -21,11 +21,11 @@
   },
   "3": {
    "tab": "Liliana C",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-15T04:24:54Z",
    "next_scrape": "",
    "tries": 1,
-   "note": "tracking numbers found 2026-12-16T14:10:13Z",
+   "note": "all delivered 2026-12-19T19:53:03Z",
    "last_error": ""
   },
   "4": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-19T17:52:39Z"
+ "updated": "2026-12-19T19:53:03Z"
 }
