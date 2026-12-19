@@ -3,11 +3,11 @@
  "accounts": {
   "1": {
    "tab": "David H",
-   "mode": "tracking",
+   "mode": "idle",
    "armed": "2026-12-15T03:59:37Z",
    "next_scrape": "",
    "tries": 0,
-   "note": "tracking numbers found 2026-12-15T16:30:10Z",
+   "note": "all delivered 2026-12-19T00:20:42Z",
    "last_error": ""
   },
   "2": {
@@ -155,5 +155,5 @@
    "last_error": ""
   }
  },
- "updated": "2026-12-19T00:05:37Z"
+ "updated": "2026-12-19T00:20:42Z"
 }
