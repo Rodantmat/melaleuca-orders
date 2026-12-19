@@ -1,0 +1,14 @@
+{
+  "built": "2026-12-19T16:09:30",
+  "amazon_snapshot": "2026-12-19",
+  "inventory_rows": 177,
+  "fba_rows": 175,
+  "fees_known": 176,
+  "warnings": [
+    "14 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: GF-Y56X-CX1Z, ME0048, ME0083, ME0090, ME1201, ME1252, ME1424, ME1645, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828",
+    "5 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: 37-VS1C-79P5, GE-Z30Q-AZH6, ME0048, ME0083, ME1238",
+    "3 product(s) disappeared but had sales in the last 90 days: see feed\\alias_suggestions.tsv (if one was recreated, add it to asin_aliases.tsv)",
+    "no fee for ME1138: {'Type': 'Sender', 'Code': 'InvalidParameterValue', 'Message': 'No ASIN found fo",
+    "8 fee(s) are the last known complete fee (Amazon gave none/incomplete today): GF-Y56X-CX1Z, HN-7OON-4N0S, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828"
+  ]
+}
