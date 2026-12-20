@@ -1,12 +1,11 @@
-# 2026-12-19T16:09:30Z  feed  success  run 50508343497
+# 2026-12-20T14:17:57Z  feed  success  run 50635626348
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
   myi                          DONE
-  feeprev                      FATAL
-    Amazon says: (no detail given)  [reportId 67358020806, type GET_FBA_ESTIMATED_FBA_FEES_TXT_DATA]
-  orders_00                    DONE
+  feeprev                      DONE
   listings                     DONE
+  orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
   orders_03                    DONE
@@ -25,9 +24,9 @@ Reading the live Buy Box price of 175 ASINs (about 4 minutes) ...
 Summary
   planning       OK
   myi            OK
-  feeprev        FATAL
-  orders_00      OK
+  feeprev        OK
   listings       OK
+  orders_00      OK
   orders_01      OK
   orders_02      OK
   orders_03      OK
