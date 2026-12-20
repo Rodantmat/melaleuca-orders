@@ -1,4 +1,4 @@
-# 2026-12-19T23:27:41Z  reprice  success  run 50552754376
+# 2026-12-20T03:28:37Z  reprice  success  run 50574835716
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,17 +13,18 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 75 products
 seller id found
-decided 156 products: {'hold': 150, 'down': 5, 'up': 1} ; applied this run: 1
-  76-KHS9-9FXW down 48.29 -> 46.84  drought/surplus: 25 days without sale (limit 18), 126 days of supply | SHADOW (not applied)
-  ME0033 up 26.92 -> 27.97  no stock, rival Buy Box at 28.00: price follows it (27.97) so the next units sell higher
-  ME0111 down 28.99 -> 28.12  drought/surplus: 6 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
-  ME1410 down 29.99 -> 29.09  drought/surplus: 15 days without sale (limit 30), 240 days of supply | SHADOW (not applied)
-  ME1441 down 24.96 -> 24.21  drought/surplus: 14 days without sale (limit 30), 171 days of supply | SHADOW (not applied)
-  MQ-F85D-3ON7 down 33.43 -> 32.43  drought/surplus: 11 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
-units to sell 1256 | cost paid 9808 | at your listed prices 39286 | net payout base 27534 | net payout conservative 25225
-Counter({'OK': 82, 'BUY MORE': 37, 'BUY': 19, 'BUY LESS': 16, 'STOP buying': 16, 'STOP buying - no sales 90d': 3})
+decided 156 products: {'hold': 149, 'down': 6, 'up': 1} ; applied this run: 1
+  76-KHS9-9FXW down 48.29 -> 46.84  drought/surplus: 26 days without sale (limit 18), 126 days of supply | SHADOW (not applied)
+  ME0111 down 28.99 -> 28.12  drought/surplus: 7 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
+  ME1304 up 39.99 -> 43.99  Buy Box owner nearly sold out (owner has 3 left, gone in ~4 days): raise ahead of it to 43.99 | SHADOW (not ap
+  ME1410 down 29.99 -> 29.09  drought/surplus: 16 days without sale (limit 30), 240 days of supply | SHADOW (not applied)
+  ME1432 down 42.97 -> 41.97  no stock, market (Buy Box) at 42.00 and we are at 42.97: priced for the market (41.97, floor 40.99) so the uni
+  ME1441 down 24.96 -> 24.21  drought/surplus: 15 days without sale (limit 30), 180 days of supply | SHADOW (not applied)
+  MQ-F85D-3ON7 down 33.43 -> 32.43  drought/surplus: 12 days without sale (limit 30), 130 days of supply | SHADOW (not applied)
+units to sell 1254 | cost paid 9821 | at your listed prices 39426 | net payout base 27619 | net payout conservative 25259
+Counter({'OK': 83, 'BUY MORE': 38, 'BUY': 18, 'STOP buying': 16, 'BUY LESS': 15, 'STOP buying - no sales 90d': 3})
 market depth for 156 products: {'LOW': 83, 'MEDIUM': 55, 'HIGH': 18}
-bb intel: 153 ASINs, we own the box in 40% of web scans; API vs web: {('same seller', 'same price'): 114, ('different seller', 'same price'): 4, ('different seller', 'different price'): 34, ('same seller', 'different price'): 1}
+bb intel: 153 ASINs, we own the box in 40% of web scans; API vs web: {('same seller', 'same price'): 122, ('different seller', 'different price'): 28, ('same seller', 'different price'): 1, ('different seller', 'same price'): 2}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 14, 'DROP-CANDIDATE': 2, 'WATCH': 3, 'HOLD': 30} | restock alerts 25 (profit at risk $867/month) | rival alerts 24 | outcomes 379
+reports: rival stock hints {'WAIT': 22, 'DROP-CANDIDATE': 2, 'WATCH': 6, 'HOLD': 40} | restock alerts 26 (profit at risk $923/month) | rival alerts 30 | outcomes 386
