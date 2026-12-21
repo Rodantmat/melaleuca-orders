@@ -1,15 +1,14 @@
-# 2026-12-20T16:24:53Z  feed  success  run 50649224575
+# 2026-12-21T14:48:42Z  feed  success  run 50824529843
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
-  myi                          DONE
   planning                     DONE
-  feeprev                      FATAL
-    Amazon says: (no detail given)  [reportId 67407020807, type GET_FBA_ESTIMATED_FBA_FEES_TXT_DATA]
+  feeprev                      DONE
   orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
-  listings                     DONE
   orders_03                    DONE
+  myi                          DONE
+  listings                     DONE
 Reading the live Buy Box price of 175 ASINs (about 4 minutes) ...
   live Buy Box prices: 20 of 175 ASINs read
   live Buy Box prices: 40 of 175 ASINs read
@@ -23,14 +22,14 @@ Reading the live Buy Box price of 175 ASINs (about 4 minutes) ...
   live prices: 175 ASINs
 
 Summary
-  myi            OK
   planning       OK
-  feeprev        FATAL
+  feeprev        OK
   orders_00      OK
   orders_01      OK
   orders_02      OK
-  listings       OK
   orders_03      OK
+  myi            OK
+  listings       OK
   pricing        OK
 
 Files are in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/raw
