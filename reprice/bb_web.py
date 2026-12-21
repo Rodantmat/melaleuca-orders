@@ -158,7 +158,16 @@ def run(max_asins=0):
     rows = []
     wire = {"bytes": 0, "n": 0, "by": {}}                         # what the proxy really carries (compressed, on the wire): tallied from every finished request
     rv_env = os.environ.get("RIVAL_READ", "auto").strip().lower()
-    rival_on = rv_env in ("1", "yes", "true") or (rv_env == "auto" and dt.datetime.now(dt.timezone.utc).hour in (10, 22))    # auto: the 10:30 and 22:30 UTC scans, so twice a day (OWNER 2026-11-27: follow the rivals' stock)
+    def _rival_due():      # auto: twice a day (OWNER 2026-11-27: follow the rivals' stock). Based on time since the last rival read, not on the clock hour: GitHub starts the scans at drifting hours, and the old 10/22 UTC hour test silently skipped whole days
+        try:
+            last = dt.datetime.fromisoformat(open(os.path.join(S, "rival_last.txt")).read().strip())
+            return (dt.datetime.now(dt.timezone.utc) - last).total_seconds() >= 10 * 3600
+        except Exception:
+            return True
+    rival_on = rv_env in ("1", "yes", "true") or (rv_env == "auto" and _rival_due())
+    if rival_on:
+        try: open(os.path.join(S, "rival_last.txt"), "w").write(dt.datetime.now(dt.timezone.utc).isoformat())
+        except Exception: pass
     rival_budget = [int(os.environ.get("RIVAL_MAX", "80"))]                    # page reads per scan (about 130 KB each on the wire)
     RIVAL_PER_ASIN = int(os.environ.get("RIVAL_PER_ASIN", "2"))
     print("rival stock reads: %s (budget %d)" % ("ON" if rival_on else "off", rival_budget[0]))
