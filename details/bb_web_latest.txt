@@ -1,22 +1,25 @@
-# 2026-12-25T06:55:52Z  bb_web  success  run 51740027537
+# 2026-12-25T10:56:43Z  bb_web  success  run 51770866721
 rival stock reads: off (budget 80)
-browser session 1 on proxy port 10090  (0 of 179 products read so far, wire 0.0 MB)
+browser session 1 on proxy port 10093  (0 of 179 products read so far, wire 0.0 MB)
   1/30  price=62.95 seller=SILVERWAY  (0.1 MB so far)
-  21/30  price=None seller=None  (5.0 MB so far)
-browser session 2 on proxy port 10107  (30 of 179 products read so far, wire 3.2 MB)
+  21/30  price=None seller=None  (5.5 MB so far)
+browser session 2 on proxy port 10104  (30 of 179 products read so far, wire 3.8 MB)
+warm-up failed: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.am
   1/30  price=24.99 seller=KHALMA  (2.0 MB so far)
-  21/30  price=23.9 seller=Pure Science USA  (15.1 MB so far)
-browser session 3 on proxy port 10114  (60 of 179 products read so far, wire 7.4 MB)
+  21/30  price=23.9 seller=Pure Science USA  (14.6 MB so far)
+browser session 3 on proxy port 10117  (60 of 179 products read so far, wire 7.7 MB)
   1/30  price=77.03 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=61.79 seller=Flipping Magic  (12.8 MB so far)
-browser session 4 on proxy port 10126  (90 of 179 products read so far, wire 10.3 MB)
+  21/30  price=61.79 seller=Flipping Magic  (12.7 MB so far)
+browser session 4 on proxy port 10125  (90 of 179 products read so far, wire 10.9 MB)
   1/30  price=59.99 seller=Flipping Magic  (0.1 MB so far)
-  21/30  price=15.25 seller=MEGA SAVINGS  (7.6 MB so far)
-browser session 5 on proxy port 10136  (120 of 179 products read so far, wire 13.2 MB)
+  21/30  price=15.3 seller=Arabianperfumes  (6.0 MB so far)
+browser session 5 on proxy port 10137  (120 of 179 products read so far, wire 13.5 MB)
   1/30  price=73.7 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=59.99 seller=GARU Store  (10.0 MB so far)
-browser session 6 on proxy port 10151  (150 of 179 products read so far, wire 17.3 MB)
+  21/30  price=59.99 seller=SILVERWAY  (11.6 MB so far)
+browser session 6 on proxy port 10145  (150 of 179 products read so far, wire 17.6 MB)
   1/29  price=25.89 seller=MIMI HEALTH  (1.6 MB so far)
-  21/29  price=40.01 seller=Flipping Magic  (15.8 MB so far)
-proxy traffic on the wire: 21.2 MB in 249 requests; by type: {'document': 19.2, 'fetch': 1.7}
-web Buy Box: 179 ASINs read, 133 with a price, we win 71, errors 8
+  21/29  price=40.01 seller=Flipping Magic  (16.0 MB so far)
+proxy traffic on the wire: 21.6 MB in 243 requests; by type: {'document': 19.6, 'fetch': 1.8}
+web Buy Box: 179 ASINs read, 133 with a price, we win 70, errors 8
