@@ -1,0 +1,59 @@
+asin	sku	box_owner	type	box_price	our_price	our_gap_pct	owner_left	reads	owner_sales_per_day	owner_days_to_zero	our_stock	our_sold_per_month	our_cover_days	hint	why	next_price	cheap_plenty_price
+B071CWBVBR	ME0033	Premier Five Global Solutions	M	35.0	26.92	-23.1	2	1			0.0	21.5	17.0	WAIT	owner has 2 left	39.99	
+B018C56968	ME0286	MIMI HEALTH	M	14.0	13.96	-0.3	2	2			0.0	19.7	37.0	WAIT	owner has 2 left		
+B004OV2DYW	ME0266	A1C9NU1F3O16W2	M	40.0	40.32	0.8	2	15	1.46	1.4	0.0	13.3	43.0	WAIT	owner has 2 left, gone in ~1 days	41.97	
+B08PSS11NS	ME0096	Top Quality of Life	F	64.0	64.12	0.2	2	5	0.11	18.8	0.0	13.3	20.0	WAIT	owner has 2 left, gone in ~19 days	67.97	
+B008L2GZJO	ME0070	HEALTHY AND DREAM	M	41.99	51.96	23.7	2	18	0.00		1.0	8.3	22.0	WAIT	owner has 2 left	43.0	
+B0F3B7WVJS	ME1430	MEGA SAVINGS	M	38.95	42.99	10.4	2	47	0.00		7.0	5.0	42.0	WAIT	owner has 2 left	43.75	
+B0F3B949PC	ME1415	Vanessa’s Sales Corporation	M	64.96	64.93	-0.0	1	20	0.17	5.9	0.0	2.8	0.0	WAIT	owner has 1 left, gone in ~6 days	64.99	
+B07RRFDLL5	ME1649	Pure Science USA	F	30.5	30.47	-0.1	7	22	5.20	1.3	0.0	2.2	55.0	WAIT	owner has 7 left, gone in ~1 days	32.95	
+B000NZ4ETK	ME1124	MEGA SAVINGS	M	42.95	46.35	7.9	1	42	0.38	2.6	0.0	0.7	0.0	WAIT	owner has 1 left, gone in ~3 days		
+B0F3X15FT8	ME1485	Vanessa’s Sales Corporation	M	49.49	49.49	0.0	1	14	0.00		0.0	0.3	0.0	WAIT	owner has 1 left	51.99	
+B01N4QCNPX	ME0052	Oasis Enterprises LLC	F	22.95	22.89	-0.3	19	3	0.00		1.0	19.5	11.0	DROP-CANDIDATE	a cheaper seller (21.00) has plenty of stock, we have 11 days of cover	24.01	21.0
+B0030JJNBK	ME0027	MIMI HEALTH	M	21.99	27.37	24.5	20+/none	9	2.11	0.5	14.0	8.7	76.0	DROP-CANDIDATE	owner has plenty, we have 76 days of cover and are 24% above the box	22.95	
+B0089XP258	ME0092	MEGA SAVINGS	F	34.95	42.99	23.0	20+/none	14			6.0	5.0	72.0	DROP-CANDIDATE	a cheaper seller (39.99) has plenty of stock, we have 72 days of cover	39.95	39.99
+B00Q3HVF44	ME0276	MEGA SAVINGS	M	27.95	30.33	8.5	1	17	0.00		1.0	5.0	48.0	DROP-CANDIDATE	a cheaper seller (27.99) has plenty of stock, we have 48 days of cover	27.99	27.99
+B01JKSBEKC	ME0009	Vanessa’s Sales Corporation	M	22.0	24.88	13.1	1	4	1.00	1.0	2.0	3.5	60.0	DROP-CANDIDATE	a cheaper seller (22.00) has plenty of stock, we have 60 days of cover	24.95	22.0
+B004P3DRR6	ME0002	Pure Science USA	F	23.9	24.17	1.1	20+/none	1			3.0	15.3	33.0	WATCH		23.95	23.99
+B0DS9JN9D7	ME1158	MEGA SAVINGS	F	23.75	24.79	4.4	5	25	0.00		23.0	12.8	77.0	WATCH		23.99	23.99
+B00AA68KJC	ME0287	aboutcare00	F	9.28	9.28	0.0	20+/none	0			2.0	10.7	11.0	WATCH		9.99	9.03
+B00712RI3M	ME0360	Oasis Enterprises LLC	F	24.49	25.39	3.7	20+/none	5			9.0	10.5	51.0	WATCH		24.76	
+B00J4F85C2	ME0102	Pure Science USA	F	25.9	26.89	3.8	20+/none	0			25.0	5.0	174.0	WATCH		25.95	
+B00AV334R2	ME0125	Oasis Enterprises LLC	F	51.99	52.24	0.5	20+/none	17			9.0	4.7	84.0	WATCH		54.99	
+B0F39Z2LY6	ME1411	A1Y5P7PMGQW2SO	M	26.99	27.07	0.3	3	19	0.00		4.0	3.8	55.0	WATCH			26.99
+B004PZRHHU	ME0153	Multyshops	F	58.0	57.92	-0.1	5	27	0.39	12.9	1.0	3.3	36.0	WATCH		59.95	
+B001TNTWC4	ME0020	Pure Science USA	F	18.5	19.96	7.9	1	5	0.00		0.0	16.3	20.0	HOLD	no stock: priced by the zero-stock rules	18.84	18.5
+B00C0L5282	ME0046	Pure Science USA	F	16.95	18.18	7.3	20+/none	17			0.0	15.3	35.0	HOLD	no stock: priced by the zero-stock rules	18.99	
+B008JZMRDQ	ME1123	MEGA SAVINGS	M	31.95	32.39	1.4	9	95	0.00		0.0	13.3	9.0	HOLD	no stock: priced by the zero-stock rules	31.99	31.99
+B018C5698G	ME1131	aboutcare00	F	9.99	9.73	-2.6	20+/none	0			0.0	13.3	14.0	HOLD	no stock: priced by the zero-stock rules	12.5	
+B0F3BSMXPZ	ME1431	Vanessa’s Sales Corporation	M	39.95	44.23	10.7	4	5	0.00		0.0	10.8	3.0	HOLD	no stock: priced by the zero-stock rules	44.99	
+B01G971HKO	ME0275	Arabianperfumes	F	24.14	24.11	-0.1	20+/none	0			0.0	8.3	25.0	HOLD	no stock: priced by the zero-stock rules	24.15	
+B017RW4LTE	ME0066	KHALMA	F	39.97	39.96	-0.0	20+/none	0			0.0	7.0	0.0	HOLD	no stock: priced by the zero-stock rules	39.99	
+B0063U3YV8	ME0128	Cronkai	M	54.99	59.99	9.1	20+/none	0			0.0	6.7	22.0	HOLD	no stock: priced by the zero-stock rules	99.95	
+B00NYAJ4GE	ME0127	MEGA SAVINGS	M	27.95	30.0	7.3	1	10	0.10	10.5	0.0	5.5	11.0	HOLD	no stock: priced by the zero-stock rules	28.99	25.0
+B008HVD8IK	ME0023	Oasis Enterprises LLC	F	49.99	49.96	-0.1	20+/none	20			0.0	5.3	11.0	HOLD	no stock: priced by the zero-stock rules	52.99	49.95
+B00P1G0H24	ME0003	aboutcare00	F	8.2	8.17	-0.4	20+/none	4	5.08	1.6	0.0	4.0	0.0	HOLD	no stock: priced by the zero-stock rules	8.7	
+B00266EREQ	ME0088	aboutcare00	F	16.1	16.06	-0.2	20+/none	0			0.0	4.0	30.0	HOLD	no stock: priced by the zero-stock rules	16.49	15.99
+B07P2F8GL8	ME0008	aboutcare00	F	28.2	28.17	-0.1	20+/none	0			0.0	3.7	25.0	HOLD	no stock: priced by the zero-stock rules	28.5	
+B005JKIIKU	ME0021	Cronkai	M	28.99	23.97	-17.3	20+/none	0			0.0	3.5	86.0	HOLD	no stock: priced by the zero-stock rules	30.99	
+B00BY724HU	ME0050	Pure Science USA	F	29.5	28.96	-1.8	20+/none	0			0.0	3.3	63.0	HOLD	no stock: priced by the zero-stock rules	29.99	28.9
+B017J428HC	ME0018	aboutcare00	F	16.18	15.46	-4.4	20+/none	0			0.0	3.2	28.0	HOLD	no stock: priced by the zero-stock rules	16.19	
+B0052H0OFC	ME0030	MEGA SAVINGS	F	33.95	32.97	-2.9	20+/none	15			0.0	3.0	50.0	HOLD	no stock: priced by the zero-stock rules		
+B00OH20CSC	ME0031	Oasis Enterprises LLC	F	21.99	20.86	-5.1	20+/none	8	1.50	2.7	0.0	2.8	53.0	HOLD	no stock: priced by the zero-stock rules	24.99	19.95
+B00JO0FRBY	ME0277	balabasics	F	18.99	18.96	-0.2	20+/none	5	0.05		0.0	2.7	45.0	HOLD	no stock: priced by the zero-stock rules		15.99
+B00CBYCYD4	ME0361	MEGA SAVINGS	M	46.95	46.92	-0.1	5	79	0.00		0.0	1.5	40.0	HOLD	no stock: priced by the zero-stock rules	51.0	
+B01LBLKWO0	ME1647	Pure Science USA	F	30.5	30.47	-0.1	20+/none	3	0.00		0.0	1.3	0.0	HOLD	no stock: priced by the zero-stock rules	30.89	
+B0085AT6FC	ME1648	Pure Science USA	F	32.5	31.6	-2.8	20+/none	0			0.0	1.3	22.0	HOLD	no stock: priced by the zero-stock rules	32.95	
+B01INQN7FW	ME049	Pure Science USA	F	18.5	18.47	-0.2	20+/none	0			0.0	1.3	0.0	HOLD	no stock: priced by the zero-stock rules	21.95	
+B078XGM6XF	ME0043	balabasics	F	16.49	16.46	-0.2	3	26	0.26	11.8	0.0	1.0	90.0	HOLD	no stock: priced by the zero-stock rules		15.99
+B0090PZAE2	ME0114	Oasis Enterprises LLC	F	24.99	24.96	-0.1	20+/none	0			0.0	0.3	0.0	HOLD	no stock: priced by the zero-stock rules	29.95	
+B096HWPYWW	ME1673	SILVERWAY	M	62.95	62.92	-0.0	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules	63.99	
+B0F3WZ3K8Y	ME1482	Cronkai	M	65.99	65.96	-0.0	20+/none	0			0.0	0.0	999.0	HOLD	no stock: priced by the zero-stock rules		
+B07WCF5ZNW	ME1812	MEGA SAVINGS	M	33.92	33.92	0.0	20+/none	0			0.0	0.0	999.0	HOLD	no stock: priced by the zero-stock rules	33.95	
+B005YGOJGG	ME0139	balabasics	M	59.99			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules	61.99	
+B0075BH2C6	ME0103	HEALING DREAM	M	49.99			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules	54.95	
+B00TP98T0A	ME1128	SILVERWAY	M	24.99			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules		
+B00WVEW79K	GV-PN7P-3X4C	MEGA SAVINGS	F	15.25	15.39	0.9	20+/none	0			0.0	0.0	999.0	HOLD	no stock: priced by the zero-stock rules	15.3	
+B09WSR8BD3	DW-ZS8U-L678	Cronkai	M	36.99			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules		
+B0027V3W96	ME0146	Pure Science USA	F	29.5			20+/none	0			0.0	0.0		HOLD	no stock: priced by the zero-stock rules	33.95	
+B0DYWSXFD4	ME1236	Cronkai	M	44.89	39.99	-10.9	20+/none	0			0.0	0.0	0.0	HOLD	no stock: priced by the zero-stock rules		
