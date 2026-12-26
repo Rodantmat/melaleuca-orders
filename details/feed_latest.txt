@@ -1,11 +1,10 @@
-# 2026-12-25T18:01:35Z  feed  success  run 51825183341
+# 2026-12-26T16:58:19Z  feed  success  run 51978148925
 Requesting reports ...
 Waiting for Amazon to build them (usually 1-10 minutes) ...
   planning                     DONE
   myi                          DONE
   listings                     DONE
-  feeprev                      FATAL
-    Amazon says: (no detail given)  [reportId 67656020812, type GET_FBA_ESTIMATED_FBA_FEES_TXT_DATA]
+  feeprev                      DONE
   orders_00                    DONE
   orders_01                    DONE
   orders_02                    DONE
@@ -26,7 +25,7 @@ Summary
   planning       OK
   myi            OK
   listings       OK
-  feeprev        FATAL
+  feeprev        OK
   orders_00      OK
   orders_01      OK
   orders_02      OK
