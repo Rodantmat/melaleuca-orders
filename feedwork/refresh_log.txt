@@ -1,0 +1,50 @@
+
+==== 2026-12-26 16:58:38 | refresh ====
+Requesting reports ...
+Waiting for Amazon to build them (usually 1-10 minutes) ...
+  planning                     DONE
+  myi                          FATAL
+    Amazon says: (no detail given)  [reportId 67700020813, type GET_FBA_MYI_UNSUPPRESSED_INVENTORY_DATA]
+  listings                     DONE
+  feeprev                      FATAL
+    Amazon says: (no detail given)  [reportId 67702020813, type GET_FBA_ESTIMATED_FBA_FEES_TXT_DATA]
+  orders_00                    DONE
+  orders_01                    DONE
+  orders_02                    DONE
+  orders_03                    DONE
+  FBA inventory report failed - retrying (GET_FBA_MYI_ALL_INVENTORY_DATA) ...
+  myi                          DONE
+Reading the live Buy Box price of 174 ASINs (about 4 minutes) ...
+  live Buy Box prices: 20 of 174 ASINs read
+  live Buy Box prices: 40 of 174 ASINs read
+  live Buy Box prices: 60 of 174 ASINs read
+  live Buy Box prices: 80 of 174 ASINs read
+  live Buy Box prices: 100 of 174 ASINs read
+  live Buy Box prices: 120 of 174 ASINs read
+  live Buy Box prices: 140 of 174 ASINs read
+  live Buy Box prices: 160 of 174 ASINs read
+  live Buy Box prices: 174 of 174 ASINs read
+  live prices: 174 ASINs
+
+Summary
+  planning       OK
+  myi            OK
+  listings       OK
+  feeprev        FATAL
+  orders_00      OK
+  orders_01      OK
+  orders_02      OK
+  orders_03      OK
+  pricing        OK
+
+Files are in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/raw
+Send Claude the file raw\headers_summary.txt (it contains no sales data).
+Asking Amazon for fee estimates on 164 products ...
+demand history: 148 products with orders, 183 with a stock ledger (folder /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/state)
+
+Built feed files in: /home/runner/work/melaleuca-orders/melaleuca-orders/feedwork/feed
+  Inventory rows: 174 | FBA rows: 173 | fees known: 174
+  note: 3 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME1138
+  note: 2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083
+  note: no fee for ME1138: {'Type': 'Sender', 'Code': 'InvalidParameterValue', 'Message': 'No ASIN found fo
+  note: 8 fee(s) are the last known complete fee (Amazon gave none/incomplete today): GF-Y56X-CX1Z, HN-7OON-4N0S, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828

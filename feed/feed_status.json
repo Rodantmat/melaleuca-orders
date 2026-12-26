@@ -1,0 +1,13 @@
+{
+  "built": "2026-12-26T17:05:21",
+  "amazon_snapshot": "2026-12-26",
+  "inventory_rows": 174,
+  "fba_rows": 173,
+  "fees_known": 174,
+  "warnings": [
+    "3 SKU(s) were in the planning report but missing from the FBA inventory report - added from planning: ME0048, ME0083, ME1138",
+    "2 SKU(s) have no listing on Amazon any more (no stock, nothing inbound) - not priced, no fee asked: ME0048, ME0083",
+    "no fee for ME1138: {'Type': 'Sender', 'Code': 'InvalidParameterValue', 'Message': 'No ASIN found fo",
+    "8 fee(s) are the last known complete fee (Amazon gave none/incomplete today): GF-Y56X-CX1Z, HN-7OON-4N0S, ME1657, ME1806, ME1824, ME1826, ME1827, ME1828"
+  ]
+}
