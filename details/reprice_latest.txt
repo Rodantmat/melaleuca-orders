@@ -1,4 +1,4 @@
-# 2026-12-27T23:06:15Z  reprice  success  run 52184380072
+# 2026-12-28T03:05:47Z  reprice  success  run 52212747497
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,17 +13,21 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 72 products
 seller id found
-decided 156 products: {'hold': 150, 'up': 3, 'down': 3} ; applied this run: 0
-  ME0022 up 25.39 -> 27.93  Buy Box owner nearly sold out (owner has 2 left): raise ahead of it to 27.93, below the next seller at 24.99 |
-  ME0111 down 28.12 -> 27.28  drought/surplus: 14 days without sale (limit 30), 80 days of supply | SHADOW (not applied)
+decided 156 products: {'hold': 146, 'up': 6, 'down': 4} ; applied this run: 5
+  ME0021 up 23.97 -> 28.96  no stock, rival Buy Box at 28.99: price follows it (28.96) so the next units sell higher
+  ME0111 down 28.12 -> 27.28  drought/surplus: 15 days without sale (limit 30), 90 days of supply | SHADOW (not applied)
+  ME0282 down 11.22 -> 10.99  no stock, market (Buy Box) at 10.99 and we are at 11.22: priced for the market (10.99, floor 10.99) so the uni
   ME1102 up 48.51 -> 52.39  no stock and nobody else sells it: raise to 52.39 so the price is strong when the units land | WRITE NOT CONFI
-  ME1410 down 29.99 -> 29.09  drought/surplus: 23 days without sale (limit 30), 240 days of supply | SHADOW (not applied)
-  ME1441 down 24.96 -> 24.21  drought/surplus: 22 days without sale (limit 30), 275 days of supply | SHADOW (not applied)
+  ME1134 up 59.22 -> 63.96  no stock and nobody else sells it: raise to 63.96 so the price is strong when the units land
+  ME1410 down 29.99 -> 29.09  drought/surplus: 24 days without sale (limit 30), 240 days of supply | SHADOW (not applied)
+  ME1441 down 24.96 -> 24.21  drought/surplus: 23 days without sale (limit 30), 286 days of supply | SHADOW (not applied)
+  ME1652 up 27.7 -> 28.59  alone on the listing, sells 0.08/day: test 28.59
+  ME1775 up 42.99 -> 44.71  alone on the listing, sells 0.11/day: test 44.71
   ME1810 up 34.98 -> 36.38  alone on the listing, sells 0.10/day: test 36.38 | WRITE NOT CONFIRMED, rolled back (validation: {"sku": "ME18
-units to sell 1381 | cost paid 10590 | at your listed prices 43456 | net payout base 30300 | net payout conservative 27539
-Counter({'OK': 74, 'BUY MORE': 43, 'STOP buying': 19, 'BUY LESS': 16, 'BUY': 15, 'STOP buying - no sales 90d': 4})
-market depth for 156 products: {'LOW': 77, 'HIGH': 20, 'MEDIUM': 59}
-bb intel: 155 ASINs, we own the box in 43% of web scans; API vs web: {('same seller', 'same price'): 124, ('different seller', 'different price'): 27, ('different seller', 'same price'): 3, ('same seller', 'different price'): 1}
+units to sell 1535 | cost paid 11727 | at your listed prices 47270 | net payout base 33253 | net payout conservative 30292
+Counter({'OK': 71, 'BUY MORE': 40, 'STOP buying': 26, 'BUY LESS': 14, 'BUY': 14, 'STOP buying - no sales 90d': 6})
+market depth for 156 products: {'LOW': 78, 'HIGH': 20, 'MEDIUM': 58}
+bb intel: 155 ASINs, we own the box in 43% of web scans; API vs web: {('same seller', 'same price'): 133, ('different seller', 'different price'): 20, ('different seller', 'same price'): 1, ('same seller', 'different price'): 1}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
-reports: rival stock hints {'WAIT': 10, 'DROP-CANDIDATE': 6, 'WATCH': 9, 'HOLD': 34} | restock alerts 26 (profit at risk $1157/month) | rival alerts 20 | outcomes 451
+reports: rival stock hints {'WAIT': 12, 'DROP-CANDIDATE': 7, 'WATCH': 9, 'HOLD': 35} | restock alerts 25 (profit at risk $1182/month) | rival alerts 22 | outcomes 468
