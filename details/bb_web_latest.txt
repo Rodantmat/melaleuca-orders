@@ -1,28 +1,25 @@
-# 2026-12-30T14:59:42Z  bb_web  success  run 52770551237
-rival stock reads: off (budget 80)
-browser session 1 on proxy port 10094  (0 of 179 products read so far, wire 0.0 MB)
-  1/30  price=63.99 seller=Cronkai  (0.0 MB so far)
-  21/30  price=None seller=None  (2.6 MB so far)
-browser session 2 on proxy port 10103  (30 of 179 products read so far, wire 3.0 MB)
-warm-up failed: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.amazon.com/dp/B0030JJNBK?th
+# 2026-12-30T23:02:29Z  bb_web  success  run 52853501071
+rival stock reads: ON (budget 80)
+browser session 1 on proxy port 10091  (0 of 179 products read so far, wire 0.0 MB)
   1/30  price=None seller=None  (0.0 MB so far)
-  21/30  price=None seller=None  (0.0 MB so far)
-browser session 3 on proxy port 10114  (30 of 179 products read so far, wire 3.0 MB)
-  1/30  price=21.99 seller=GARU Store  (1.8 MB so far)
-  21/30  price=23.99 seller=Oasis Enterprises LLC  (15.5 MB so far)
-browser session 4 on proxy port 10123  (60 of 179 products read so far, wire 6.9 MB)
-rate limited (503) after 2 ASINs - switching IP
-browser session 5 on proxy port 10137  (60 of 179 products read so far, wire 6.9 MB)
-  1/30  price=74.72 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=59.32 seller=Flipping Magic  (13.2 MB so far)
-browser session 6 on proxy port 10146  (90 of 179 products read so far, wire 9.6 MB)
-  1/30  price=53.99 seller=HEALING DREAM  (1.9 MB so far)
-  21/30  price=15.3 seller=Arabianperfumes  (10.6 MB so far)
-browser session 7 on proxy port 10161  (120 of 179 products read so far, wire 13.5 MB)
+  21/30  price=None seller=None  (0.4 MB so far)
+browser session 2 on proxy port 10101  (30 of 179 products read so far, wire 0.5 MB)
+  1/30  price=22.95 seller=MEGA SAVINGS  (5.3 MB so far)
+  21/30  price=24.2 seller=aboutcare00  (37.8 MB so far)
+browser session 3 on proxy port 10116  (60 of 179 products read so far, wire 10.0 MB)
+  1/30  price=None seller=None  (0.0 MB so far)
+  21/30  price=61.69 seller=Flipping Magic  (16.2 MB so far)
+browser session 4 on proxy port 10125  (90 of 179 products read so far, wire 13.6 MB)
+  1/30  price=59.99 seller=Flipping Magic  (0.1 MB so far)
+  21/30  price=15.3 seller=aboutcare00  (17.4 MB so far)
+browser session 5 on proxy port 10135  (120 of 179 products read so far, wire 20.6 MB)
   1/30  price=76.65 seller=Flipping Magic  (0.0 MB so far)
-  21/30  price=63.75 seller=MEGA SAVINGS  (13.2 MB so far)
-browser session 8 on proxy port 10169  (150 of 179 products read so far, wire 17.5 MB)
-  1/29  price=25.89 seller=MIMI HEALTH  (1.6 MB so far)
-  21/29  price=43.21 seller=Flipping Magic  (14.1 MB so far)
-proxy traffic on the wire: 21.0 MB in 250 requests; by type: {'document': 19.0, 'fetch': 1.7}
-web Buy Box: 209 ASINs read, 134 with a price, we win 72, errors 38
+  21/30  price=58.77 seller=None  (22.9 MB so far)
+browser session 6 on proxy port 10147  (150 of 179 products read so far, wire 28.3 MB)
+warm-up failed: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.amazon.com/dp/B0088VS4QK?th
+  1/29  price=None seller=None  (0.0 MB so far)
+  21/29  price=46.67 seller=Flipping Magic  (11.4 MB so far)
+browser session 7 on proxy port 10162  (170 of 179 products read so far, wire 32.3 MB)
+  1/9  price=25.86 seller=Flipping Magic  (0.1 MB so far)
+proxy traffic on the wire: 35.3 MB in 284 requests; by type: {'document': 33.6, 'fetch': 1.4}
+web Buy Box: 188 ASINs read, 95 with a price, we win 51, errors 17
