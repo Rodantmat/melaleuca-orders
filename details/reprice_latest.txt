@@ -1,4 +1,4 @@
-# 2026-12-31T11:21:33Z  reprice  success  run 52953914834
+# 2026-12-31T11:35:12Z  reprice  success  run 52954902031
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/run.py:14: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 mode=live live_writes_allowed=True killed=False skus=179
@@ -13,19 +13,17 @@ mode=live live_writes_allowed=True killed=False skus=179
   live Buy Box prices: 179 of 179 ASINs read
 Amazon target prices (FOEP) read for 66 products
 seller id found
-decided 156 products: {'hold': 148, 'down': 4, 'up': 4} ; applied this run: 2
+decided 156 products: {'hold': 150, 'down': 4, 'up': 2} ; applied this run: 0
   ME0064 down 25.86 -> 25.08  drought/surplus: 14 days without sale (limit 30), 92 days of supply | SHADOW (not applied)
   ME1102 up 48.51 -> 52.39  no stock and nobody else sells it: raise to 52.39 so the price is strong when the units land | WRITE NOT CONFI
-  ME1300 up 38.98 -> 42.1  alone on the listing, sells 0.17/day: test 42.10
   ME1410 down 29.99 -> 29.09  drought/surplus: 2 days without sale (limit 30), 105 days of supply | SHADOW (not applied)
-  ME1415 up 64.93 -> 70.12  no stock and nobody else sells it: raise to 70.12 so the price is strong when the units land
   ME1441 down 24.96 -> 24.21  drought/surplus: 26 days without sale (limit 30), 319 days of supply | SHADOW (not applied)
   ME1810 up 34.98 -> 37.78  alone on the listing, sells 0.13/day: test 37.78 | WRITE NOT CONFIRMED, rolled back (validation: {"sku": "ME18
   MQ-F85D-3ON7 down 34.77 -> 33.73  drought/surplus: 3 days without sale (limit 30), 220 days of supply | SHADOW (not applied)
 units to sell 1423 | cost paid 10791 | at your listed prices 43999 | net payout base 31087 | net payout conservative 28244
 Counter({'OK': 61, 'BUY MORE': 52, 'STOP buying': 25, 'BUY LESS': 15, 'BUY': 14, 'STOP buying - no sales 90d': 4})
 market depth for 157 products: {'LOW': 79, 'HIGH': 16, 'MEDIUM': 62}
-bb intel: 156 ASINs, we own the box in 44% of web scans; API vs web: {('same seller', 'same price'): 132, ('same seller', 'different price'): 4, ('different seller', 'same price'): 4, ('different seller', 'different price'): 16}
+bb intel: 156 ASINs, we own the box in 44% of web scans; API vs web: {('same seller', 'same price'): 131, ('same seller', 'different price'): 5, ('different seller', 'same price'): 5, ('different seller', 'different price'): 15}
 /home/runner/work/melaleuca-orders/melaleuca-orders/reprice/reports.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = dt.datetime.utcnow()
 reports: rival stock hints {'WAIT': 16, 'DROP-CANDIDATE': 4, 'WATCH': 7, 'HOLD': 35} | restock alerts 32 (profit at risk $2520/month) | rival alerts 24 | outcomes 518
